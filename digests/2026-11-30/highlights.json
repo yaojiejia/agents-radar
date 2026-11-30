@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "OpenCode releases v2.4.3",
+    "Qwen Code's SDK updated to v0.1.41",
+    "Claude Code hits 157,532 stars",
+    "OpenClaw merges 229 PRs",
+    "Gemini CLI remains steady with no new issues",
+    "GitHub Copilot CLI closes 33 issues today"
+  ],
+  "ai-trending": [
+    "Claude-BugHunter emphasizes AI security",
+    "minimind offers rapid training for language models",
+    "OpenVINO toolkit optimizes AI inference on hardware",
+    "firecrawl enhances agent intelligence via data access",
+    "last30days-skill aggregates information from platforms",
+    "growing demand for AI workflow tooling noted"
+  ],
+  "ai-web": [
+    "Anthropic releases new article on AI tools",
+    "OpenAI remains silent with no new articles",
+    "MCP enhances AI agents' tool efficacy",
+    "Research emphasizes prototype testing and evaluation",
+    "Strategic principles for tool implementation outlined",
+    "Anthropic strengthens position in AI agent tech"
+  ],
+  "ai-hn": [
+    "Anthropic achieves breakthrough in cryptanalysis",
+    "Claude's decision-making raises model behavior concerns",
+    "Study reveals faster AI text generation methods",
+    "Community reacts to Claude's accuracy penalties",
+    "Debate on AI ethics and capabilities intensifies",
+    "Major discussions happening on Hacker News today"
+  ],
+  "ai-hf": [
+    "Inkling-2 Mini leads in image-text synthesis",
+    "Qwen3.8 dominates image-to-text tasks",
+    "Ternary-Bonsai model shows efficient text generation",
+    "Growing interest in creative AI from SulphurAI",
+    "Lightricks introduces video generation capabilities",
+    "Hugging Face models reflect demand for multimodal AI"
+  ],
+  "ai-community": [
+    "Developers engage with AI model verification",
+    "Insights on AI agent rules from violation log",
+    "Guide on formal methods for software verification",
+    "OpenAI launches GPT-6.2 models",
+    "Microsoft unveils new MAI lineup of models",
+    "Best practices for AI security discussed among developers"
+  ]
+}
