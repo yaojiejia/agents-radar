@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released 5 new versions",
+    "Claude Code reached 157,707 stars",
+    "OpenClaw closed 172 issues recently",
+    "Gemini CLI had 0 new issues reported",
+    "Qwen Code added 32 new issues",
+    "llama.cpp merged 35 PRs this period"
+  ],
+  "ai-trending": [
+    "OpenVINO™ toolkit gained 165 stars today",
+    "Claude-BugHunter skill up by 1590 stars",
+    "jingyaogong/minimind gained 696 stars recently",
+    "Last30days-skill added 754 stars",
+    "Google's stitch-skills up 468 stars",
+    "AutoClip gained 796 stars today"
+  ],
+  "ai-web": [
+    "Anthropic released 3 new AI research articles",
+    "OpenAI added a critical oversight article",
+    "New insights on multiagent systems published",
+    "18-year-old server vulnerability fixed",
+    "AI's role in business integration discussed",
+    "Anthropic focuses on cybersecurity vulnerabilities"
+  ],
+  "ai-hn": [
+    "Anthropic's lattice cryptography findings revealed",
+    "CrowdGPT's AI training model discussion trending",
+    "Quantum algorithms for lattices paper shared",
+    "Interest in AI collaboration models surges",
+    "Community debates implications of new AI tools",
+    "Concerns over AI's societal impact raised"
+  ],
+  "ai-arxiv": [
+    "Millie 2 enables large LLMs on mobile devices",
+    "New study on matrix-sign optimizers published",
+    "Research on LLMs leaking sensitive info",
+    "Safe AI methodologies for agents detailed",
+    "Frameworks for generative planning in robotics",
+    "Jailbreak detection advancements discussed"
+  ],
+  "ai-community": [
+    "Strategies to prevent AI abuse via user monitoring",
+    "Building community engagement bots outlined",
+    "Guardrails for LLMs against PII exposure proposed",
+    "Challenges in managing AI-enabled systems highlighted",
+    "Security configurations for community tools discussed",
+    "Pre-inference guardrails implementation covered"
+  ]
+}
