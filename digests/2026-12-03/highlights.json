@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released rust-v0.175.0-alpha.1",
+    "OpenClaw merged 202 PRs in the last 24h",
+    "Claude Code added 27 new issues in past day",
+    "OpenCode received 35 new issues and 15 closed",
+    "Gemini CLI released v0.73.0-preview.2",
+    "vLLM opened 50 new issues, 51 merged PRs"
+  ],
+  "ai-trending": [
+    "Claude-BugHunter leads in AI bug hunting frameworks",
+    "minimind allows training a 64M model in 2 hours",
+    "Firecrawl connects AI agents to vast info resources",
+    "openvinotoolkit/openvino hits 157 new stars today",
+    "cursor/plugins gains 232 stars for plugin extensibility",
+    "mjmirza/app-store-compliance aims at app compliance"
+  ],
+  "ai-web": [
+    "Anthropic introduced logic bug detection methods",
+    "Claude Fable 5 access restored globally",
+    "New research shows LLMs identify complex software errors",
+    "Advanced healthcare applications from Anthropic released",
+    "Claude models improved for coding and safety frameworks",
+    "Significant updates enhance AI model functionalities"
+  ],
+  "ai-hn": [
+    "GameMaker adopts Godot's AI policy shift",
+    "Discussion on AI's role in cybersecurity intensifies",
+    "Faster quantum algorithms using formal verification explored",
+    "CellGemma predicts cell responses for cancer research",
+    "Show HN: GoModel presents a LiteLLM alternative",
+    "Highlight on agents enhancing quantum algorithm efficiency"
+  ],
+  "ai-arxiv": [
+    "Research on stabilizing LLM reinforcement learning",
+    "Study critiques budget forcing in reasoning models",
+    "48 Laws of LLM Power benchmarks advisory behaviors",
+    "LLMs show decision-making advancements in uncertain environments",
+    "New hybrid systems integrate multimodal data and feedback",
+    "Autonomous agent frameworks are rapidly evolving"
+  ],
+  "ai-community": [
+    "AI agents transform coding and productivity workflows",
+    "Key insights on managing AI agents in teams",
+    "Agent engineering challenges traditional programming mindsets",
+    "AI agent swiftly diagnoses AWS infrastructure issues",
+    "OpenAI’s GPT-6.2 solves major cyber challenge",
+    "Growing discussions on best practices for AI integration"
+  ]
+}
