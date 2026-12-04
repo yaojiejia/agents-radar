@@ -1,1 +1,50 @@
-{}
+{
+  "ai-digest": [
+    "Claude Code v2.1.336 launched with improvements.",
+    "OpenAI Codex merged a PR for hints in tool namespaces.",
+    "OpenClaw achieved 198 new issues and 201 merged PRs.",
+    "Hermes Agent reached over 268,215 stars, showing popularity.",
+    "llama.cpp released 10 new versions in recent days.",
+    "OpenCode received 33 new issues in the last 24 hours."
+  ],
+  "ai-trending": [
+    "NousResearch/hermes-agent gains traction in AI assistance.",
+    "TauricResearch/TradingAgents on the rise for finance tools.",
+    "career-ops-hq/career-ops optimizes job application processes.",
+    "HKUDS/nanobot enhances personal productivity significantly.",
+    "Emerging AI tools focus on workflow automation improvements.",
+    "Demand for sophisticated AI agents reflects growing interest."
+  ],
+  "ai-web": [
+    "Anthropic launched Claude Science for scientific research.",
+    "Joint statement on post-quantum cryptography released.",
+    "Claude Science aims to streamline the research process.",
+    "Industry leaders call for improved internet security standards.",
+    "New articles from Anthropic contribute to evolving tech.",
+    "Claude Science consolidates tools for accelerated research."
+  ],
+  "ai-hn": [
+    "MiniMax-M4 offers an innovative multimodal learning model.",
+    "Discussion on AI's impact on freelance web development.",
+    "Code-driven AI illustrations spark debate in design.",
+    "Concerns arise over AI's effect on intellectual property.",
+    "Community discusses transitioning to AI-focused tech roles.",
+    "OpenAI's financial challenges create discussions on sustainability."
+  ],
+  "ai-arxiv": [
+    "New frameworks improve memory efficiency in AI systems.",
+    "Dataset standardizes evaluation for instruction-following LLMs.",
+    "Watermarking challenges model reliability in LLMs.",
+    "Research highlights advancements in language model alignment.",
+    "Agent-based systems showcase dynamic interaction capabilities.",
+    "Innovative techniques explored in language processing advancements."
+  ],
+  "ai-community": [
+    "Gemini Neon becomes a full video production tool.",
+    "Comparison of top LLM gateways for routing and security.",
+    "Detailed tool descriptions enhance selection processes.",
+    "Focus on AI tools' optimization in software development.",
+    "Security concerns in health tech driven by AI systems.",
+    "Discussions on improving AI productivity in daily workflows."
+  ]
+}

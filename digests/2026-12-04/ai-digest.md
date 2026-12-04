@@ -1,37 +1,37 @@
 # 📡 AI Ecosystem Digest — 2026-12-04
 
-> Generated 2026-12-03 21:59 UTC by [yaojiejia/agents-radar](https://github.com/yaojiejia/agents-radar)
+> Generated 2026-12-04 11:27 UTC by [yaojiejia/agents-radar](https://github.com/yaojiejia/agents-radar)
 
 ## 📊 24h Snapshot
 
 | Repo | ⭐ Stars | New Issues | Closed | Merged PRs | Releases |
 |------|---------|-----------|--------|-----------|----------|
-| [Claude Code](https://github.com/anthropics/claude-code) | 158,003 | 23 | 1 | 0 | 2 |
-| [OpenAI Codex](https://github.com/openai/codex) | 137,252 | 16 | 3 | 50 | 10 |
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | 109,565 | 0 | 0 | 2 | 1 |
-| [GitHub Copilot CLI](https://github.com/github/copilot-cli) | 11,500 | 18 | 7 | 0 | 4 |
-| [OpenCode](https://github.com/anomalyco/opencode) | 230,874 | 35 | 10 | 5 | 1 |
-| [Qwen Code](https://github.com/QwenLM/qwen-code) | 31,103 | 15 | 5 | 8 | 3 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 395,623 | 157 | 84 | 197 | 1 |
-| [Hermes Agent](https://github.com/nousresearch/hermes-agent) | 268,070 | 25 | 10 | 9 | 0 |
-| [vLLM](https://github.com/vllm-project/vllm) | 98,135 | 44 | 13 | 42 | 0 |
-| [SGLang](https://github.com/sgl-project/sglang) | 39,356 | 26 | 17 | 37 | 0 |
-| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,160 | 26 | 20 | 24 | 10 |
-| [Ollama](https://github.com/ollama/ollama) | 189,012 | 6 | 7 | 8 | 0 |
-| [LiteLLM](https://github.com/BerriAI/litellm) | 64,436 | 37 | 25 | 84 | 1 |
-| [Unsloth](https://github.com/unslothai/unsloth) | 80,704 | 29 | 3 | 270 | 0 |
-| [AIBrix](https://github.com/vllm-project/aibrix) | 5,225 | 2 | 6 | 2 | 0 |
-| [Semantic Router](https://github.com/vllm-project/semantic-router) | 6,619 | 19 | 6 | 2 | 0 |
+| [Claude Code](https://github.com/anthropics/claude-code) | 158,066 | 11 | 27 | 0 | 1 |
+| [OpenAI Codex](https://github.com/openai/codex) | 137,303 | 16 | 1 | 50 | 10 |
+| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | 109,586 | 0 | 0 | 1 | 1 |
+| [GitHub Copilot CLI](https://github.com/github/copilot-cli) | 11,504 | 11 | 6 | 0 | 4 |
+| [OpenCode](https://github.com/anomalyco/opencode) | 230,978 | 33 | 11 | 27 | 0 |
+| [Qwen Code](https://github.com/QwenLM/qwen-code) | 31,114 | 24 | 17 | 16 | 4 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 395,636 | 198 | 120 | 201 | 1 |
+| [Hermes Agent](https://github.com/nousresearch/hermes-agent) | 268,215 | 25 | 3 | 10 | 1 |
+| [vLLM](https://github.com/vllm-project/vllm) | 98,187 | 39 | 61 | 42 | 0 |
+| [SGLang](https://github.com/sgl-project/sglang) | 39,384 | 19 | 19 | 30 | 0 |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | 137,231 | 26 | 17 | 22 | 10 |
+| [Ollama](https://github.com/ollama/ollama) | 189,077 | 9 | 12 | 8 | 1 |
+| [LiteLLM](https://github.com/BerriAI/litellm) | 64,478 | 40 | 20 | 62 | 2 |
+| [Unsloth](https://github.com/unslothai/unsloth) | 80,782 | 26 | 6 | 168 | 3 |
+| [AIBrix](https://github.com/vllm-project/aibrix) | 5,228 | 3 | 1 | 3 | 0 |
+| [Semantic Router](https://github.com/vllm-project/semantic-router) | 6,625 | 19 | 15 | 1 | 0 |
 
 ---
 
 ## ✨ Highlights
 
-- **Claude Code** released versions [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) and [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335).
-- **OpenAI Codex** made significant progress with the merged PRs including [#65580](https://github.com/openai/codex/pull/65580) to refresh custom status lines and [#65578](https://github.com/openai/codex/pull/65578) to track legacy CLI config overrides.
-- **OpenClaw** released version [v2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2) and merged multiple PRs addressing UI and connectivity fixes.
-- **Qwen Code** saw high activity with new issues like [#19056](https://github.com/QwenLM/qwen-code/issues/19056) regarding CI failures, generating notable interest with 44 comments.
-- **LiteLLM** encountered several reported bugs including [#55987](https://github.com/BerriAI/litellm/issues/55987) related to message redaction, capturing user attention with 3 comments.
+- **Claude Code** released version [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336), addressing ongoing improvements.  
+- **OpenAI Codex** merged a significant PR, [#65680](https://github.com/openai/codex/pull/65680), adding names-only hints for deferred tool namespaces.  
+- **Gemini CLI** launched version [v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a) as part of its continuous delivery process.  
+- **OpenClaw** released version [v2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2) incorporating various bug fixes and enhancements.  
+- **Qwen Code** reported an unusually high engagement with issue [#19126](https://github.com/QwenLM/qwen-code/issues/19126), which has accrued 12 comments regarding CI failures.
 
 ---
 
@@ -39,61 +39,103 @@
 
 ### Claude Code (`anthropics/claude-code`)
 
-**Stars:** 158,003 · **Open issues:** 16,113 · **Last push:** <1h ago
+**Stars:** 158,066 · **Open issues:** 16,025 · **Last push:** 9h ago
 
-On December 4, 2026, Claude Code released version 2.1.336, which introduced hooks and a status line for settings managed in Anthropic's Enterprise Admin Console, along with support for base URLs on multiple cloud connections. Version 2.1.335 added the command `claude mcp add --web` for terminal users to add remote MCP servers as connectors and improved usability with tab completion for various commands. No pull requests were merged on this day, but several new issues were reported, notably issue #113656, which requests a feature to continue sessions across accounts without a prompt, and #113831, highlighting a bug where nearly 50% of the weekly Ultra limit was consumed within four hours without any activity.
+On December 4, 2026, Claude Code released version v2.1.336, introducing several enhancements including the addition of hooks and a status line to settings managed from Anthropic's Enterprise Admin Console, as well as support for base URLs on connections for Amazon Bedrock, Mantle, Google Cloud's Agent Platform, and Microsoft Foundry. There were no merged pull requests in the past 24 hours. Among the newly reported issues, a significant feature request was raised to increase the folder cap on the Desktop Code tab, while a bug was noted concerning organizations on hold for over two weeks with no human review possible. Additionally, users reported an issue with the VS Code extension failing to add a server on Windows due to an unknown option error.
 
 #### 🚀 New Releases
 - [v2.1.336](https://github.com/anthropics/claude-code/releases/tag/v2.1.336) v2.1.336
-- [v2.1.335](https://github.com/anthropics/claude-code/releases/tag/v2.1.335) v2.1.335
 
 #### 🐛 New Issues
-- [#113656](https://github.com/anthropics/claude-code/issues/113656) [FEATURE] Setting to continue a session after switching between my two accounts, without the "This session belongs to another account" prompt `enhancement` `platform:windows` `area:auth` 💬2
-- [#113831](https://github.com/anthropics/claude-code/issues/113831) [BUG] ~50% of weekly Ultra limit used in under 4 hours with no activity, and no way to trace it `bug` `platform:macos` `area:cost` 💬2
-- [#113695](https://github.com/anthropics/claude-code/issues/113695) Desktop (Code tab) 18.19841: typing/scrolling stalls — per-update scan over all held sessions incl. ~10k archived ones `bug` `platform:macos` `performance` `area:desktop` 💬2
-- [#113844](https://github.com/anthropics/claude-code/issues/113844) [FEATURE] Use UUIDv7 for newly created session IDs `enhancement`
-- [#113805](https://github.com/anthropics/claude-code/issues/113805) [BUG] Any settings `permissions.defaultMode` overrides the mode a session inherits (`--inherit-permission-mode`), so agent-view sessions lose the parent's permission mode `bug` `has repro` `platform:linux` `area:permissions` 💬1
-- [#113839](https://github.com/anthropics/claude-code/issues/113839) [BUG] Scheduled tasks: API trigger token can't be generated `bug` `has repro` `platform:macos` `regression`
-- [#113856](https://github.com/anthropics/claude-code/issues/113856) [BUG] Unrequested "__warming_v7__" / "__warming_v8__" sessions appear on my account, apparently counted against usage limits `bug` `platform:windows` `area:cost` `area:desktop`
-- [#113855](https://github.com/anthropics/claude-code/issues/113855) [BUG] Desktop Code tab: built-in Artifact tool retracted mid-session as "replaced" by claude-artifacts, which cannot open anything, while Artifact stays in the tools array `bug` `platform:macos` `area:tools` `area:mcp`
-- [#113853](https://github.com/anthropics/claude-code/issues/113853) [FEATURE] Desktop: comment on a selected region of a PDF in the file pane and send it to Claude `enhancement` `area:desktop`
-- [#113854](https://github.com/anthropics/claude-code/issues/113854) [BUG] Desktop Code tab: new "New" unread divider; sessions open at last-read position and no longer auto-scroll to bottom `bug` `has repro` `platform:windows` `regression`
-- [#113852](https://github.com/anthropics/claude-code/issues/113852) [BUG] `claude remote-control` (server mode) exits after a <3 min network outage, and the sessions it served cannot be brought back `bug` `platform:macos` `area:networking`
-- [#113851](https://github.com/anthropics/claude-code/issues/113851) Agent is unable to show user a multi-step interactive questionnaire card `bug` `area:tools`
-- [#113850](https://github.com/anthropics/claude-code/issues/113850) [Bug] Safeguard Incorrectly Blocks Benign Test and PR Requests `bug` `platform:macos` `area:security`
-- [#113849](https://github.com/anthropics/claude-code/issues/113849) Summarized thinking sometimes shows the summarizer refusing instead of a summary `bug` `area:model`
-- [#113848](https://github.com/anthropics/claude-code/issues/113848) Remote Control fails silently when the Claude Code sign-in expires, and the only fix needs physical access to the machine `enhancement` `platform:macos` `area:auth`
-- [#113785](https://github.com/anthropics/claude-code/issues/113785) [Opus 5.5 Medium] Ignored stop request, made homeserver to overheat, casing popped open due to heat `bug` `platform:linux` `area:model` `model`
-- [#113847](https://github.com/anthropics/claude-code/issues/113847) [Bug] Opus 5.5 safeguards flag non-cybersecurity session with false positive [cyber] API error `bug` `duplicate` `platform:macos` `area:model`
-- [#113846](https://github.com/anthropics/claude-code/issues/113846) You really need to get the "Bypass Permissions" issue straightened out on Windo… `bug` `platform:windows` `area:permissions`
-- [#113845](https://github.com/anthropics/claude-code/issues/113845) What happened: Project settings have no scheduled tasks toggle. Scheduled tasks… `bug` `platform:macos`
-- [#113843](https://github.com/anthropics/claude-code/issues/113843) [DOCS] plugins/README.md and issue template link to legacy docs.claude.com URLs and a deprecated npm install `bug` `documentation` `area:docs`
-- [#113842](https://github.com/anthropics/claude-code/issues/113842) [FEATURE] Desktop: keep Browser pane history per session and restore tabs lost when a dev server stops `enhancement` `area:desktop`
-- [#113841](https://github.com/anthropics/claude-code/issues/113841) Vou cancelar o plano, pois está cada vez menos uso, sério! `bug` `area:cost`
-- [#113840](https://github.com/anthropics/claude-code/issues/113840) [BUG] Cowork tool-server mode: plugin hooks can't identify the user (CLAUDE_CODE_USER_EMAIL unset, no oauthAccount in ~/.claude.json) `bug` `has repro` `area:auth` `area:hooks`
+- [#113870](https://github.com/anthropics/claude-code/issues/113870) [FEATURE] Desktop Code tab: raise the 6-folder cap on Settings > Code > Folders (or make it configurable) `enhancement` `platform:macos` `area:desktop` 💬2
+- [#113950](https://github.com/anthropics/claude-code/issues/113950) [BUG] Organization on Hold for 2+ Weeks – Appeal Stuck at "Review requested" – No Human Review Possible `invalid` 💬1
+- [#113964](https://github.com/anthropics/claude-code/issues/113964) [BUG] VS Code extension /mcp dialog fails with `error: unknown option '--scope'` when adding server on Windows `bug` `platform:windows` `area:mcp` `area:ide` 💬1
+- [#113978](https://github.com/anthropics/claude-code/issues/113978) [FEATURE] Voice dictation: add Urdu (ur) — Urdu speakers currently get Hindi/Devanagari text they cannot read `enhancement` `platform:linux` `platform:vscode` `area:vscode`
+- [#113985](https://github.com/anthropics/claude-code/issues/113985) Add Folder option for Projects(Beta) does not allow for new folders to be added. `bug`
+- [#113983](https://github.com/anthropics/claude-code/issues/113983) [VS Code] Render images inline in assistant messages and tool results `enhancement` `platform:macos` `area:ide` `platform:vscode`
+- [#113984](https://github.com/anthropics/claude-code/issues/113984) auto-close-duplicates and backfill-duplicate-comments scripts exit 0 when they fail `bug` `has repro` `area:tools`
+- [#113982](https://github.com/anthropics/claude-code/issues/113982) pour linatnt cela repond a mes demandes `bug` `needs-info`
+- [#113980](https://github.com/anthropics/claude-code/issues/113980) Upgrading a project to the new format removed browser access, and there's no wa… `enhancement` `area:chrome`
+- [#113981](https://github.com/anthropics/claude-code/issues/113981) Je ne reçois aucune notification pour la partie "Projets". `bug` `needs-info`
+- [#113979](https://github.com/anthropics/claude-code/issues/113979) [FEATURE] Desktop: session tool to move a side session under another session `enhancement` `area:agents` `area:desktop`
 
 #### 🔒 Closed Issues
-- [#113785](https://github.com/anthropics/claude-code/issues/113785) [Opus 5.5 Medium] Ignored stop request, made homeserver to overheat, casing popped open due to heat
+- [#90743](https://github.com/anthropics/claude-code/issues/90743) [FEATURE] Desktop: Add a keyboard shortcut to focus the chat composer
+- [#105136](https://github.com/anthropics/claude-code/issues/105136) [FEATURE] Desktop: add a keyboard shortcut to toggle the Session Rail
+- [#109546](https://github.com/anthropics/claude-code/issues/109546) Desktop terminal panel doesn't answer DA1, stalling fish 10s
+- [#113422](https://github.com/anthropics/claude-code/issues/113422) [BUG] Desktop silent update drops Remote Control on local Code sessions; restore pass doesn't run
+- [#106110](https://github.com/anthropics/claude-code/issues/106110) [FEATURE] Desktop: navigate the Ctrl+Tab session switcher with Up/Down arrow keys
+- [#97042](https://github.com/anthropics/claude-code/issues/97042) Queued prompts which are sent and queued after there are no available tokens for the current session, are deleted when the desktop app closes, even though draft (not sent) prompts survive
+- [#113870](https://github.com/anthropics/claude-code/issues/113870) [FEATURE] Desktop Code tab: raise the 6-folder cap on Settings > Code > Folders (or make it configurable)
+- [#110385](https://github.com/anthropics/claude-code/issues/110385) Desktop app (Windows), Code tab: "Walk through in diff" ignores a popped-out diff window and opens a docked pane
+- [#97940](https://github.com/anthropics/claude-code/issues/97940) bug: desktop slash menu lists /fast twice, once as "Custom command"
+- [#99491](https://github.com/anthropics/claude-code/issues/99491) [BUG] Windows desktop: Quick Entry keyboard shortcut stops working after every restart or update (startup skips it when legacyQuickEntryEnabled is false)
+- [#103806](https://github.com/anthropics/claude-code/issues/103806) [BUG] Desktop renders a stale transcript when session cwd is a symlink: one session id maps to two transcript files
+- [#102372](https://github.com/anthropics/claude-code/issues/102372) [BUG] Desktop file pane does not open scratchpad files when CLAUDE_CODE_TMPDIR is set
+- [#113706](https://github.com/anthropics/claude-code/issues/113706) [BUG] Desktop (Linux): Remote Control sessions never show the unread dot on the viewing machine
+- [#113375](https://github.com/anthropics/claude-code/issues/113375) [BUG] Desktop: local Code tab session gets the cloud execution-environment system prompt
+- [#113715](https://github.com/anthropics/claude-code/issues/113715) [GitHub integration] Malformed Authorization header blocks sign-in
+- [#113475](https://github.com/anthropics/claude-code/issues/113475) [FEATURE] Add keyboard shortcuts to increase/decrease reasoning effort level in Claude Desktop
+- [#110455](https://github.com/anthropics/claude-code/issues/110455) [Desktop] "Claude finished a task" notifications are always passive and silent, so they never appear on screen
+- [#113208](https://github.com/anthropics/claude-code/issues/113208) [BUG] Desktop app (macOS): "task complete" notifications never show a banner or play a sound — sent with passive interruption level
+- [#107187](https://github.com/anthropics/claude-code/issues/107187) [BUG] Desktop app: context recovery sends /compact itself after "Prompt is too long", ignoring DISABLE_AUTO_COMPACT / autoCompactEnabled=false, with no opt-out
+- [#109489](https://github.com/anthropics/claude-code/issues/109489) [BUG] Desktop app (Windows) leaks GDI objects during built-in browser downloads, crashes at ~10,000
+- [#96450](https://github.com/anthropics/claude-code/issues/96450) [BUG] Windows: idle sessions spin at ~1 core after a branch switch deletes the project's .claude/ — #77983 still reproduces on 2.1.280
+- [#112170](https://github.com/anthropics/claude-code/issues/112170) [BUG] Desktop: change_directory's move is dropped when a Stop hook runs longer than about 6 seconds
+- [#111426](https://github.com/anthropics/claude-code/issues/111426) [BUG] Desktop Code tab: bind_pr refuses GitLab MRs on repos in subgroups ("not a repository this session works in")
+- [#113133](https://github.com/anthropics/claude-code/issues/113133) Hidden <widget_context_hint> shows in the message bubble and is passed as command arguments when a message is a slash command
+- [#113131](https://github.com/anthropics/claude-code/issues/113131) [Desktop] Hidden <widget_context_hint> shows in the message bubble and is passed as command arguments for slash commands
+- [#106919](https://github.com/anthropics/claude-code/issues/106919) [Desktop] /goal clear sets a new goal instead of clearing it when a widget is open (widget_context_hint appended to command args)
+- [#108686](https://github.com/anthropics/claude-code/issues/108686) [BUG] Desktop (Code tab): can't rewind to the first prompt after /compact
 
 ### OpenAI Codex (`openai/codex`)
 
-**Stars:** 137,252 · **Open issues:** 29,435 · **Last push:** <1h ago
+**Stars:** 137,303 · **Open issues:** 29,487 · **Last push:** <1h ago
 
-On December 4, 2026, the latest release of OpenAI Codex included multiple updates to the Rust library, with versions ranging from rust-v0.175.0-alpha.17 to rust-v0.175.0-alpha.26. Among the key changes merged today, significant enhancements include the groundwork for caching web search metadata per turn (#65571), improvements in multi-agent skill guidance (#65551), and simplifications in the configuration tests to promote easier management across core features (#65540). Notably, a newly raised issue highlights a bug where homebrew-installed Codex prompts users to upgrade unnecessarily when already current (#65485).
+On December 4, 2026, the OpenAI Codex ecosystem saw the release of rust-v0.174.0, which introduced the ability to start and resume cloud chats using `codex --cloud` along with enhanced environment management in the terminal. Additionally, multiple alpha releases from rust-v0.176.0 to rust-v0.175.0-alpha.25 were made available. Notably, merged pull requests included enhancements for remote environment outage reporting, improved TUI paste detection, and preserving live replies during thread switches. A significant new issue reported that the selected model is at capacity, prompting users to try different models, indicating potential demand challenges.
 
 #### 🚀 New Releases
+- [rust-v0.174.0](https://github.com/openai/codex/releases/tag/rust-v0.174.0) 0.174.0
+- [rust-v0.176.0-alpha.5](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.5) 0.176.0-alpha.5
+- [rust-v0.176.0-alpha.4](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.4) 0.176.0-alpha.4
+- [rust-v0.176.0-alpha.3](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.3) 0.176.0-alpha.3
+- [rust-v0.176.0-alpha.2](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.2) 0.176.0-alpha.2
+- [rust-v0.176.0-alpha.1](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1) 0.176.0-alpha.1
+- [rust-v0.175.0-alpha.28](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.28) 0.175.0-alpha.28
+- [rust-v0.175.0-alpha.27](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.27) 0.175.0-alpha.27
 - [rust-v0.175.0-alpha.26](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26) 0.175.0-alpha.26
 - [rust-v0.175.0-alpha.25](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.25) 0.175.0-alpha.25
-- [rust-v0.175.0-alpha.24](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.24) 0.175.0-alpha.24
-- [rust-v0.175.0-alpha.23](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23) 0.175.0-alpha.23
-- [rust-v0.175.0-alpha.22](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22) 0.175.0-alpha.22
-- [rust-v0.175.0-alpha.21](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21) 0.175.0-alpha.21
-- [rust-v0.175.0-alpha.20](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.20) 0.175.0-alpha.20
-- [rust-v0.175.0-alpha.19](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.19) 0.175.0-alpha.19
-- [rust-v0.175.0-alpha.18](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.18) 0.175.0-alpha.18
-- [rust-v0.175.0-alpha.17](https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.17) 0.175.0-alpha.17
 
 #### ✅ Merged PRs
+- [#65680](https://github.com/openai/codex/pull/65680) Add names-only hints for deferred tool namespaces
+- [#65679](https://github.com/openai/codex/pull/65679) Report remote environment outages to the model
+- [#65667](https://github.com/openai/codex/pull/65667) Preview the first typed character during TUI paste detection
+- [#65665](https://github.com/openai/codex/pull/65665) Release unused startup sessions after switching tasks
+- [#65662](https://github.com/openai/codex/pull/65662) Use a single query for thread history search candidates
+- [#65659](https://github.com/openai/codex/pull/65659) Find and restore archived tasks in Agent Center
+- [#65651](https://github.com/openai/codex/pull/65651) Hide plugin and connector install tools in `codex exec`
+- [#65650](https://github.com/openai/codex/pull/65650) Reject `--output-schema` in `codex exec review`
+- [#65646](https://github.com/openai/codex/pull/65646) Keep live replies streaming when switching threads in the TUI
+- [#65644](https://github.com/openai/codex/pull/65644) Match Guardian v3 evidence routes by source ID
+- [#65630](https://github.com/openai/codex/pull/65630) Retain Guardian housekeeper history as complete batches
+- [#65610](https://github.com/openai/codex/pull/65610) Recover from route count mismatches in Guardian v3 housekeeping
+- [#65609](https://github.com/openai/codex/pull/65609) Enforce `allow_local` when initializing Codex sessions
+- [#65608](https://github.com/openai/codex/pull/65608) Add outbound MCP request hooks for extension servers
+- [#65607](https://github.com/openai/codex/pull/65607) Honor workspace permissions for TUI pull request lookups
+- [#65606](https://github.com/openai/codex/pull/65606) Preserve agent message phases in `codex exec --json`
+- [#65604](https://github.com/openai/codex/pull/65604) Fail early when codex exec needs OpenAI credentials
+- [#65601](https://github.com/openai/codex/pull/65601) Reduce oversized legacy notify payloads on Windows
+- [#65600](https://github.com/openai/codex/pull/65600) Preserve integer precision in MCP elicitation forms
+- [#65599](https://github.com/openai/codex/pull/65599) Refresh skill lists when effective plugins change
+- [#65597](https://github.com/openai/codex/pull/65597) Preserve JSON Schema constraints in Code Mode signatures
+- [#65596](https://github.com/openai/codex/pull/65596) Parse each app-server stdio message only once
+- [#65592](https://github.com/openai/codex/pull/65592) Extract model lookup and reasoning effort validation into protocol
+- [#65591](https://github.com/openai/codex/pull/65591) Show clearer file preview messages in the TUI sidebar
+- [#65590](https://github.com/openai/codex/pull/65590) Drain pending mouse reports on exit when startup DA1 times out
+- [#65589](https://github.com/openai/codex/pull/65589) Allow image edits to use references from multiple environments
+- [#65588](https://github.com/openai/codex/pull/65588) Derive `Clone` for critical path analytics event parameters
+- [#65586](https://github.com/openai/codex/pull/65586) Support non-interactive Cloud runs in `codex exec`
+- [#65585](https://github.com/openai/codex/pull/65585) Ignore late interrupts in the Guardian V2 WebSocket mock
 - [#65580](https://github.com/openai/codex/pull/65580) Refresh custom status lines on input changes and retry reads
 - [#65578](https://github.com/openai/codex/pull/65578) Track legacy CLI config override usage
 - [#65577](https://github.com/openai/codex/pull/65577) Cap MCP planned actions in synchronous Guardian reviews
@@ -115,222 +157,230 @@ On December 4, 2026, the latest release of OpenAI Codex included multiple update
 - [#65545](https://github.com/openai/codex/pull/65545) Simplify permission profile test setup
 - [#65544](https://github.com/openai/codex/pull/65544) Deduplicate agent and MCP configuration tests
 - [#65540](https://github.com/openai/codex/pull/65540) Share base configuration loaders across core tests
-- [#65533](https://github.com/openai/codex/pull/65533) Simplify requirements and TUI config test fixtures
-- [#65531](https://github.com/openai/codex/pull/65531) Skip guardian history checkpoints in reviewer compaction
-- [#65527](https://github.com/openai/codex/pull/65527) Keep the last duplicate channel description in Guardian routing
-- [#65522](https://github.com/openai/codex/pull/65522) Ignore unrouted channel descriptions in Guardian housekeeping
-- [#65520](https://github.com/openai/codex/pull/65520) Truncate oversized Guardian channel descriptions
-- [#65518](https://github.com/openai/codex/pull/65518) Wait for Codex CLI exit in the TypeScript turn failure test
-- [#65517](https://github.com/openai/codex/pull/65517) Organize configuration tests by behavior in `codex-config`
-- [#65514](https://github.com/openai/codex/pull/65514) Group core configuration tests by behavior
-- [#65511](https://github.com/openai/codex/pull/65511) Split core configuration tests into focused modules
-- [#65510](https://github.com/openai/codex/pull/65510) Deduplicate config layer loader test setup
-- [#65505](https://github.com/openai/codex/pull/65505) Move worktree hook tests into the config loader crate
-- [#65500](https://github.com/openai/codex/pull/65500) Move project trust tests into the config loader
-- [#65499](https://github.com/openai/codex/pull/65499) Move config layer selection and discovery tests to codex-config
-- [#65498](https://github.com/openai/codex/pull/65498) Move cloud config layer tests into `codex-config`
-- [#65496](https://github.com/openai/codex/pull/65496) Move macOS managed preferences loader tests to `codex-config`
-- [#65494](https://github.com/openai/codex/pull/65494) Move config layer precedence tests to `codex-config`
-- [#65493](https://github.com/openai/codex/pull/65493) Expose the startup tool allowlist on `CodexThread`
-- [#65492](https://github.com/openai/codex/pull/65492) Move managed requirements unit tests into codex-config
-- [#65488](https://github.com/openai/codex/pull/65488) Move config diagnostic tests into `codex-config`
-- [#65486](https://github.com/openai/codex/pull/65486) Move MCP and permission profile TOML tests to `codex-config`
-- [#65484](https://github.com/openai/codex/pull/65484) Move `ConfigToml` parsing tests into `codex-config`
-- [#65483](https://github.com/openai/codex/pull/65483) Move TUI config parsing tests to `codex-config`
-- [#65479](https://github.com/openai/codex/pull/65479) Ground Guardian v3 authorization in original instructions
-- [#65473](https://github.com/openai/codex/pull/65473) Respect thread auto-compaction settings in background compaction
-- [#65472](https://github.com/openai/codex/pull/65472) Exclude the config fixture from Bazel core library sources
-- [#65469](https://github.com/openai/codex/pull/65469) Reuse ConfigFixture in permission profile loader tests
-- [#65463](https://github.com/openai/codex/pull/65463) Share setup for managed permission profile tests
-- [#65438](https://github.com/openai/codex/pull/65438) Preserve model-facing ID aliases across workers and forks
-- [#65434](https://github.com/openai/codex/pull/65434) Require explicit tool targets in multi-environment turns
 
 #### 🐛 New Issues
-- [#65485](https://github.com/openai/codex/issues/65485) Homebrew-installed Codex repeatedly prompts to upgrade when the cask is already current `bug` `TUI` `CLI` 💬3
-- [#65455](https://github.com/openai/codex/issues/65455) [macOS desktop 33106] An active Local scheduled run displays the saved prompt twice before it has a result `bug` `app` `automations` 💬2
-- [#65566](https://github.com/openai/codex/issues/65566) Repeated cyber safety blocks interrupt authorized code reviews `bug` `code-review` `CLI` `safety-check` 💬2
-- [#65422](https://github.com/openai/codex/issues/65422) Clipboard copies do not reach the attached Herdr viewer when only HC_TERMINAL_ID identifies the session `bug` `TUI` `CLI` `remote` 💬2
-- [#65556](https://github.com/openai/codex/issues/65556) TUI: offer a keyboard action to open a local Markdown image when only its alt text is shown `enhancement` `TUI` `CLI` 💬2
-- [#65558](https://github.com/openai/codex/issues/65558) codex exec: explicit -m rejected as "not in accessible catalog" on a ChatGPT account that can use the same model in a newer CLI; default run does not surface the actual model `bug` `exec` `CLI` 💬2
-- [#65579](https://github.com/openai/codex/issues/65579) [Android Remote][Ubuntu] Completed chats stay locked by an idle app-server and cannot resume on either client `bug` `app-server` `remote` 💬1
-- [#65576](https://github.com/openai/codex/issues/65576) Dazed and Confused `bug` `app` `safety-check` 💬1
-- [#65574](https://github.com/openai/codex/issues/65574) [Windows] PDF preview path bar flickers as the leading ellipsis appears and disappears `bug` `windows-os` `app` 💬1
-- [#65567](https://github.com/openai/codex/issues/65567) TUI `/goal` errors show only "thread/goal/set failed in TUI" and drop the server's reason (e.g. "no goal exists") `bug` `TUI` `CLI` `app-server` 💬1
-- [#65573](https://github.com/openai/codex/issues/65573) Bring regular conversational ChatGPT into Codex with local file access and shared project memory `enhancement` `app` `subagent` `memory` 💬1
-- [#65568](https://github.com/openai/codex/issues/65568) communication between dot, codex and chat. 2 way. `enhancement` `app` `subagent` `app-server` 💬1
-- [#65581](https://github.com/openai/codex/issues/65581) Feature request: A built-in Design System workspace for Codex Pro `enhancement` `app` `memory`
-- [#65565](https://github.com/openai/codex/issues/65565) Codex subagent thresholds by subscription tier `enhancement` `rate-limits` `app` `subagent`
-- [#65423](https://github.com/openai/codex/issues/65423) Pasting two PNGs from File Explorer attaches only one image in Codex CLI `bug` `windows-os` `TUI` `CLI`
-- [#65346](https://github.com/openai/codex/issues/65346) TUI prints “Stop the current turn” when quitting an idle session `bug` `TUI` `CLI`
+- [#65639](https://github.com/openai/codex/issues/65639) Selected model is at capacity. Please try a different model. `bug` `rate-limits` `app` `performance` 💬7
+- [#65568](https://github.com/openai/codex/issues/65568) communication between dot, codex and chat. 2 way. `enhancement` `app` `subagent` `app-server` 💬3
+- [#65677](https://github.com/openai/codex/issues/65677) [Linux Desktop 26.1123.101703] Reproducible SIGILL (exit 132) prevented by explicitly setting CODEX_SQLITE_HOME `bug` `app` `app-server` 💬2
+- [#65681](https://github.com/openai/codex/issues/65681) New chat beside Recents can inherit the active project in Codex desktop `bug` `app` `session` 💬1
+- [#65670](https://github.com/openai/codex/issues/65670) Windows Defender detects Codex-generated PowerShell command as Trojan:Win32/RegPersis.B!MTB `bug` `windows-os` `tool-calls` `app` 💬1
+- [#65617](https://github.com/openai/codex/issues/65617) You updated my bios without knowing its consequences `bug` `model-behavior` `CLI` 💬1
+- [#65673](https://github.com/openai/codex/issues/65673) Repeated cybersecurity false positives during normal software development with GPT-6.2 Sol `bug` `windows-os` `CLI` `safety-check` 💬1
+- [#65530](https://github.com/openai/codex/issues/65530) Opening Settings with Azure provider triggers rapid cloud authentication retries and UI lag `bug` `auth` `azure` `app` 💬1
+- [#65668](https://github.com/openai/codex/issues/65668) [Windows][Work] New project chats lose local workflow continuity: folder selection, file actions, and project tools `bug` `windows-os` `tool-calls` `app` 💬1
+- [#65678](https://github.com/openai/codex/issues/65678) Codex fails to manage and terminate spawned Node.js processes, causing excessive memory consumption `bug` `app` `performance`
+- [#65676](https://github.com/openai/codex/issues/65676) codex exec --json / SDK: file_change events lose the destination of apply_patch file moves `bug` `exec` `CLI` `app-server`
+- [#65675](https://github.com/openai/codex/issues/65675) [Linux desktop] Pinyin letters intermittently split between the chat composer and candidate window with no clear trigger `bug` `app`
+- [#65674](https://github.com/openai/codex/issues/65674) [macOS][In-app browser] 1688 product and messaging origins blocked by site-safety gate `bug` `app` `browser`
+- [#65672](https://github.com/openai/codex/issues/65672) Windows Chrome extension: full-page screenshot repeatedly times out while DOM and viewport captures work `bug` `windows-os` `tool-calls` `app`
+- [#65671](https://github.com/openai/codex/issues/65671) [macOS] Python language server downloaded despite dependency installation being disabled `bug` `app` `config`
+- [#65669](https://github.com/openai/codex/issues/65669) App-server: thread/search misses text saved with JSON Unicode escapes `bug` `CLI` `app-server`
 
 #### 🔒 Closed Issues
-- [#65485](https://github.com/openai/codex/issues/65485) Homebrew-installed Codex repeatedly prompts to upgrade when the cask is already current
-- [#36804](https://github.com/openai/codex/issues/36804) codex exec --json: OTEL tool_result traces splice raw multi-line tool stdout into stderr, so stderr can carry text indistinguishable from the NDJSON protocol
-- [#43151](https://github.com/openai/codex/issues/43151) macOS desktop renderer stalls and reconnects while reasoning summaries update
+- [#65530](https://github.com/openai/codex/issues/65530) Opening Settings with Azure provider triggers rapid cloud authentication retries and UI lag
 
 ### Gemini CLI (`google-gemini/gemini-cli`)
 
-**Stars:** 109,565 · **Open issues:** 787 · **Last push:** 3h ago
+**Stars:** 109,586 · **Open issues:** 792 · **Last push:** <1h ago
 
-On December 4, 2026, Gemini CLI released version v0.73.0-nightly.20261203.gd2d10b90a, which includes a crucial update that introduces a time limit to web searches, stopping retries upon abort, contributed by @sanvisasanapuri. Additionally, the team merged two significant pull requests: #30598, which cherry-picked fixes to create version v0.73.0-preview.3, and #30593, which updated version v0.72.0 to v0.72.1 with similar adjustments. There were no new issues reported in the last 24 hours, marking a stable day for the project.
+On December 4, 2026, Gemini CLI released version v0.73.0-nightly.20261204.gd2d10b90a, which includes various updates since the previous nightly version. A significant merge was made with PR #30598, which cherry-picked changes from the previous patch version to create v0.73.0-preview.3, ensuring continuity and improvements in the earlier release. No new issues were reported in the last 24 hours, indicating a steady state for the project. Overall, the day focused on refining releases without any major disruptions.
 
 #### 🚀 New Releases
-- [v0.73.0-nightly.20261203.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261203.gd2d10b90a) Release v0.73.0-nightly.20261203.gd2d10b90a
+- [v0.73.0-nightly.20261204.gd2d10b90a](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261204.gd2d10b90a) Release v0.73.0-nightly.20261204.gd2d10b90a
 
 #### ✅ Merged PRs
 - [#30598](https://github.com/google-gemini/gemini-cli/pull/30598) fix(patch): cherry-pick d2d10b9 to release/v0.73.0-preview.2-pr-30415 to patch version v0.73.0-preview.2 and create version 0.73.0-preview.3
-- [#30593](https://github.com/google-gemini/gemini-cli/pull/30593) fix(patch): cherry-pick d2d10b9 to release/v0.72.0-pr-30415 to patch version v0.72.0 and create version 0.72.1
 
 ### GitHub Copilot CLI (`github/copilot-cli`)
 
-**Stars:** 11,500 · **Open issues:** 2,192 · **Last push:** 1h ago
+**Stars:** 11,504 · **Open issues:** 2,195 · **Last push:** 10h ago
 
-On December 4, 2026, GitHub Copilot CLI released version 1.0.121-0, introducing the ability to install marketplace plugins from HTTPS ZIP archives with optional SHA-256 verification and enhancing the dashboard experience by unifying `/settings` and `/config`. Additionally, version 1.0.120 added the `--extension-preload` flag for loading trusted Node.js modules, improving usability for local CLI sessions. Noteworthy bug fixes included preventing duplicate MCP policy warnings and ensuring correct warnings on non-interactive runs. Among new issues, #5651 emerged as a notable concern, addressing the repeated need for interactive re-sign-in for remote MCP servers due to issues with OAuth credentials.
+On December 4, 2026, GitHub Copilot CLI released version 1.0.121-2, which fixed the issue of follow-up questions failing to display with uppercase field types and improved user experience by showing rate-limit reset times in local time zones. This version also ensured that background sub-agents remain available after a restart and maintained connectivity for MCP servers during list-change subscription recs. In addition, version 1.0.121-1 introduced a new `transparentBackground` setting and immediate reporting for sandbox startup failures, while version 1.0.121-0 allowed the installation of marketplace plugins from HTTPS ZIP archives with SHA-256 verification. Notably, several new issues emerged, including #5674, which addresses a failure in OAuth discovery when using an API gateway that requires a key header, highlighting ongoing challenges in managing integration.
 
 #### 🚀 New Releases
+- [v1.0.121-2](https://github.com/github/copilot-cli/releases/tag/v1.0.121-2) 1.0.121-2
+- [v1.0.121-1](https://github.com/github/copilot-cli/releases/tag/v1.0.121-1) 1.0.121-1
 - [v1.0.121-0](https://github.com/github/copilot-cli/releases/tag/v1.0.121-0) 1.0.121-0
 - [v1.0.120](https://github.com/github/copilot-cli/releases/tag/v1.0.120) 1.0.120
-- [v1.0.120-2](https://github.com/github/copilot-cli/releases/tag/v1.0.120-2) 1.0.120-2
-- [v1.0.120-1](https://github.com/github/copilot-cli/releases/tag/v1.0.120-1) 1.0.120-1
 
 #### 🐛 New Issues
+- [#5674](https://github.com/github/copilot-cli/issues/5674) MCP OAuth discovery ignores the server's configured headers (fails behind an API gateway that requires a key header) `triage`
+- [#5673](https://github.com/github/copilot-cli/issues/5673) Session wedged after model retirement: model_switch compaction runs on the retired model and fails with 400 model_not_supported 💬1
 - [#5667](https://github.com/github/copilot-cli/issues/5667) . `triage` `invalid` 💬1
-- [#5651](https://github.com/github/copilot-cli/issues/5651) Remote MCP servers repeatedly require interactive re-sign-in: persisted OAuth credentials become unreadable, cached refresh grants are lost `triage:needs-human` 💬1
-- [#5655](https://github.com/github/copilot-cli/issues/5655) `preToolUse` and `permissionRequest` report different `toolName` for the same MCP tool call (`server-tool` vs `server/tool`), so one matcher can't cover both `area:plugins` `area:mcp` 💬1
-- [#5669](https://github.com/github/copilot-cli/issues/5669) Feature request: setting to raise the 50 image per session limit (for example to 500) `triage`
-- [#5668](https://github.com/github/copilot-cli/issues/5668) Download the Copilot Desktop App `triage`
-- [#5666](https://github.com/github/copilot-cli/issues/5666) Restore option to show full, persistent reasoning output (not a 2-line rolling summary) `triage`
-- [#5665](https://github.com/github/copilot-cli/issues/5665) Recurring /every schedule silently misses trigger despite active session on macOS `triage`
-- [#5662](https://github.com/github/copilot-cli/issues/5662) [Windows] --sandbox gives powershell an open stdin pipe, causing pathless rg to block indefinitely and stall session completion `triage`
-- [#5664](https://github.com/github/copilot-cli/issues/5664) Final answer hidden: Opus 5.5 `narration` block shown as reasoning, and since 1.0.118 task_complete summary no longer repeats it `triage`
-- [#5663](https://github.com/github/copilot-cli/issues/5663) Copying text removes spaces at the beginning of lines `triage`
-- [#5661](https://github.com/github/copilot-cli/issues/5661) OTel: document and stabilise gen_ai.tool.call.arguments schema per built-in tool `triage`
-- [#5660](https://github.com/github/copilot-cli/issues/5660) OTel: emit url.full/server.address and file.path on execute_tool spans without full content capture `triage`
-- [#5658](https://github.com/github/copilot-cli/issues/5658) OTel: emit provenance (source, path, SHA-256) for loaded hooks, skills, custom agents, plugins and MCP configs `triage`
-- [#5659](https://github.com/github/copilot-cli/issues/5659) OTel: include MCP server transport, command and remote host on mcp.server.lifecycle events `triage`
-- [#5657](https://github.com/github/copilot-cli/issues/5657) OTel: emit active permission mode and per-call approval outcome (auto-approved / user-approved / denied) `triage`
-- [#5656](https://github.com/github/copilot-cli/issues/5656) host.publishSession fails with "published session metadata conflicts with its catalog identity" when workspace.yaml cwd diverges from AHP catalog working_directory `area:sessions` `area:platform-windows`
-- [#5654](https://github.com/github/copilot-cli/issues/5654) `--resume` holds the entire events.jsonl in native memory: grows ~3 KB/event, reaches 13 GB (synthetic repro included) `area:sessions`
-- [#5653](https://github.com/github/copilot-cli/issues/5653) OTel: `chat` span trace context is not propagated to outbound model requests (missing `traceparent` on `llmInference.httpRequestStart` / model HTTP headers) `area:non-interactive`
+- [#5672](https://github.com/github/copilot-cli/issues/5672) Still reproduces in 1.0.120: memory spike / `auth_change` telemetry-consent loop when opening an AHP-hosted session (follow-up to #5577) `triage`
+- [#5671](https://github.com/github/copilot-cli/issues/5671) `showReasoning` / Ctrl+T no longer expands finished reasoning; thoughts can't be shown without expanding every tool call `area:configuration` `area:terminal-rendering`
+- [#5670](https://github.com/github/copilot-cli/issues/5670) Built-in edit schema omits required old_str and new_str arguments `area:tools`
+- [#5669](https://github.com/github/copilot-cli/issues/5669) Feature request: setting to raise the 50 image per session limit (for example to 500) `area:context-memory` `area:configuration`
+- [#5668](https://github.com/github/copilot-cli/issues/5668) Download the Copilot Desktop App
+- [#5666](https://github.com/github/copilot-cli/issues/5666) Restore option to show full, persistent reasoning output (not a 2-line rolling summary) `area:terminal-rendering`
+- [#5665](https://github.com/github/copilot-cli/issues/5665) Recurring /every schedule silently misses trigger despite active session on macOS `area:sessions`
+- [#5664](https://github.com/github/copilot-cli/issues/5664) Final answer hidden: Opus 5.5 `narration` block shown as reasoning, and since 1.0.118 task_complete summary no longer repeats it `area:agents` `area:models`
 
 #### 🔒 Closed Issues
 - [#5577](https://github.com/github/copilot-cli/issues/5577) v1.0.115 remote CLI session switch hangs with reported memory leak and an auth-change log storm
 - [#4805](https://github.com/github/copilot-cli/issues/4805) Sessions become unrevivable: a stale `inuse.<pid>.lock` from a crashed host is never reclaimed on open
-- [#3430](https://github.com/github/copilot-cli/issues/3430) Esc in /tasks overlay also dismisses active question prompt
+- [#2129](https://github.com/github/copilot-cli/issues/2129) Loop / Scheduled commands to allow long-running tasks
+- [#5673](https://github.com/github/copilot-cli/issues/5673) Session wedged after model retirement: model_switch compaction runs on the retired model and fails with 400 model_not_supported
 - [#5667](https://github.com/github/copilot-cli/issues/5667) .
-- [#4032](https://github.com/github/copilot-cli/issues/4032) AI Credit Usage for uninstalling a plugin.
-- [#924](https://github.com/github/copilot-cli/issues/924) session list is painfull to go though with only 10 items
 - [#5632](https://github.com/github/copilot-cli/issues/5632) Google Workspace MCP: no way to provide a confidential OAuth client secret ("client_secret is missing" after #4606 fix)
 
 ### OpenCode (`anomalyco/opencode`)
 
-**Stars:** 230,874 · **Open issues:** 4,201 · **Last push:** <1h ago
+**Stars:** 230,978 · **Open issues:** 4,156 · **Last push:** <1h ago
 
-On December 4, 2026, OpenCode released version 2.4.4, introducing key features such as Custom Model Responses in HTTP Hooks, which enables plugins to respond directly to model HTTP requests, as well as a new pop-out settings window with a live color swatch theme picker. Significant merged pull requests included fixes for Safari display of legal pages, improvements to handling lost reply streams in MCP tool calls, and ensuring agent() and llm() are only offered when an implementation is registered. Notably, a new issue has arisen regarding a malfunctioning feature, referenced as no funsiona, garnering eight comments and indicating user frustration. Additional critical bugs related to session management and desktop permissions have also been reported, highlighting areas that may require urgent attention.
-
-#### 🚀 New Releases
-- [v2.4.4](https://github.com/anomalyco/opencode/releases/tag/v2.4.4) v2.4.4
+There were no new releases today for OpenCode, but the development team made significant progress with 17 merged pull requests. Notable updates included enhancements to the AI functionalities, such as the introduction of the OpenCode provider for every API format (#68233) and a new cancel tool for background tasks (#68207). Additionally, fixes were made to improve the user experience, including keeping focused question answers on Ctrl+Enter (#68026) and maintaining server model order in various settings (#68247). Among the new issues, a particularly noteworthy entry (#68216) reported that the TUI's take-back and staged undo features could irreversibly commit a revert, highlighting a potential risk that needs addressing.
 
 #### ✅ Merged PRs
-- [#68124](https://github.com/anomalyco/opencode/pull/68124) fix(site): print the legal pages correctly in Safari
-- [#68117](https://github.com/anomalyco/opencode/pull/68117) docs(enterprise): hardening template for managed fleets
-- [#68068](https://github.com/anomalyco/opencode/pull/68068) fix(core): fail an MCP tool call whose reply stream is lost instead of waiting for the deadline
-- [#67381](https://github.com/anomalyco/opencode/pull/67381) fix(core): offer agent() and llm() only when an implementation is registered
-- [#67070](https://github.com/anomalyco/opencode/pull/67070) fix(core): stop a machine process whose output can't be resumed
+- [#68240](https://github.com/anomalyco/opencode/pull/68240) fix(tui): open the composer on running subagents first
+- [#68248](https://github.com/anomalyco/opencode/pull/68248) fix(cli-rs): keep a toggled group's header on its line
+- [#68247](https://github.com/anomalyco/opencode/pull/68247) fix(cli-rs): keep the server's model order in the mini picker and ACP
+- [#68246](https://github.com/anomalyco/opencode/pull/68246) fix(cli-rs): keep vertical tabs vertical at every width
+- [#68245](https://github.com/anomalyco/opencode/pull/68245) fix(cli-rs): keep idle tabs still when the rail opens
+- [#68249](https://github.com/anomalyco/opencode/pull/68249) test(cli-rs): wait for the app's tasks before recording a twin step
+- [#68244](https://github.com/anomalyco/opencode/pull/68244) fix(cli-rs): keep server order for tied model search results
+- [#68026](https://github.com/anomalyco/opencode/pull/68026) fix(app): keep focused question answers on Ctrl+Enter
+- [#68239](https://github.com/anomalyco/opencode/pull/68239) fix(ai): accept hosted tools in ai.loop types
+- [#68233](https://github.com/anomalyco/opencode/pull/68233) feat(ai): OpenCode provider for every API format
+- [#68232](https://github.com/anomalyco/opencode/pull/68232) fix(ai): end schema loops with the answer when sibling tools run in the same step
+- [#68207](https://github.com/anomalyco/opencode/pull/68207) feat(core): add a cancel tool for background work
+- [#68228](https://github.com/anomalyco/opencode/pull/68228) fix(core): keep MCP skills of servers with / in their name, and resolve unlisted skill attachments
+- [#68230](https://github.com/anomalyco/opencode/pull/68230) fix(ai): linear tool-argument streaming and complete loop tool answers
+- [#68229](https://github.com/anomalyco/opencode/pull/68229) fix(ai): keep automatic cache placements for omitted cache keys
+- [#68213](https://github.com/anomalyco/opencode/pull/68213) fix(cli-rs): port redo prompt clear, mid-stream text, interrupt disarm and WSL paths
+- [#68225](https://github.com/anomalyco/opencode/pull/68225) refactor(ai): name the Gemini API generate-content
+- [#68212](https://github.com/anomalyco/opencode/pull/68212) feat(ai): provider kind accessors, hide media routes, promote speech and transcription
+- [#68210](https://github.com/anomalyco/opencode/pull/68210) feat(ai): report every modality's usage on one Usage type
+- [#68067](https://github.com/anomalyco/opencode/pull/68067) fix(core): keep MCP skills listed while their server is down
+- [#68209](https://github.com/anomalyco/opencode/pull/68209) feat(ai): one job shape for image, video and transcription
+- [#67974](https://github.com/anomalyco/opencode/pull/67974) chore(cli-rs): pin psychoscript to the 0.2 integration branch
+- [#68204](https://github.com/anomalyco/opencode/pull/68204) fix(codemode): allow values nested up to 256 levels
+- [#68182](https://github.com/anomalyco/opencode/pull/68182) fix(ai): send thinking back exactly as the endpoint streamed it
+- [#68193](https://github.com/anomalyco/opencode/pull/68193) refactor(ai): keep Api internals private, auth as data, option types from schemas
+- [#68198](https://github.com/anomalyco/opencode/pull/68198) fix(cli): wait for background scripts in opencode run, and say how a backgrounded script reports back
+- [#68199](https://github.com/anomalyco/opencode/pull/68199) feat(core): support local paths in machine.copy and machine.move
 
 #### 🐛 New Issues
-- [#67994](https://github.com/anomalyco/opencode/issues/67994) no funsiona `triaging` `type/bug` `area/network` 💬8
-- [#68057](https://github.com/anomalyco/opencode/issues/68057) [BUG] Usage with deepskeek v4.1 Flash 1017 `pending close` `triaging` `type/bug` `area/service` 💬5
+- [#68216](https://github.com/anomalyco/opencode/issues/68216) TUI take-back and staged undo can irreversibly commit a revert (v2.4.4) `severity:high` `type/bug` `status/repro-simulated` `area/tui` 💬5
+- [#68022](https://github.com/anomalyco/opencode/issues/68022) [FEATURE]: Agent dock — persistent bot list in Desktop/Web (avatars, per-agent memory, multi-agent channels) `type/feature` `area/desktop` `version/v2` 💬3
+- [#68191](https://github.com/anomalyco/opencode/issues/68191) [FEATURE]: tui: add tabs.scope "location" so the tab strip only shows session of current directory `type/feature` `area/tui` `version/v2` `platform/windows` 💬3
+- [#68234](https://github.com/anomalyco/opencode/issues/68234) desktop: make attached image previews keyboard accessible `type/bug` `status/repro-simulated` `area/desktop` `version/v2` 💬3
 - [#68060](https://github.com/anomalyco/opencode/issues/68060) V2 drops unsigned thinking blocks for Anthropic-compatible providers, with no config to keep them `type/bug` `status/repro-simulated` `area/providers` `version/v2` 💬3
-- [#67916](https://github.com/anomalyco/opencode/issues/67916) core(jobs): subagent job stays running after the child session completes successfully `type/bug` `area/core` `version/v2` `platform/windows` 💬3
-- [#68056](https://github.com/anomalyco/opencode/issues/68056) [BUG]: Desktop permission modal replaces the request on screen instead of queueing FIFO `pending close` `triaging` `type/bug` `area/desktop` 💬3
-- [#68040](https://github.com/anomalyco/opencode/issues/68040) Desktop: permission prompt for a long command fills the window and can't be scrolled `type/bug` `status/repro-simulated` `area/desktop` `version/v2` 💬3
-- [#68115](https://github.com/anomalyco/opencode/issues/68115) tui: option to show the session's agent in the tab subtitle `type/feature` `area/tui` `version/v2` `platform/linux` 💬2
-- [#68116](https://github.com/anomalyco/opencode/issues/68116) Session auto-title can overwrite a manual rename to the same text `status/repro-simulated` 💬2
-- [#68109](https://github.com/anomalyco/opencode/issues/68109) core: interrupted retry backoff or restart can leave an assistant step open `status/repro-simulated` 💬2
-- [#68119](https://github.com/anomalyco/opencode/issues/68119) [FEATURE]: desktop: show project icons on session rows in New navigation `triaging` `type/bug` `area/desktop` `version/v2` 💬2
-- [#68096](https://github.com/anomalyco/opencode/issues/68096) tui: redo leaves the undone prompt in the composer `status/repro-simulated` 💬2
-- [#68076](https://github.com/anomalyco/opencode/issues/68076) core: a declined tool does not abort its running sibling `status/repro-simulated` 💬2
-- [#68088](https://github.com/anomalyco/opencode/issues/68088) core: moving an idle session starts an unsolicited model turn `status/repro-simulated` 💬2
-- [#68084](https://github.com/anomalyco/opencode/issues/68084) tui: an escape armed in one run interrupts the next run on its first press `status/repro-simulated` 💬2
-- [#68078](https://github.com/anomalyco/opencode/issues/68078) core: deleting or moving a session leaves pending forms and permissions unanswerable `reproduced` 💬2
-- [#68072](https://github.com/anomalyco/opencode/issues/68072) core: duplicate caller-supplied permission request ID returns 500 instead of 409 `reproduced` 💬2
-- [#67992](https://github.com/anomalyco/opencode/issues/67992) Nothing happens after message 'Model does not support image modality' `triaging` `type/bug` `area/providers` `platform/windows` 💬2
-- [#68058](https://github.com/anomalyco/opencode/issues/68058) tui: reasoning expand renders the whole thinking block inline with no height bound `type/feature` `area/tui` `version/v2` `platform/linux` 💬2
-- [#68025](https://github.com/anomalyco/opencode/issues/68025) New question UI can submit a hovered option instead of the typed answer `type/bug` `status/repro-simulated` `area/web` `version/v2` 💬2
-- [#68049](https://github.com/anomalyco/opencode/issues/68049) Automations labels a cron schedule that skips :45 as Every 15 minutes `type/bug` `status/repro-simulated` `area/web` `version/v2` 💬2
-- [#68048](https://github.com/anomalyco/opencode/issues/68048) desktop: session tab list stops persisting after launch, restart restores a stale strip `type/bug` `status/repro-simulated` `area/desktop` `version/v2` 💬2
-- [#68001](https://github.com/anomalyco/opencode/issues/68001) tui: pasted Windows screenshot paths are not resolved as attachments in WSL `type/bug` `status/repro-simulated` `area/tui` `version/v2` 💬2
-- [#68121](https://github.com/anomalyco/opencode/issues/68121) desktop: Go provider not grouped under the Console account header in the model picker `type/bug` `area/desktop` `inference/go` `version/v2` 💬1
-- [#68110](https://github.com/anomalyco/opencode/issues/68110) core: SharedCache ages a slow load's result from load start instead of delivery `bug` `core` `status/repro-plausible` 💬1
-- [#68089](https://github.com/anomalyco/opencode/issues/68089) core: a prompt admitted during delete starts a new turn and hangs DELETE 💬1
-- [#68105](https://github.com/anomalyco/opencode/issues/68105) web: no way to show local images inline in chat over remote connections (markdown media 401, tool images collapsed) `type/feature` `area/web` `version/v2` `platform/windows` 💬1
-- [#68101](https://github.com/anomalyco/opencode/issues/68101) app: a timed-out provider or agent catalog read never retries, so a draft holds Enter forever `status/repro-plausible` 💬1
-- [#68087](https://github.com/anomalyco/opencode/issues/68087) tui: add vision indicator for image/screenshot-capable models `type/feature` `area/tui` `version/v2` `platform/macos` 💬1
-- [#68070](https://github.com/anomalyco/opencode/issues/68070) fs.read API returns FileNotFoundError for existing files with non-ASCII (Cyrillic) path on Windows; ASCII paths work `triaging` `type/bug` `area/sdk-api` `version/v2` 💬1
-- [#68069](https://github.com/anomalyco/opencode/issues/68069) [FEATURE]: count PDFs in the request media budget `type/feature` `area/core` `version/v2` 💬1
-- [#68065](https://github.com/anomalyco/opencode/issues/68065) [FEATURE]: desktop: allow sorting pinned threads in the sidebar `type/feature` `area/desktop` `version/v2` 💬1
-- [#68066](https://github.com/anomalyco/opencode/issues/68066) [FEATURE]: inline MP3 player for audio files in sessions `type/feature` `area/web` `version/v2` 💬1
-- [#68063](https://github.com/anomalyco/opencode/issues/68063) desktop: Go usage meter missing when the opencode group has only free models `type/bug` `status/repro-plausible` `area/providers` `inference/go` 💬1
-- [#68055](https://github.com/anomalyco/opencode/issues/68055) [FEATURE]: Offer to widen a permission rule after repeated identical approvals `type/feature` `area/core` `version/v2` `platform/macos` 💬1
-- [#68050](https://github.com/anomalyco/opencode/issues/68050) [FEATURE]:Set Context limit `type/support` `area/core` 💬1
+- [#68235](https://github.com/anomalyco/opencode/issues/68235) [FEATURE]: Show the scrollbar on the permission prompt's command list `type/feature` `area/desktop` `version/v2` 💬2
+- [#68181](https://github.com/anomalyco/opencode/issues/68181) compaction: pre-turn auto compaction runs on opencode/big-pickle and switches the session model `type/bug` `area/core` `inference/free-tier` `version/v2` 💬2
+- [#68218](https://github.com/anomalyco/opencode/issues/68218) session: text of a step with a tool call is not stored, turn ends with an empty stop `triaging` `type/bug` `area/sessions-storage` `version/v2` 💬2
+- [#68215](https://github.com/anomalyco/opencode/issues/68215) [FEATURE]: acp: advertise skills as /skills:<id> so they are distinguishable from commands `type/feature` `area/ide-acp` `version/v2` `platform/macos` 💬2
+- [#68220](https://github.com/anomalyco/opencode/issues/68220) desktop: identify attachments in remove button names `type/bug` `status/repro-simulated` `area/desktop` `version/v2` 💬2
+- [#68169](https://github.com/anomalyco/opencode/issues/68169) [FEATURE]: Per-session attribution of agent commits and PRs `type/feature` `area/plugins` `version/v2` `platform/macos` 💬2
+- [#68195](https://github.com/anomalyco/opencode/issues/68195) [Bug] Pasting text from Microsoft Word into the chat input inserts an image instead of text `type/bug` `status/repro-simulated` `area/desktop` `version/v2` 💬2
+- [#68156](https://github.com/anomalyco/opencode/issues/68156) [FEATURE]: prevent risk deletion of disk data `triaging` `type/bug` `area/core` `version/v2` 💬2
+- [#68143](https://github.com/anomalyco/opencode/issues/68143) service: mobile setup launchd job restarts service every ~10s, killing all active sessions `triaging` `type/bug` `area/service` `version/v2` 💬2
+- [#68127](https://github.com/anomalyco/opencode/issues/68127) desktop: patch rejected despite loaded edit allow rule `triaging` `type/bug` `area/core` `version/v2` 💬2
+- [#68243](https://github.com/anomalyco/opencode/issues/68243) tui: PageUp/PageDown and Home/End scroll the transcript instead of moving the cursor in the prompt `type/feature` `area/tui` `version/v2` `platform/linux` 💬1
+- [#68237](https://github.com/anomalyco/opencode/issues/68237) [Bug]: Web UI: Pressing Ctrl+<key> with Caps Lock active triggers Ctrl+Shift+<key> shortcuts `type/bug` `area/web` `version/v2` `platform/windows` 💬1
+- [#68226](https://github.com/anomalyco/opencode/issues/68226) [FEATURE]: in-app browser: per-origin insecure-certificate opt-in for private/lab HTTPS endpoints `type/feature` `area/desktop` `version/v2` `platform/windows` 💬1
+- [#68224](https://github.com/anomalyco/opencode/issues/68224) [FEATURE]: TUI plugin API for inline composer diagnostics `type/feature` `area/plugins` `version/v2` 💬1
+- [#68223](https://github.com/anomalyco/opencode/issues/68223) [FEATURE]: acp: delegate file edits and shell commands to client fs/terminal capabilities `type/feature` `area/ide-acp` `version/v2` `platform/macos` 💬1
+- [#68221](https://github.com/anomalyco/opencode/issues/68221) [FEATURE]: Hold phone push notifications while I'm active on my computer `type/feature` `area/core` `version/v2` `platform/linux` 💬1
+- [#68214](https://github.com/anomalyco/opencode/issues/68214) config: `agents.<id>.permission` ignored in `opencode run --auto` (deprecated `agent.<id>` key works) `type/bug` `area/core` `version/v2` `platform/windows` 💬1
+- [#68211](https://github.com/anomalyco/opencode/issues/68211) [FEATURE]: acp: model labels truncate the model name — use compact provider names and add metadata descriptions `type/feature` `area/ide-acp` `version/v2` `platform/macos` 💬1
+- [#68208](https://github.com/anomalyco/opencode/issues/68208) claude-agent: tool calls aren't streamed, so edit/write cards appear only after the full input is generated `type/feature` `area/providers` `version/v2` `platform/macos` 💬1
+- [#68206](https://github.com/anomalyco/opencode/issues/68206) Sidebar width `triaging` `type/bug` `area/desktop` 💬1
+- [#68202](https://github.com/anomalyco/opencode/issues/68202) Desktop v2: allow disabling recurring update checks on restricted networks `type/feature` `area/desktop` `version/v2` `platform/windows` 💬1
+- [#68201](https://github.com/anomalyco/opencode/issues/68201) [Bug] Mermaid display bug in TUI `triaging` `type/bug` `area/tui` 💬1
+- [#68200](https://github.com/anomalyco/opencode/issues/68200) desktop: renderer process gone (exitCode -36861) during GPU TDR on Windows `type/feature` `area/desktop` `version/v2` `platform/windows` 💬1
+- [#68196](https://github.com/anomalyco/opencode/issues/68196) [FEATURE]: Expose resolved move paths and post-format identity to V2 tool hooks `type/feature` `area/plugins` `version/v2` 💬1
+- [#68194](https://github.com/anomalyco/opencode/issues/68194) Responses: DataInspectionFailed is classified as retryable 500, causing repeated blocked requests `type/bug` `area/providers` `version/v1` `platform/linux` 💬1
+- [#68187](https://github.com/anomalyco/opencode/issues/68187) Feedback: When the agent edits a markdown file, it forces it to switch to preview mode when I was on code mode. `type/feature` `area/desktop` `version/v2` 💬1
+- [#68179](https://github.com/anomalyco/opencode/issues/68179) desktop: console workspace is parsed out of provider names 💬1
+- [#68178](https://github.com/anomalyco/opencode/issues/68178) 新增文件时，文件树中不会立即显示，需要切换会话后才会显示 `type/bug` 💬1
 
 #### 🔒 Closed Issues
-- [#67994](https://github.com/anomalyco/opencode/issues/67994) no funsiona
-- [#67916](https://github.com/anomalyco/opencode/issues/67916) core(jobs): subagent job stays running after the child session completes successfully
-- [#68040](https://github.com/anomalyco/opencode/issues/68040) Desktop: permission prompt for a long command fills the window and can't be scrolled
-- [#68119](https://github.com/anomalyco/opencode/issues/68119) [FEATURE]: desktop: show project icons on session rows in New navigation
-- [#67992](https://github.com/anomalyco/opencode/issues/67992) Nothing happens after message 'Model does not support image modality'
-- [#68025](https://github.com/anomalyco/opencode/issues/68025) New question UI can submit a hovered option instead of the typed answer
-- [#68049](https://github.com/anomalyco/opencode/issues/68049) Automations labels a cron schedule that skips :45 as Every 15 minutes
-- [#68001](https://github.com/anomalyco/opencode/issues/68001) tui: pasted Windows screenshot paths are not resolved as attachments in WSL
-- [#65389](https://github.com/anomalyco/opencode/issues/65389) [FEATURE]: run an automation now, or make automation create safe to retry (caller-chosen id)
-- [#68050](https://github.com/anomalyco/opencode/issues/68050) [FEATURE]:Set Context limit
+- [#68060](https://github.com/anomalyco/opencode/issues/68060) V2 drops unsigned thinking blocks for Anthropic-compatible providers, with no config to keep them
+- [#68181](https://github.com/anomalyco/opencode/issues/68181) compaction: pre-turn auto compaction runs on opencode/big-pickle and switches the session model
+- [#68169](https://github.com/anomalyco/opencode/issues/68169) [FEATURE]: Per-session attribution of agent commits and PRs
+- [#68156](https://github.com/anomalyco/opencode/issues/68156) [FEATURE]: prevent risk deletion of disk data
+- [#68143](https://github.com/anomalyco/opencode/issues/68143) service: mobile setup launchd job restarts service every ~10s, killing all active sessions
+- [#68127](https://github.com/anomalyco/opencode/issues/68127) desktop: patch rejected despite loaded edit allow rule
+- [#60150](https://github.com/anomalyco/opencode/issues/60150) ai: LLM.generate keeps a partial parse of the tool input on every tool-input-delta (heap OOM on long tool calls)
+- [#68214](https://github.com/anomalyco/opencode/issues/68214) config: `agents.<id>.permission` ignored in `opencode run --auto` (deprecated `agent.<id>` key works)
+- [#68194](https://github.com/anomalyco/opencode/issues/68194) Responses: DataInspectionFailed is classified as retryable 500, causing repeated blocked requests
+- [#68179](https://github.com/anomalyco/opencode/issues/68179) desktop: console workspace is parsed out of provider names
+- [#68178](https://github.com/anomalyco/opencode/issues/68178) 新增文件时，文件树中不会立即显示，需要切换会话后才会显示
 
 ### Qwen Code (`QwenLM/qwen-code`)
 
-**Stars:** 31,103 · **Open issues:** 2,637 · **Last push:** <1h ago
+**Stars:** 31,114 · **Open issues:** 2,641 · **Last push:** <1h ago
 
-On December 4, 2026, Qwen Code released version v0.29.3, which introduced a revamped Web Shell that includes an estimated tooltip for streaming status, a clickable stop button, improved cancel hints, and enhanced Chinese localization. Additionally, the SDK TypeScript version 0.1.44 was published, bundling the latest CLI version. Merged pull requests featured enhancements like idle-guarded bulk delete in Web Shell, clickable multi-option suggestion chips, and configurable navigation fixes when requestAnimationFrame is missing. Among new issues, the most pressing concern is a CI failure related to the live-journal-recovery E2E tests, which throws an error indicating that requestAnimationFrame is undefined due to JSDOM limitations.
+On December 4, 2026, Qwen Code released version v0.29.4, which introduces support for native TLS and optional mutual TLS with named SSL bundles in the Managed Agent's internal listener, along with in-place certificate rotation. The release also includes an enhancement to the Web Shell that provides opt-in task suggestions for trusted workspaces. Additionally, the nightly release v0.29.4-nightly.20261204.dc0f3308 featured an update marking the Rust session scanner design as implemented and addressed a fix to stop activation lease renewal on Hosted Harness work-poll stalls. Among the merged pull requests, several performance improvements were made in the managed-agent, including reducing redundant SQL locks and moving OSS I/O off DB locks. A significant new issue reported is that the main CI system has failed due to red test results, blocking automated review and approval processes across the repository.
 
 #### 🚀 New Releases
-- [v0.29.3](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.3) Release v0.29.3
+- [v0.29.4](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4) Release v0.29.4
+- [v0.29.4-nightly.20261204.dc0f3308](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.4-nightly.20261204.dc0f3308) Release v0.29.4-nightly.20261204.dc0f3308
+- [sdk-typescript-v0.1.45](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.45) SDK TypeScript Release v0.1.45
 - [sdk-typescript-v0.1.44](https://github.com/QwenLM/qwen-code/releases/tag/sdk-typescript-v0.1.44) SDK TypeScript Release v0.1.44
-- [v0.29.2-nightly.20261202.6a8017e8](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.2-nightly.20261202.6a8017e8) Release v0.29.2-nightly.20261202.6a8017e8
 
 #### ✅ Merged PRs
-- [#19073](https://github.com/QwenLM/qwen-code/pull/19073) fix(web-shell): configure turn navigation when requestAnimationFrame is missing
-- [#19012](https://github.com/QwenLM/qwen-code/pull/19012) feat(core): run ACP sessions on the event-bus kernel by default
-- [#15518](https://github.com/QwenLM/qwen-code/pull/15518) test(feishu): consolidate inbound-file coverage and pin scoped rollback
-- [#18922](https://github.com/QwenLM/qwen-code/pull/18922) feat(web-shell): add idle-guarded bulk delete and workspace select-all to sidebar multiselect
-- [#18917](https://github.com/QwenLM/qwen-code/pull/18917) feat(web-shell,serve): add clickable overload diagnostics, slow-route hotspots, and non-blocking autofix watch scans
-- [#18856](https://github.com/QwenLM/qwen-code/pull/18856) feat(web-shell): add clickable multi-option follow-up suggestion chips
-- [#18852](https://github.com/QwenLM/qwen-code/pull/18852) fix(ci): extend visual capture timeout for self-hosted runners
-- [#18855](https://github.com/QwenLM/qwen-code/pull/18855) feat(scheduled-tasks): support multiple Channel delivery targets
+- [#19168](https://github.com/QwenLM/qwen-code/pull/19168) fix(managed-agent): bound extension source import by caller deadline
+- [#18155](https://github.com/QwenLM/qwen-code/pull/18155) feat(managed-agent): confine selected Hosted Workspace Shell
+- [#18084](https://github.com/QwenLM/qwen-code/pull/18084) chore(scripts): stop generating unused core git-commit.ts
+- [#19128](https://github.com/QwenLM/qwen-code/pull/19128) fix: unblock main's unit lanes (duplicate Hosted shard entry, stale Code Mode exposure test)
+- [#19154](https://github.com/QwenLM/qwen-code/pull/19154) ci: restore PR lifecycle automation under the Actions event policy
+- [#19102](https://github.com/QwenLM/qwen-code/pull/19102) perf(managed-agent): reduce redundant SQL locks and Java pinning (batch 1)
+- [#19103](https://github.com/QwenLM/qwen-code/pull/19103) perf(managed-agent): move OSS I/O off DB locks and cut publication/GC contention (batch 2)
+- [#19112](https://github.com/QwenLM/qwen-code/pull/19112) fix(managed-agent-server): preserve extension package upload 413/5xx status
+- [#19104](https://github.com/QwenLM/qwen-code/pull/19104) perf(managed-agent): downgrade read locks to FOR SHARE, defer stream locks, and convert CAS paths (batch 3)
+- [#19117](https://github.com/QwenLM/qwen-code/pull/19117) docs(design): mark Rust session scanner design as implemented
+- [#19111](https://github.com/QwenLM/qwen-code/pull/19111) docs(design): record the overload diagnostics merge commit and its tracking issue
+- [#19106](https://github.com/QwenLM/qwen-code/pull/19106) feat(core): register autofix_pr tool on demand when bundled autofix-pr skill activates
+- [#18470](https://github.com/QwenLM/qwen-code/pull/18470) fix(ci): isolate fork review model credentials
+- [#19027](https://github.com/QwenLM/qwen-code/pull/19027) chore(repo): add TypeScript production file-size ratchet
+- [#19026](https://github.com/QwenLM/qwen-code/pull/19026) chore(cli): remove dead files and enforce eslint allowlist freshness
+- [#19148](https://github.com/QwenLM/qwen-code/pull/19148) fix(core): preserve read metadata for normalized empty results (#19036)
 
 #### 🐛 New Issues
-- [#19056](https://github.com/QwenLM/qwen-code/issues/19056) Main CI failed: E2E Tests — cli/qwen-serve-web-shell-live-journal-recovery.test.ts > … > repairs once after terminal without another mode… `status/needs-triage` `type/bug` 💬44
-- [#19126](https://github.com/QwenLM/qwen-code/issues/19126) Main CI failed: Qwen Code CI — scripts/tests/check-failsafe-reports.test.js > … > selects and verifies each whole class assigned to workspace (+11 more) `status/needs-triage` `type/bug` 💬8
+- [#19126](https://github.com/QwenLM/qwen-code/issues/19126) Main CI failed: Qwen Code CI — scripts/tests/check-failsafe-reports.test.js > … > selects and verifies each whole class assigned to workspace (+11 more) `status/needs-triage` `type/bug` 💬12
+- [#19118](https://github.com/QwenLM/qwen-code/issues/19118) main CI red: live-journal-recovery E2E throws requestAnimationFrame is not defined (JSDOM lacks pretendToBeVisual) `priority/P0` `type/bug` `scope/testing` `scope/ci-cd` 💬4
+- [#19110](https://github.com/QwenLM/qwen-code/issues/19110) Overload diagnostics: 7 deferred review items re-verified on main (arbitration, Arabic bidi, copy guards, two unasserted arms) `priority/P2` `type/bug` `category/ui` `scope/web-shell` 💬4
+- [#19129](https://github.com/QwenLM/qwen-code/issues/19129) feat(telemetry): log the likely cause when cached input tokens drop 💬4
+- [#19116](https://github.com/QwenLM/qwen-code/issues/19116) fix(core,serve): follow-up hardening for Rust session scanner timeout cooldown, postinstall execFileSync, and async cache reverify `category/core` `category/performance` `category/security` `scope/session-management` 💬3
+- [#19131](https://github.com/QwenLM/qwen-code/issues/19131) ci: every pull_request_target workflow fails at startup repo-wide, blocking all automated review and approval `priority/P1` `status/needs-triage` `status/blocked` `type/bug` 💬3
 - [#19113](https://github.com/QwenLM/qwen-code/issues/19113) bug(managed-agent): Closing one LOCAL Session can block another Session from warming in the same Workspace `priority/P2` `type/bug` `category/core` `scope/session-management` 💬3
-- [#19118](https://github.com/QwenLM/qwen-code/issues/19118) main CI red: live-journal-recovery E2E throws requestAnimationFrame is not defined (JSDOM lacks pretendToBeVisual) `priority/P0` `type/bug` `scope/testing` `scope/ci-cd` 💬3
 - [#19108](https://github.com/QwenLM/qwen-code/issues/19108) Managed Agent reports extension upload HTTP 413 as invalid runtime attestation `priority/P2` `type/bug` `managed-agent-server` 💬3
-- [#19131](https://github.com/QwenLM/qwen-code/issues/19131) ci: every pull_request_target workflow fails at startup repo-wide, blocking all automated review and approval `priority/P1` `status/needs-triage` `status/blocked` `type/bug` 💬2
-- [#19129](https://github.com/QwenLM/qwen-code/issues/19129) feat(telemetry): log the likely cause when cached input tokens drop 💬2
-- [#19083](https://github.com/QwenLM/qwen-code/issues/19083) Reduce unsolicited metaphors in Qwen4 Max technical replies `type/feature-request` `category/core` `scope/model-performance` `need-discussion` 💬2
-- [#19018](https://github.com/QwenLM/qwen-code/issues/19018) Expose composable, typed tool results in Code Mode and the persistent REPL `priority/P2` `type/feature-request` `category/core` `scope/shell` 💬2
-- [#19043](https://github.com/QwenLM/qwen-code/issues/19043) Discover Code Mode tools inside exec without a top-level tool_search `priority/P3` `type/feature-request` `category/tools` 💬2
+- [#19180](https://github.com/QwenLM/qwen-code/issues/19180) Web Shell: Channel configuration dialog shows two vertical scrollbars `priority/P2` `type/bug` `category/ui` `scope/components` 💬2
+- [#19175](https://github.com/QwenLM/qwen-code/issues/19175) Managed extension shells cannot receive approved host endpoint configuration `priority/P2` `type/bug` `category/platform` `scope/extensions` 💬2
+- [#19166](https://github.com/QwenLM/qwen-code/issues/19166) Managed Agent extension source import ignores the caller's deadline during Harness preparation `priority/P2` `type/bug` `scope/latency` 💬2
+- [#19157](https://github.com/QwenLM/qwen-code/issues/19157) Support Skill allowedTools in Managed Agent `priority/P2` `type/feature-request` `category/integration` `scope/extensions` 💬2
+- [#19135](https://github.com/QwenLM/qwen-code/issues/19135) Release Failed for v0.29.3-nightly.20261203.b9c6eee4 on 2026-12-03 `type/bug` `status/ready-for-agent` `autofix/approved` 💬2
+- [#19162](https://github.com/QwenLM/qwen-code/issues/19162) ACP session/new only advertises the current model despite a populated provider catalog `priority/P2` `type/bug` `category/core` `scope/model-switching` 💬2
+- [#19161](https://github.com/QwenLM/qwen-code/issues/19161) ci: follow-up tightening for PR #19091 workflow concurrency and landlock path assertions `priority/P3` `type/feature-request` `category/development` `scope/ci-cd` 💬2
+- [#19160](https://github.com/QwenLM/qwen-code/issues/19160) ci(review): follow-ups for fork review credential isolation (#18470) `status/needs-triage` `type/feature-request` 💬2
+- [#19159](https://github.com/QwenLM/qwen-code/issues/19159) perf(ci): Lint & Static follow-ups from #18991 (helper tests, Prettier/oxfmt, shellcheck, incremental test) `type/feature-request` `category/performance` `scope/ci-cd` `type/enhancement` 💬2
+- [#19165](https://github.com/QwenLM/qwen-code/issues/19165) Support approvalMode for Managed Agent extension subagents `type/feature-request` `category/core` `scope/extensions` `managed-agent-server` 💬2
+- [#19164](https://github.com/QwenLM/qwen-code/issues/19164) Support daemon MCP server options in Managed Agent extensions `priority/P2` `type/feature-request` `category/integration` `scope/mcp` 💬2
+- [#19141](https://github.com/QwenLM/qwen-code/issues/19141) feat(web-shell): let embedding hosts choose which channel setup entries to show `priority/P3` `type/feature-request` `category/ui` `scope/web-shell` 💬2
+- [#19127](https://github.com/QwenLM/qwen-code/issues/19127) Release Failed for v0.29.4 on 2026-12-03 `type/bug` 💬2
 - [#19114](https://github.com/QwenLM/qwen-code/issues/19114) bug(managed-agent): Writer lease keeps renewing after a Hosted Harness work-poll stall `priority/P2` `type/bug` `category/core` `scope/session-management` 💬2
-- [#19116](https://github.com/QwenLM/qwen-code/issues/19116) fix(core,serve): follow-up hardening for Rust session scanner timeout cooldown, postinstall execFileSync, and async cache reverify `category/core` `category/performance` `category/security` `scope/session-management` 💬2
-- [#19132](https://github.com/QwenLM/qwen-code/issues/19132) Main CI failed: SDK Java — EventTransportMultiNodeGate.theFleetRollsTheFlagBackAndForth (+4 more) `status/needs-triage` `type/bug`
-- [#19127](https://github.com/QwenLM/qwen-code/issues/19127) Release Failed for v0.29.4 on 2026-12-03 `type/bug` `status/ready-for-agent` `autofix/approved`
-- [#19030](https://github.com/QwenLM/qwen-code/issues/19030) SDK Release Failed for v0.1.44 on 2026-12-03
+- [#19151](https://github.com/QwenLM/qwen-code/issues/19151) ECS runner fleet is stale: the qwen update failed `type/bug` `scope/ci-cd` 💬1
+- [#19137](https://github.com/QwenLM/qwen-code/issues/19137) Main CI failed: Qwen Code CI — scripts/tests/ts-file-size-ratchet.test.js > … > keeps production TS/TSX files within their size ratchet (+1 more) `status/needs-triage` `type/bug` 💬1
 
 #### 🔒 Closed Issues
-- [#19083](https://github.com/QwenLM/qwen-code/issues/19083) Reduce unsolicited metaphors in Qwen4 Max technical replies
-- [#19018](https://github.com/QwenLM/qwen-code/issues/19018) Expose composable, typed tool results in Code Mode and the persistent REPL
-- [#19043](https://github.com/QwenLM/qwen-code/issues/19043) Discover Code Mode tools inside exec without a top-level tool_search
-- [#18731](https://github.com/QwenLM/qwen-code/issues/18731) Responses reasoning/media conversion has three remaining follow-up regressions
-- [#19030](https://github.com/QwenLM/qwen-code/issues/19030) SDK Release Failed for v0.1.44 on 2026-12-03
+- [#18252](https://github.com/QwenLM/qwen-code/issues/18252) Main CI failed: E2E Tests — cli/cron-tools.test.ts > … > should have cron tools registered by default (+73 more)
+- [#19056](https://github.com/QwenLM/qwen-code/issues/19056) Main CI failed: E2E Tests — cli/qwen-serve-web-shell-live-journal-recovery.test.ts > … > repairs once after terminal without another mode…
+- [#18288](https://github.com/QwenLM/qwen-code/issues/18288) Main CI failed: Managed Agent gate — no test identified (latest: 2026-12-03)
+- [#15499](https://github.com/QwenLM/qwen-code/issues/15499) release: managed runtime v0.26.1 stops at immutable-publication preflight
+- [#19126](https://github.com/QwenLM/qwen-code/issues/19126) Main CI failed: Qwen Code CI — scripts/tests/check-failsafe-reports.test.js > … > selects and verifies each whole class assigned to workspace (+11 more)
+- [#19075](https://github.com/QwenLM/qwen-code/issues/19075) perf(managed-agent): Audit and reduce unnecessary SQL and Java locks in managed-agent-server
+- [#19036](https://github.com/QwenLM/qwen-code/issues/19036) Code Mode: read_file marks a zero-byte file as truncated and drops its line count
+- [#19113](https://github.com/QwenLM/qwen-code/issues/19113) bug(managed-agent): Closing one LOCAL Session can block another Session from warming in the same Workspace
+- [#19108](https://github.com/QwenLM/qwen-code/issues/19108) Managed Agent reports extension upload HTTP 413 as invalid runtime attestation
+- [#19166](https://github.com/QwenLM/qwen-code/issues/19166) Managed Agent extension source import ignores the caller's deadline during Harness preparation
+- [#19135](https://github.com/QwenLM/qwen-code/issues/19135) Release Failed for v0.29.3-nightly.20261203.b9c6eee4 on 2026-12-03
+- [#19141](https://github.com/QwenLM/qwen-code/issues/19141) feat(web-shell): let embedding hosts choose which channel setup entries to show
+- [#19127](https://github.com/QwenLM/qwen-code/issues/19127) Release Failed for v0.29.4 on 2026-12-03
+- [#19114](https://github.com/QwenLM/qwen-code/issues/19114) bug(managed-agent): Writer lease keeps renewing after a Hosted Harness work-poll stall
+- [#19003](https://github.com/QwenLM/qwen-code/issues/19003) Release Failed for v0.29.3-preview.0 on 2026-12-02
+- [#18569](https://github.com/QwenLM/qwen-code/issues/18569) Release Failed for v0.28.7-nightly.20261127.cc652838 on 2026-11-27
+- [#19137](https://github.com/QwenLM/qwen-code/issues/19137) Main CI failed: Qwen Code CI — scripts/tests/ts-file-size-ratchet.test.js > … > keeps production TS/TSX files within their size ratchet (+1 more)
 
 ### Claude Code Skills (`anthropics/skills`)
 
@@ -347,405 +397,522 @@ Top open skill PRs by community engagement:
 
 ### OpenClaw (`openclaw/openclaw`)
 
-**Stars:** 395,623 · **Open issues:** 9,735 · **Last push:** <1h ago
+**Stars:** 395,636 · **Open issues:** 9,774 · **Last push:** <1h ago
 
-On December 4, 2026, OpenClaw released version 2026.12.2, introducing notable improvements such as enhanced handling of updates on tight disk spaces and reliable service account installations, which streamline the finalization process during updates. Among the merged pull requests, significant fixes include allowing users to send subsequent messages after a silent reply and refreshing the user interface locales. Additionally, the Gateway has improved responsiveness during provider error handling, ensuring a smoother user experience. A hot new issue emerged regarding SQLite's automatic session maintenance, which is currently failing due to preparation problems, highlighting ongoing challenges within the system.
+On December 4, 2026, OpenClaw released version 2026.12.2, which included 108 commits and introduced updates to various features. Among the key changes were fixes for issues related to workspace-only sessions, gateway update rollbacks, and video options for fal MiniMax Live and HeyGen. Notable merged pull requests addressed stability in test environments and ensured that outbound provider downloads were safeguarded, while also improving the handling of shared contexts in messaging. However, the day was marked by several critical bugs, including a reported failure of Control-UI initiated updates that resulted in no available Git release for npm installs, which has drawn significant attention from the community.
 
 #### 🚀 New Releases
 - [v2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2) openclaw 2026.12.2
 
 #### ✅ Merged PRs
-- [#211733](https://github.com/openclaw/openclaw/pull/211733) fix(wear): let you send the next message after retrying a silent reply
-- [#211773](https://github.com/openclaw/openclaw/pull/211773) chore(ui): refresh control ui locales
-- [#211753](https://github.com/openclaw/openclaw/pull/211753) fix: disconnect each affected profile once on merge
-- [#211759](https://github.com/openclaw/openclaw/pull/211759) fix(ci): keep the hourly retry separation test valid for two-hour jobs
-- [#211730](https://github.com/openclaw/openclaw/pull/211730) refactor(meta): use a profile for Muse Spark 1.3 reasoning
-- [#211308](https://github.com/openclaw/openclaw/pull/211308) fix(ui): stop refetching a rejected widget document URL on every board update
-- [#211745](https://github.com/openclaw/openclaw/pull/211745) fix: keep your place when editing a queued chat message
-- [#210897](https://github.com/openclaw/openclaw/pull/210897) feat(acpx): run Google Antigravity through the agy CLI's own ACP server
-- [#211727](https://github.com/openclaw/openclaw/pull/211727) fix(agents): bound harness tool error text once, like results
-- [#211679](https://github.com/openclaw/openclaw/pull/211679) refactor(media-understanding): one automatic provider order for audio, image and video
-- [#211742](https://github.com/openclaw/openclaw/pull/211742) feat(models): apply prepared defaults to profile-owned catalog rows
-- [#211751](https://github.com/openclaw/openclaw/pull/211751) chore(i18n): refresh native locales
-- [#211728](https://github.com/openclaw/openclaw/pull/211728) fix(voice-call): decide restored inbound calls with the first-webhook admission
-- [#210752](https://github.com/openclaw/openclaw/pull/210752) fix: tell scheduled jobs when their reply appears in the conversation
-- [#211736](https://github.com/openclaw/openclaw/pull/211736) fix(acp): reopen short chats after a large paste
-- [#211345](https://github.com/openclaw/openclaw/pull/211345) fix: verify the jobs saved by live cron QA
-- [#211631](https://github.com/openclaw/openclaw/pull/211631) fix: refresh Daybreak access before rejecting a run
-- [#211732](https://github.com/openclaw/openclaw/pull/211732) feat(minimax): source M3.1 Flash defaults from a profile
-- [#211717](https://github.com/openclaw/openclaw/pull/211717) fix: avoid a false timeout when testing chat after a private child reply
-- [#211718](https://github.com/openclaw/openclaw/pull/211718) fix: clear unused exports from the dependency scan
-- [#210573](https://github.com/openclaw/openclaw/pull/210573) fix(qa): count the actual parent requests in the visible-child reply test
-- [#211719](https://github.com/openclaw/openclaw/pull/211719) improve: read archived transcript stats without scanning retained events
-- [#211725](https://github.com/openclaw/openclaw/pull/211725) test(gateway): expect the failure alert in the owning conversation and bound its waits
-- [#211697](https://github.com/openclaw/openclaw/pull/211697) refactor(discord): build component and group DM turns through host ingress
-- [#211716](https://github.com/openclaw/openclaw/pull/211716) fix(ci): format the macOS startup error properties
-- [#211370](https://github.com/openclaw/openclaw/pull/211370) fix: acknowledge a successful Stop in Slack
-- [#211671](https://github.com/openclaw/openclaw/pull/211671) fix(prompts): label quoted data by source, not trust
-- [#206083](https://github.com/openclaw/openclaw/pull/206083) fix(macOS): explain protected token failures on local Gateways
-- [#211715](https://github.com/openclaw/openclaw/pull/211715) fix: wait for the editor before checking mention redo in CI
-- [#211677](https://github.com/openclaw/openclaw/pull/211677) fix: keep tool output downloads available when chat refreshes
-- [#211698](https://github.com/openclaw/openclaw/pull/211698) fix: verify profile binding after a retired client reconnects
-- [#211487](https://github.com/openclaw/openclaw/pull/211487) fix(browser): extension relay screenshots no longer raise the user's window
-- [#211713](https://github.com/openclaw/openclaw/pull/211713) refactor(zai): move GLM-5.3's thinking default into a model profile
-- [#211368](https://github.com/openclaw/openclaw/pull/211368) fix(qa): test bare goal continuation as a separate turn
-- [#211704](https://github.com/openclaw/openclaw/pull/211704) fix: keep login checks from timing out the CLI transport cleanup test
-- [#211673](https://github.com/openclaw/openclaw/pull/211673) fix: show automation runs while they are still running
-- [#211297](https://github.com/openclaw/openclaw/pull/211297) fix(ios): clear share-sheet findings from the dead-code scan
-- [#211708](https://github.com/openclaw/openclaw/pull/211708) chore(i18n): refresh native locales
-- [#211703](https://github.com/openclaw/openclaw/pull/211703) fix(agents): refuse owner-only tool calls at the turn gate, not inside tools
-- [#209432](https://github.com/openclaw/openclaw/pull/209432) fix: send the memory flush on the session's cached prefix
-- [#211655](https://github.com/openclaw/openclaw/pull/211655) refactor(models): preserve catalog default sources for profiles
-- [#211665](https://github.com/openclaw/openclaw/pull/211665) fix(agents): dispatch_action passes the target's content through
-- [#211657](https://github.com/openclaw/openclaw/pull/211657) fix(cli): list generation providers in the runtime selector's order
-- [#211659](https://github.com/openclaw/openclaw/pull/211659) fix(status): show accepted native reasoning defaults
-- [#210582](https://github.com/openclaw/openclaw/pull/210582) fix: stop counting Responses replay metadata as a prompt-cache break in Gateway tests
-- [#211366](https://github.com/openclaw/openclaw/pull/211366) fix: keep the focused session group in view when older conversations load
-- [#211334](https://github.com/openclaw/openclaw/pull/211334) fix: play the chosen OpenAI Talk voice with a compatible model
-- [#211683](https://github.com/openclaw/openclaw/pull/211683) test(providers): validate Groq and NVIDIA catalog hooks
-- [#211642](https://github.com/openclaw/openclaw/pull/211642) fix: build every session's image read roots in one place
-- [#211615](https://github.com/openclaw/openclaw/pull/211615) fix: let release managers acknowledge the exact list of changes missing from stable notes
-- [#211663](https://github.com/openclaw/openclaw/pull/211663) fix: expect a billing problem in the real-Gateway quota test
-- [#211654](https://github.com/openclaw/openclaw/pull/211654) fix(gateway): carry the device token identity into plugin HTTP route clients
-- [#211644](https://github.com/openclaw/openclaw/pull/211644) fix: keep sideways table swipes from loading older chat messages
-- [#211593](https://github.com/openclaw/openclaw/pull/211593) feat(anthropic): add Haiku 5.5 model profile
-- [#211643](https://github.com/openclaw/openclaw/pull/211643) feat(media-generation): show provider live model lists in generate action=list
-- [#211361](https://github.com/openclaw/openclaw/pull/211361) fix: explain why an update could not find its release
-- [#211637](https://github.com/openclaw/openclaw/pull/211637) docs: clarify which tools a prompt hook can block
-- [#211351](https://github.com/openclaw/openclaw/pull/211351) fix: stabilize the Telegram voice-note fallback check
-- [#211355](https://github.com/openclaw/openclaw/pull/211355) fix(qa): recognize a subagent result the requester already reported
-- [#211628](https://github.com/openclaw/openclaw/pull/211628) fix: clear the shared Swift scan for compact model names
-- [#211591](https://github.com/openclaw/openclaw/pull/211591) feat(anthropic): add Sonnet 5.5 model profile
-- [#211664](https://github.com/openclaw/openclaw/pull/211664) chore(ui): refresh control ui locales
-- [#211571](https://github.com/openclaw/openclaw/pull/211571) fix: keep session cleanup working across database path aliases
-- [#211607](https://github.com/openclaw/openclaw/pull/211607) fix: keep the original request in nested Claude CLI forks
-- [#211611](https://github.com/openclaw/openclaw/pull/211611) improve: show a project move as a quiet line in the iPhone and Android chat
-- [#211629](https://github.com/openclaw/openclaw/pull/211629) fix: explain why chat can’t edit an automation with a human owner
-- [#211650](https://github.com/openclaw/openclaw/pull/211650) fix(release): use pinned notes for core npm stable carry
-- [#211344](https://github.com/openclaw/openclaw/pull/211344) fix(qa): recognize native file reads across model switches
-- [#211566](https://github.com/openclaw/openclaw/pull/211566) refactor: source the Opus 5.5 reasoning default from its model profile
-- [#211600](https://github.com/openclaw/openclaw/pull/211600) refactor(channels): build Slack and Mattermost command turns through host ingress
-- [#211624](https://github.com/openclaw/openclaw/pull/211624) fix(security): stop framing the owner's own attachments, files and imported history as external content
-- [#211598](https://github.com/openclaw/openclaw/pull/211598) refactor(google): declare the Gemini 3.5 Flash reasoning default
-- [#211563](https://github.com/openclaw/openclaw/pull/211563) feat(anthropic): classify exact Claude 5.5 identities for model profiles
-- [#210905](https://github.com/openclaw/openclaw/pull/210905) fix: use fallback model thinking defaults in chat
-- [#211630](https://github.com/openclaw/openclaw/pull/211630) feat(codex): honor model profile verbosity defaults
-- [#211572](https://github.com/openclaw/openclaw/pull/211572) fix(cron): a collected failed collector child no longer fails a silent run
-- [#210902](https://github.com/openclaw/openclaw/pull/210902) fix: keep chat replies running when a read-only command arrives
-- [#211605](https://github.com/openclaw/openclaw/pull/211605) fix: open search results from before a chat was cleared
-- [#211357](https://github.com/openclaw/openclaw/pull/211357) fix: let Knowledge save facts when its bundled vocabulary is hardlinked
-- [#211610](https://github.com/openclaw/openclaw/pull/211610) fix: read each large chat message once during PostgreSQL memory indexing
-- [#211594](https://github.com/openclaw/openclaw/pull/211594) fix(plugins): answer request-scoped web provider lookups from the Gateway registry
-- [#211247](https://github.com/openclaw/openclaw/pull/211247) fix: keep toolSummary in agent JSON after an empty-reply retry
-- [#211602](https://github.com/openclaw/openclaw/pull/211602) fix: let arrow keys recall history in interactive terminals
-- [#211612](https://github.com/openclaw/openclaw/pull/211612) refactor(media-generation): one owner for automatic generation provider order
-- [#211596](https://github.com/openclaw/openclaw/pull/211596) fix(release): publish refreshed notes for a signed stable tag
-- [#211613](https://github.com/openclaw/openclaw/pull/211613) fix: keep unread command diagnostics available in Code Mode
-- [#211597](https://github.com/openclaw/openclaw/pull/211597) fix: paste plain answers into shell prompts without extra bytes
-- [#211595](https://github.com/openclaw/openclaw/pull/211595) fix: run upgrade checks when reinstalling a named profile
-- [#211609](https://github.com/openclaw/openclaw/pull/211609) fix: show both checkout and template lock errors when session creation fails
-- [#211614](https://github.com/openclaw/openclaw/pull/211614) test(lint): lower the channel-operator-authority permission-read count to 5
-- [#211555](https://github.com/openclaw/openclaw/pull/211555) fix: keep the selected Node when starting a stopped macOS Gateway
-- [#211375](https://github.com/openclaw/openclaw/pull/211375) fix: let OpenClaw ID nodes connect when the temporary path contains a space
-- [#211559](https://github.com/openclaw/openclaw/pull/211559) fix: keep side answers visible when toggling thinking in the TUI
-- [#211601](https://github.com/openclaw/openclaw/pull/211601) fix: show the Telegram topic an automation will notify
-- [#211099](https://github.com/openclaw/openclaw/pull/211099) fix: explain chat-model options when non-interactive llama.cpp setup stops
-- [#211404](https://github.com/openclaw/openclaw/pull/211404) fix: deliver deferred system events to a reminder that can actually run
-- [#211549](https://github.com/openclaw/openclaw/pull/211549) test(gateway): keep the Template Add plugin inventory read inside its test file
-- [#211560](https://github.com/openclaw/openclaw/pull/211560) refactor: carry model profile thinking defaults through replies and status
-- [#211553](https://github.com/openclaw/openclaw/pull/211553) refactor(security): delete log-only injection regexes and inline the cron hook frame
-- [#211592](https://github.com/openclaw/openclaw/pull/211592) fix: keep requested quotes on queued WhatsApp replies
-- [#211365](https://github.com/openclaw/openclaw/pull/211365) fix(qa): start live runtime comparisons without migrating duplicate credentials
-- [#211407](https://github.com/openclaw/openclaw/pull/211407) fix: scroll the focused chat with Space and Shift+Space instead of typing into the draft
-- [#211102](https://github.com/openclaw/openclaw/pull/211102) fix(llama-cpp): show the missing Linux library fix when managed setup fails
-- [#211556](https://github.com/openclaw/openclaw/pull/211556) fix(agents): spill over-budget MCP results from dispatch_action instead of dropping them
-- [#211195](https://github.com/openclaw/openclaw/pull/211195) fix: stop stable publication when a release pick still needs a correction
-- [#210744](https://github.com/openclaw/openclaw/pull/210744) fix: refresh the usable context window when an oMLX server changes it
-- [#211541](https://github.com/openclaw/openclaw/pull/211541) fix: keep images available on later turns when a session runs in a worktree
-- [#211557](https://github.com/openclaw/openclaw/pull/211557) fix(providers): send unlisted model ids to the provider
-- [#211579](https://github.com/openclaw/openclaw/pull/211579) fix(mcp-relay): end grant authority at revocation and coalesce last-use writes
-- [#211481](https://github.com/openclaw/openclaw/pull/211481) refactor: prepare reply profiles before thinking
-- [#211576](https://github.com/openclaw/openclaw/pull/211576) fix: keep device access upgrades from breaking reconnects
-- [#211558](https://github.com/openclaw/openclaw/pull/211558) improve: avoid copying unneeded archive payloads during cleanup
-- [#211569](https://github.com/openclaw/openclaw/pull/211569) fix: use the channel’s speech provider for Gateway conversions
-- [#211583](https://github.com/openclaw/openclaw/pull/211583) chore(ui): refresh control ui locales
-- [#210734](https://github.com/openclaw/openclaw/pull/210734) fix: let Ollama models call tools when JSON output is configured
-- [#210189](https://github.com/openclaw/openclaw/pull/210189) fix: keep your theme when an OpenClaw ID owner device opens the Control UI
-- [#211570](https://github.com/openclaw/openclaw/pull/211570) fix(release): load the core roster readback with tsx
-- [#210805](https://github.com/openclaw/openclaw/pull/210805) fix: let doctor end running session windows left behind by deleted sessions
-- [#211476](https://github.com/openclaw/openclaw/pull/211476) refactor(agents): prepare model profiles before thinking
-- [#209678](https://github.com/openclaw/openclaw/pull/209678) improve: show in the chat which project it moved to
-- [#210712](https://github.com/openclaw/openclaw/pull/210712) fix: keep WhatsApp sends working while the connection reconnects
-- [#211157](https://github.com/openclaw/openclaw/pull/211157) fix(agents): give every turn of a session one automations definition
-- [#209749](https://github.com/openclaw/openclaw/pull/209749) fix(skills): sandboxed runs ignore skills.limits.maxSkillsPromptChars
-- [#211284](https://github.com/openclaw/openclaw/pull/211284) fix: let the Gateway start through a brief webhook state lock
-- [#211522](https://github.com/openclaw/openclaw/pull/211522) improve: ship less CSS for catalog rows and the microphone picker
-- [#211545](https://github.com/openclaw/openclaw/pull/211545) chore(acpx): capture prepared model and prompt order
-- [#211194](https://github.com/openclaw/openclaw/pull/211194) fix: stop a stable release whose notes miss later commits
-- [#211214](https://github.com/openclaw/openclaw/pull/211214) fix(release): block a new stable line that drops fixes the previous stable shipped
-- [#211537](https://github.com/openclaw/openclaw/pull/211537) fix: stop false provider errors in realtime Talk
-- [#211528](https://github.com/openclaw/openclaw/pull/211528) docs(media): state the provider rule instead of fixed lists
-- [#211505](https://github.com/openclaw/openclaw/pull/211505) fix: let the model picker select provider-prefixed models
-- [#211188](https://github.com/openclaw/openclaw/pull/211188) refactor(openai): move GPT-5 generation defaults into profiles
-- [#211300](https://github.com/openclaw/openclaw/pull/211300) fix: keep macOS chat widget tests running through WebKit teardown
-- [#211417](https://github.com/openclaw/openclaw/pull/211417) fix(channels): decide a channel sender's linked operator state once
-- [#211477](https://github.com/openclaw/openclaw/pull/211477) fix(gateway): let a command change permissions beside its own queued turn
-- [#211521](https://github.com/openclaw/openclaw/pull/211521) chore(muse): capture prompt and reasoning changes on a bound session
-- [#211507](https://github.com/openclaw/openclaw/pull/211507) fix: restore GPT Transcribe through LiteLLM proxies
-- [#211158](https://github.com/openclaw/openclaw/pull/211158) fix: let plugins uninstall promptly after Windows Gateway shutdown
-- [#211503](https://github.com/openclaw/openclaw/pull/211503) fix(google): keep internal voice hooks non-enumerable
-- [#211509](https://github.com/openclaw/openclaw/pull/211509) refactor(gateway): remove shadowed update handler
-- [#211510](https://github.com/openclaw/openclaw/pull/211510) chore(agentsapi): capture hosted and self-hosted prompt refresh
-- [#211498](https://github.com/openclaw/openclaw/pull/211498) fix: let skills lint recognize links to folders
-- [#211518](https://github.com/openclaw/openclaw/pull/211518) chore(i18n): refresh native locales
-- [#211484](https://github.com/openclaw/openclaw/pull/211484) fix: keep WhatsApp group messages received during a reply
-- [#211217](https://github.com/openclaw/openclaw/pull/211217) fix: let Doctor recover model capabilities before saving other config repairs
-- [#211483](https://github.com/openclaw/openclaw/pull/211483) chore(copilot): capture native and BYOK session preparation
-- [#210713](https://github.com/openclaw/openclaw/pull/210713) fix: keep the first gateway status query available across rollback
-- [#211480](https://github.com/openclaw/openclaw/pull/211480) test: check publication refresh at its scheduled deadline
-- [#201741](https://github.com/openclaw/openclaw/pull/201741) fix(macos): launch alert shows the CLI's schema refusal instead of generic credential steps
-- [#211374](https://github.com/openclaw/openclaw/pull/211374) fix: keep slow replies from failing the preflight watchdog tests
-- [#208341](https://github.com/openclaw/openclaw/pull/208341) refactor: simplify managed update tests
-- [#211471](https://github.com/openclaw/openclaw/pull/211471) fix(gateway): give the model chat.send voice transcripts before dispatch
-- [#211458](https://github.com/openclaw/openclaw/pull/211458) fix: keep pinned tool definitions on every listing surface
-- [#211448](https://github.com/openclaw/openclaw/pull/211448) fix(agents): keep collector test workers isolated and log failed final-answer reads
-- [#211440](https://github.com/openclaw/openclaw/pull/211440) fix(sessions): keep the message tool definition when a session alternates sources
-- [#211459](https://github.com/openclaw/openclaw/pull/211459) fix: let Doctor finish config repair after a plugin refresh
-- [#211449](https://github.com/openclaw/openclaw/pull/211449) fix(gateway): reload plugins when a provider selection moves the plugin set
-- [#210144](https://github.com/openclaw/openclaw/pull/210144) fix: tell the owning conversation when its isolated automation fails
-- [#211451](https://github.com/openclaw/openclaw/pull/211451) fix(media): label voice transcripts without calling the sender untrusted
-- [#211443](https://github.com/openclaw/openclaw/pull/211443) fix(media): show static media model lists as examples
-- [#211413](https://github.com/openclaw/openclaw/pull/211413) fix: identify update restarts in Gateway shutdown notices
-- [#211411](https://github.com/openclaw/openclaw/pull/211411) feat(slack): show the model's commentary as the native progress card's rows
-- [#211258](https://github.com/openclaw/openclaw/pull/211258) fix: report access revocation and process Stop accurately
-- [#210575](https://github.com/openclaw/openclaw/pull/210575) fix: keep retired workspace cleanup contained
-- [#211423](https://github.com/openclaw/openclaw/pull/211423) fix(ci): restore macOS Swift formatting checks
-- [#211437](https://github.com/openclaw/openclaw/pull/211437) chore(ui): refresh control ui locales
-- [#210574](https://github.com/openclaw/openclaw/pull/210574) fix: preserve existing FaceTime caller settings
-- [#211430](https://github.com/openclaw/openclaw/pull/211430) fix: show state upgrade timing during Gateway startup
-- [#210600](https://github.com/openclaw/openclaw/pull/210600) feat: support account-qualified command owners
-- [#211406](https://github.com/openclaw/openclaw/pull/211406) refactor(agents): remove per-call Gateway URL and token from agent tools
-- [#210599](https://github.com/openclaw/openclaw/pull/210599) fix: preserve retained workspace ownership
-- [#211432](https://github.com/openclaw/openclaw/pull/211432) chore(ui): refresh control ui locales
-- [#211257](https://github.com/openclaw/openclaw/pull/211257) fix: stop a removed member’s work across paired workers
-- [#211256](https://github.com/openclaw/openclaw/pull/211256) fix: apply permission changes to the requesting session
-- [#211384](https://github.com/openclaw/openclaw/pull/211384) docs: use the sized AWS warmup for OpenClaw PR builds
-- [#211288](https://github.com/openclaw/openclaw/pull/211288) fix: wait for WhatsApp installation before stopping the upgrade test
-- [#211416](https://github.com/openclaw/openclaw/pull/211416) fix(telegram): skip join intros for channel direct-messages chats
-- [#211255](https://github.com/openclaw/openclaw/pull/211255) fix: recover queued work under its original requester
-- [#211263](https://github.com/openclaw/openclaw/pull/211263) fix: distinguish blank replies from provider failures in fallback QA
-- [#211310](https://github.com/openclaw/openclaw/pull/211310) fix: keep queued notices when a one-shot reminder moves
-- [#211264](https://github.com/openclaw/openclaw/pull/211264) fix: wait for worker lease loss in PostgreSQL conformance
-- [#210306](https://github.com/openclaw/openclaw/pull/210306) fix: retain the requester on automations created in Discord guilds
-- [#211275](https://github.com/openclaw/openclaw/pull/211275) fix: play Android Talk replies that take longer to generate
-- [#211333](https://github.com/openclaw/openclaw/pull/211333) feat: use Gemini 4 for live conversations and speech translation in Talk
-- [#211395](https://github.com/openclaw/openclaw/pull/211395) chore(ui): refresh control ui locales
-- [#211104](https://github.com/openclaw/openclaw/pull/211104) refactor(openclaw-id): move the Access page into core Control UI
-- [#211379](https://github.com/openclaw/openclaw/pull/211379) fix: apply name-keyed Slack channel entries to message tool channel actions
-- [#211294](https://github.com/openclaw/openclaw/pull/211294) fix: keep a stopped Linux Gateway stopped on reinstall
-- [#210329](https://github.com/openclaw/openclaw/pull/210329) fix(ci): wait for worker providers to start before testing teardown deadlines
-- [#211252](https://github.com/openclaw/openclaw/pull/211252) fix: keep window coordinates out of desktop pointer moves
-- [#211376](https://github.com/openclaw/openclaw/pull/211376) fix: stop plugins from an interrupted install loading without capability approval
-- [#211292](https://github.com/openclaw/openclaw/pull/211292) fix: open pinned sessions in their saved Dashboard view
-- [#211249](https://github.com/openclaw/openclaw/pull/211249) fix: keep Skills from preloading chat after leaving New Session
-- [#211283](https://github.com/openclaw/openclaw/pull/211283) fix(slack): avoid repeating an edited bold reply in a thread
-- [#211262](https://github.com/openclaw/openclaw/pull/211262) fix: keep the published Google Meet plugin loading after a host upgrade
-- [#211274](https://github.com/openclaw/openclaw/pull/211274) improve(knowledge): show recorded attribution beside recalled memories
-- [#211360](https://github.com/openclaw/openclaw/pull/211360) fix(test): check mixed-mention replies in saved chat history
+- [#212199](https://github.com/openclaw/openclaw/pull/212199) test(line): pass the channel runtime in the LINE question Gateway test
+- [#212191](https://github.com/openclaw/openclaw/pull/212191) fix(worktrees): explain errors after a removal is recorded
+- [#212089](https://github.com/openclaw/openclaw/pull/212089) fix(update): prevent another Gateway from rolling back your update
+- [#212167](https://github.com/openclaw/openclaw/pull/212167) fix: let workspace-only sessions read their own durable command logs
+- [#212182](https://github.com/openclaw/openclaw/pull/212182) fix: preserve provider prefixes in proxy model IDs
+- [#212140](https://github.com/openclaw/openclaw/pull/212140) fix: skip unused work in model connection checks
+- [#212181](https://github.com/openclaw/openclaw/pull/212181) fix: use the configured vision server for pinned Ollama image descriptions
+- [#212184](https://github.com/openclaw/openclaw/pull/212184) fix(test): require a real database replacement in Session Share checks
+- [#211352](https://github.com/openclaw/openclaw/pull/211352) fix: keep an acknowledged follow-up when a restart interrupts its start
+- [#212179](https://github.com/openclaw/openclaw/pull/212179) fix: make the tagged reply stream regression test independent of runner speed
+- [#211926](https://github.com/openclaw/openclaw/pull/211926) fix: show the supported video options for fal MiniMax Live and HeyGen
+- [#212174](https://github.com/openclaw/openclaw/pull/212174) fix: stabilize the worker bootstrap receipt check on slow CI runners
+- [#212176](https://github.com/openclaw/openclaw/pull/212176) fix: make the queued-child Stop regression test deterministic
+- [#212119](https://github.com/openclaw/openclaw/pull/212119) fix(net): guard outbound provider downloads, web_fetch fallback and Web Push by default
+- [#212168](https://github.com/openclaw/openclaw/pull/212168) fix: restore installer version checks in CI
+- [#212108](https://github.com/openclaw/openclaw/pull/212108) fix: keep WhatsApp group context after /help
+- [#212145](https://github.com/openclaw/openclaw/pull/212145) fix: keep child results available when a parent chat restarts
+- [#212129](https://github.com/openclaw/openclaw/pull/212129) fix: show the current turn’s thinking level and fast mode in session status
+- [#205265](https://github.com/openclaw/openclaw/pull/205265) fix: repair orphaned Workboard card rows with Doctor
+- [#205190](https://github.com/openclaw/openclaw/pull/205190) fix(test): keep outbound recovery checks stable under host stalls
+- [#189408](https://github.com/openclaw/openclaw/pull/189408) fix(bedrock): stop hidden retries before provider fallback
+- [#212150](https://github.com/openclaw/openclaw/pull/212150) fix(codex): update bundled app-server to 0.174.0
+- [#212154](https://github.com/openclaw/openclaw/pull/212154) fix(release): close out the pushed stable version
+- [#212028](https://github.com/openclaw/openclaw/pull/212028) fix: keep the Gateway port when rerunning the shell installer
+- [#212165](https://github.com/openclaw/openclaw/pull/212165) fix: keep sandbox reply attachments within their workspace
+- [#212177](https://github.com/openclaw/openclaw/pull/212177) chore(i18n): refresh native locales
+- [#212147](https://github.com/openclaw/openclaw/pull/212147) fix: let lint run on fresh Crabbox AWS runners
+- [#212132](https://github.com/openclaw/openclaw/pull/212132) fix: read PDFs whose download link redirects to an unnamed file
+- [#212042](https://github.com/openclaw/openclaw/pull/212042) fix(worktrees): let idle cleanup resume on busy Btrfs hosts
+- [#211098](https://github.com/openclaw/openclaw/pull/211098) fix(gateway): retry startup probe credential resolution
+- [#206990](https://github.com/openclaw/openclaw/pull/206990) fix(ci): prepare Telegram artifact mount for the suite user
+- [#210993](https://github.com/openclaw/openclaw/pull/210993) fix(doctor): keep model checks working without an ambient owner
+- [#204959](https://github.com/openclaw/openclaw/pull/204959) fix(release): resume accepted core npm publication without republishing
+- [#204965](https://github.com/openclaw/openclaw/pull/204965) fix(test): report the runtime selected by Vitest wrappers
+- [#212128](https://github.com/openclaw/openclaw/pull/212128) fix(codex): stop session-tool denies from disabling Codex native delegation
+- [#212120](https://github.com/openclaw/openclaw/pull/212120) fix(browser): bind every CDP connection to its profile's policy
+- [#212105](https://github.com/openclaw/openclaw/pull/212105) fix(android): clarify which alert previews reach OpenClaw
+- [#212116](https://github.com/openclaw/openclaw/pull/212116) chore: use the signed Bun 1.4.5 runtime
+- [#212118](https://github.com/openclaw/openclaw/pull/212118) perf(usage): sum usage.cost from SQLite report rows
+- [#212152](https://github.com/openclaw/openclaw/pull/212152) fix(browser): keep the managed NO_PROXY list free of [::1] during CDP calls
+- [#212092](https://github.com/openclaw/openclaw/pull/212092) fix(agents): bound a recorded tool result once, after the write hooks
+- [#212141](https://github.com/openclaw/openclaw/pull/212141) fix(google): shorten the Google AI Ultra sign-in sheet
+- [#212111](https://github.com/openclaw/openclaw/pull/212111) fix: keep other saved models unchanged when editing image support in setup
+- [#212047](https://github.com/openclaw/openclaw/pull/212047) refactor(channels): require the host context builder in buzz, clickclack, iMessage and LINE
+- [#212122](https://github.com/openclaw/openclaw/pull/212122) fix: restore the Discord live policy integration check
+- [#212062](https://github.com/openclaw/openclaw/pull/212062) fix(exec): run bash when the service user has a placeholder shell
+- [#212090](https://github.com/openclaw/openclaw/pull/212090) fix: set the first chat model when its listing arrives late
+- [#212121](https://github.com/openclaw/openclaw/pull/212121) fix: skip the image question for versioned InternVL and GLM vision models
+- [#212110](https://github.com/openclaw/openclaw/pull/212110) fix(update): restore bundled files that an old updater replaced while staging
+- [#211340](https://github.com/openclaw/openclaw/pull/211340) test(gateway): reject stale readiness responders
+- [#157095](https://github.com/openclaw/openclaw/pull/157095) fix: restore release code-owner review routing
+- [#212104](https://github.com/openclaw/openclaw/pull/212104) fix: let forked Claude agents see the screenshot they were asked about
+- [#212133](https://github.com/openclaw/openclaw/pull/212133) chore(i18n): refresh native locales
+- [#212099](https://github.com/openclaw/openclaw/pull/212099) fix: let text-only agents use a separate Ollama server to view images
+- [#212100](https://github.com/openclaw/openclaw/pull/212100) Revert "fix(agents): list one tool set on every session surface (#211712)"
+- [#212123](https://github.com/openclaw/openclaw/pull/212123) fix(control-ui): limit simultaneous title lookups for session links
+- [#212109](https://github.com/openclaw/openclaw/pull/212109) fix(release): finish the publish run red while ENEEDAUTH plugins stay unpublished
+- [#207893](https://github.com/openclaw/openclaw/pull/207893) ci: announce newly merged plugins to Discord maintainers
+- [#212114](https://github.com/openclaw/openclaw/pull/212114) fix: keep queued notices when a repeating reminder becomes a one-shot
+- [#212072](https://github.com/openclaw/openclaw/pull/212072) fix: give commands a real terminal on paired Linux devices
+- [#212081](https://github.com/openclaw/openclaw/pull/212081) fix: let long-running CLI tools finish without restarting the turn
+- [#212124](https://github.com/openclaw/openclaw/pull/212124) fix(release): keep the retired extended-stable line eligible for two weeks
+- [#212113](https://github.com/openclaw/openclaw/pull/212113) fix: paste plain answers after a terminal reset
+- [#212046](https://github.com/openclaw/openclaw/pull/212046) fix: name X conversations after the request
+- [#211941](https://github.com/openclaw/openclaw/pull/211941) fix(doctor): keep cold plugins from blocking config backup recovery
+- [#212060](https://github.com/openclaw/openclaw/pull/212060) fix: keep the selected model in native subagent receipts
+- [#212097](https://github.com/openclaw/openclaw/pull/212097) fix(google): Gemini Interactions turns fail with HTTP 400 after an empty tool result
+- [#212074](https://github.com/openclaw/openclaw/pull/212074) fix: show the Details button even when desktop chat is busy
+- [#212096](https://github.com/openclaw/openclaw/pull/212096) fix: stop setup before saving when agent data needs an upgrade
+- [#211987](https://github.com/openclaw/openclaw/pull/211987) fix: confirm image support for ambiguous custom models
+- [#212069](https://github.com/openclaw/openclaw/pull/212069) fix: wait for the reply preview to load in the chat test
+- [#212055](https://github.com/openclaw/openclaw/pull/212055) fix: show the matching passage when an assistant searches chat history
+- [#212058](https://github.com/openclaw/openclaw/pull/212058) fix: keep unrelated sidebar requests from failing the Usage tooltip check
+- [#212054](https://github.com/openclaw/openclaw/pull/212054) fix: stop HTTP tool calls from registering workspace plugins twice
+- [#212034](https://github.com/openclaw/openclaw/pull/212034) fix: keep a stopped Linux Gateway offline when rerunning the installer
+- [#211761](https://github.com/openclaw/openclaw/pull/211761) chore(release): close out 2026.12.2 on main
+- [#166852](https://github.com/openclaw/openclaw/pull/166852) fix: retain Doctor failure evidence in release validation
+- [#211890](https://github.com/openclaw/openclaw/pull/211890) chore(release): update appcast for 2026.12.2
+- [#207164](https://github.com/openclaw/openclaw/pull/207164) docs(release): clarify regular npm reviewer eligibility
+- [#212095](https://github.com/openclaw/openclaw/pull/212095) fix(gateway): load complete large session list pages
+- [#212008](https://github.com/openclaw/openclaw/pull/212008) fix: keep Python httpx child processes working under managed proxy routing
+- [#212106](https://github.com/openclaw/openclaw/pull/212106) chore(ui): refresh control ui locales
+- [#210858](https://github.com/openclaw/openclaw/pull/210858) fix(release): start core once 90% of accepted plugin publishes read back
+- [#211320](https://github.com/openclaw/openclaw/pull/211320) fix(release): honor version-scoped recovery waivers
+- [#212039](https://github.com/openclaw/openclaw/pull/212039) fix: keep the selected chat preview visible after closing Find
+- [#212041](https://github.com/openclaw/openclaw/pull/212041) fix: resume archived checkout cleanup without waiting for the next hourly sweep
+- [#210556](https://github.com/openclaw/openclaw/pull/210556) feat: finish Google AI Ultra sign-in from the phone apps without a paste
+- [#212063](https://github.com/openclaw/openclaw/pull/212063) fix(qa): test Slack verbosity with one foreground command
+- [#212066](https://github.com/openclaw/openclaw/pull/212066) fix: make room before starting a worker from a full snapshot
+- [#211714](https://github.com/openclaw/openclaw/pull/211714) fix: remove the Gateway upgrade notice and keep empty Apple chat fields compact
+- [#211956](https://github.com/openclaw/openclaw/pull/211956) fix: remove title labels followed by a fullwidth colon from session names
+- [#212032](https://github.com/openclaw/openclaw/pull/212032) fix: keep update notices clear of task progress
+- [#211986](https://github.com/openclaw/openclaw/pull/211986) fix: offer Send now while chat waits on a background command
+- [#212027](https://github.com/openclaw/openclaw/pull/212027) fix(codex): keep Codex native subagents on default threads
+- [#212064](https://github.com/openclaw/openclaw/pull/212064) fix: point to the saved log when durable command output is cut short
+- [#212079](https://github.com/openclaw/openclaw/pull/212079) chore(i18n): refresh native locales
+- [#212071](https://github.com/openclaw/openclaw/pull/212071) fix: check the tool result delivered by the bundled plugin E2E
+- [#211640](https://github.com/openclaw/openclaw/pull/211640) docs: match session JSON examples to the CLI's model fields
+- [#212053](https://github.com/openclaw/openclaw/pull/212053) fix(mattermost): keep command access when an authorized user clicks a button
+- [#193244](https://github.com/openclaw/openclaw/pull/193244) fix(opencode): preserve healthy fallbacks after Zen model access refusals
+- [#212065](https://github.com/openclaw/openclaw/pull/212065) fix: keep the Codex subscription CI test independent of startup speed
+- [#211975](https://github.com/openclaw/openclaw/pull/211975) fix(agents): bound tool errors, hook results and CLI results like other long tool output
+- [#211546](https://github.com/openclaw/openclaw/pull/211546) feat(usage): store report usage as SQLite rows created on first use
+- [#212068](https://github.com/openclaw/openclaw/pull/212068) docs: complete the Discord thread example in the scoring guide
+- [#212005](https://github.com/openclaw/openclaw/pull/212005) fix: keep empty publication commits from blocking DCO checks
+- [#212050](https://github.com/openclaw/openclaw/pull/212050) fix: verify saved cold-storage settings after restart and recovery
+- [#212061](https://github.com/openclaw/openclaw/pull/212061) fix: wait for archive dialog layout before checking button order in CI
+- [#193127](https://github.com/openclaw/openclaw/pull/193127) fix(imap): trusted mail is rejected when authserv IDs include comments
+- [#211968](https://github.com/openclaw/openclaw/pull/211968) fix: keep sessions on paired devices working behind a proxy
+- [#212037](https://github.com/openclaw/openclaw/pull/212037) fix(wear): let the next message send after a stopped retry
+- [#211969](https://github.com/openclaw/openclaw/pull/211969) fix(browser): match wait URLs with the plugin glob matcher
+- [#210450](https://github.com/openclaw/openclaw/pull/210450) fix(qa): avoid loading session storage for onboarding coverage checks
+- [#212022](https://github.com/openclaw/openclaw/pull/212022) fix(update): follow a package tree's launcher marker when reading the service release
+- [#211147](https://github.com/openclaw/openclaw/pull/211147) feat(ios): open PR links in the PR sheet, choose OpenClaw or GitHub, filter PR pills
+- [#210577](https://github.com/openclaw/openclaw/pull/210577) fix: wait for the selected chat in the standalone UI test
+- [#211514](https://github.com/openclaw/openclaw/pull/211514) fix: preserve interrupted Ollama replies
+- [#212038](https://github.com/openclaw/openclaw/pull/212038) fix(worktrees): remove temporary packs left by failed managed fetches
+- [#212012](https://github.com/openclaw/openclaw/pull/212012) fix: keep Gateway connections working after an incomplete certificate renewal
+- [#194228](https://github.com/openclaw/openclaw/pull/194228) docs(ollama): clarify compatible context configuration
+- [#211998](https://github.com/openclaw/openclaw/pull/211998) refactor(channels): require the host context builder in Discord and Slack
+- [#212000](https://github.com/openclaw/openclaw/pull/212000) fix: send Ollama image descriptions to the configured vision server
+- [#211760](https://github.com/openclaw/openclaw/pull/211760) fix: keep bundled dependencies intact when npm stages an update
+- [#212030](https://github.com/openclaw/openclaw/pull/212030) fix: keep queued notices with reminders when their interval changes
+- [#211928](https://github.com/openclaw/openclaw/pull/211928) fix: let agents start repo-backed sessions on a paired device or cloud worker
+- [#211990](https://github.com/openclaw/openclaw/pull/211990) test: show a configured provider name in Models, the picker and a failed reply
+- [#211222](https://github.com/openclaw/openclaw/pull/211222) fix(ios): check the lifetime of a shared chat subscription in CI
+- [#211024](https://github.com/openclaw/openclaw/pull/211024) docs: add 2026.12.2 patch release notes
+- [#211999](https://github.com/openclaw/openclaw/pull/211999) fix(agents): label summarizer provider failures by provider status
+- [#211973](https://github.com/openclaw/openclaw/pull/211973) fix: preload LM Studio models for local inference
+- [#211972](https://github.com/openclaw/openclaw/pull/211972) fix: honor the selected agent's embedding configuration
+- [#212009](https://github.com/openclaw/openclaw/pull/212009) fix: return readable text instead of raw PDF and Office file bytes
+- [#211983](https://github.com/openclaw/openclaw/pull/211983) fix: open search results from earlier transcripts of the same chat
+- [#211712](https://github.com/openclaw/openclaw/pull/211712) fix(agents): list one tool set on every session surface
+- [#212001](https://github.com/openclaw/openclaw/pull/212001) fix: stop the Gateway cleanly on terminal hangup
+- [#211819](https://github.com/openclaw/openclaw/pull/211819) docs: clarify when context overflow can switch models
+- [#212002](https://github.com/openclaw/openclaw/pull/212002) fix: show the task title in Processes
+- [#212018](https://github.com/openclaw/openclaw/pull/212018) chore(ui): refresh control ui locales
+- [#212011](https://github.com/openclaw/openclaw/pull/212011) docs(agents): clarify admission and access-loss Stop
+- [#211669](https://github.com/openclaw/openclaw/pull/211669) fix: let invited guests move a conversation into a project their role can use
+- [#212004](https://github.com/openclaw/openclaw/pull/212004) chore(ui): refresh control ui locales
+- [#211950](https://github.com/openclaw/openclaw/pull/211950) fix(ci): compare the Periphery reports that iOS and macOS actually uploaded
+- [#211923](https://github.com/openclaw/openclaw/pull/211923) fix: open the desktop attached to the current chat
+- [#204788](https://github.com/openclaw/openclaw/pull/204788) fix(sqlite): retain raced admission descriptors until owner retirement
+- [#211976](https://github.com/openclaw/openclaw/pull/211976) fix(wear): send repeated messages after reconnecting
+- [#211930](https://github.com/openclaw/openclaw/pull/211930) refactor(channels): build bundled channel contexts from the admitted ingress binding
+- [#211974](https://github.com/openclaw/openclaw/pull/211974) fix(acp): show the rest of Claude’s reply after a tool call
+- [#211740](https://github.com/openclaw/openclaw/pull/211740) fix: only open granted private repositories for people with GitHub access
+- [#211966](https://github.com/openclaw/openclaw/pull/211966) fix: let CI check that Responses streams close between test files
+- [#211939](https://github.com/openclaw/openclaw/pull/211939) fix: let Windows health and channel checks reach a running Gateway
+- [#211789](https://github.com/openclaw/openclaw/pull/211789) fix(worktrees): stop failed base fetches from filling disk
+- [#211964](https://github.com/openclaw/openclaw/pull/211964) fix(acp): reopen saved Claude CLI chats with legacy messages
+- [#211965](https://github.com/openclaw/openclaw/pull/211965) fix(ui): bring back the Needs attention group in the Automations sidebar
+- [#211892](https://github.com/openclaw/openclaw/pull/211892) fix: tell the model how to recover when exec names a node and no Gateway answers
+- [#201391](https://github.com/openclaw/openclaw/pull/201391) feat: preview cross-thread messages with sender descriptions
+- [#211957](https://github.com/openclaw/openclaw/pull/211957) fix: keep direct Crabbox desktops connected for their lease
+- [#211672](https://github.com/openclaw/openclaw/pull/211672) fix: check a recovered Anthropic account without restarting
+- [#211946](https://github.com/openclaw/openclaw/pull/211946) fix: offer the right plugin when setting up a named app
+- [#211907](https://github.com/openclaw/openclaw/pull/211907) fix(agents): run wake turns on their producing run's model
+- [#211944](https://github.com/openclaw/openclaw/pull/211944) fix: keep command output swipes from loading older chat messages
+- [#211807](https://github.com/openclaw/openclaw/pull/211807) docs: clarify which output the repetition detector checks
+- [#211933](https://github.com/openclaw/openclaw/pull/211933) fix: show why cloud worker archive extraction failed
+- [#211945](https://github.com/openclaw/openclaw/pull/211945) improve: show which sources fill a system-event queue
+- [#211936](https://github.com/openclaw/openclaw/pull/211936) fix: finish the iOS Settings test when WebKit rejects an error page
+- [#211524](https://github.com/openclaw/openclaw/pull/211524) fix: show local model server failures instead of connection errors
+- [#211924](https://github.com/openclaw/openclaw/pull/211924) fix: keep session menu actions in place while owners load
+- [#211871](https://github.com/openclaw/openclaw/pull/211871) fix: tell users when local Ollama is not responding
+- [#211876](https://github.com/openclaw/openclaw/pull/211876) fix(sessions): delete a chat's spill files when its session is deleted
+- [#211940](https://github.com/openclaw/openclaw/pull/211940) improve: recommend MiniMax M4 before M3
+- [#211627](https://github.com/openclaw/openclaw/pull/211627) docs: make local-model thinking examples run a turn
+- [#211938](https://github.com/openclaw/openclaw/pull/211938) fix: check the installed gateway port when starting the service
+- [#211069](https://github.com/openclaw/openclaw/pull/211069) fix: keep other session groups still when loading more
+- [#211935](https://github.com/openclaw/openclaw/pull/211935) test(subagents): move ancestor control to another session in the native cancellation case
+- [#211623](https://github.com/openclaw/openclaw/pull/211623) docs: make local-provider config examples pass validation
+- [#211868](https://github.com/openclaw/openclaw/pull/211868) fix: expect displayed provider names in error and model settings tests
+- [#211921](https://github.com/openclaw/openclaw/pull/211921) fix: keep queued notices with rescheduled cron reminders
+- [#211911](https://github.com/openclaw/openclaw/pull/211911) fix: clean up healthy archived checkouts after a sibling stops retrying
+- [#211864](https://github.com/openclaw/openclaw/pull/211864) fix(worktrees): suggest a new name when the requested branch exists
+- [#211913](https://github.com/openclaw/openclaw/pull/211913) fix: keep viewed worker desktops through idle suspension checks
+- [#211897](https://github.com/openclaw/openclaw/pull/211897) fix(control-ui): read-only settings state for config.get projection
+- [#211916](https://github.com/openclaw/openclaw/pull/211916) chore(ui): refresh control ui locales
+- [#211826](https://github.com/openclaw/openclaw/pull/211826) fix(ci): check additive agent schema bumps by content
+- [#211901](https://github.com/openclaw/openclaw/pull/211901) fix: make Ctrl+Home and Ctrl+End work in terminal pickers
+- [#211635](https://github.com/openclaw/openclaw/pull/211635) fix: let Doctor repair other sessions when a saved input result is unreadable
+- [#211903](https://github.com/openclaw/openclaw/pull/211903) fix: clarify how subagents return task results
+- [#211882](https://github.com/openclaw/openclaw/pull/211882) fix: let new sessions start after an interrupted checkout
+- [#211842](https://github.com/openclaw/openclaw/pull/211842) fix: keep the local Gateway stopped when Doctor repairs a remote profile
+- [#211875](https://github.com/openclaw/openclaw/pull/211875) fix: copy and paste text between a remote desktop and your computer
+- [#211896](https://github.com/openclaw/openclaw/pull/211896) fix(slack): keep final answers below thread clarifications
+- [#211887](https://github.com/openclaw/openclaw/pull/211887) fix(tts): warn when no provider accepts a reply’s model
+- [#211834](https://github.com/openclaw/openclaw/pull/211834) improve: skip unused worktree history when freeing a slot
+- [#211854](https://github.com/openclaw/openclaw/pull/211854) fix: stop printing pairing codes with the wrong certificate
+- [#211856](https://github.com/openclaw/openclaw/pull/211856) fix(gateway): refuse a turn whose role leaves it no model at model selection
+- [#211752](https://github.com/openclaw/openclaw/pull/211752) fix: show pinned and official plugins first in each category
+- [#211867](https://github.com/openclaw/openclaw/pull/211867) fix(android): stop the archived-chat deletion test from waiting on the wrong list
+- [#211850](https://github.com/openclaw/openclaw/pull/211850) improve(memory): skip unrelated transcript revisions during indexing
+- [#211862](https://github.com/openclaw/openclaw/pull/211862) fix: find pasted words with combining accents in transcript search
+- [#211821](https://github.com/openclaw/openclaw/pull/211821) fix: keep deferred notices off reminders that never run during their active hours
+- [#211835](https://github.com/openclaw/openclaw/pull/211835) refactor: carry classified provider failures into reply notices
+- [#211720](https://github.com/openclaw/openclaw/pull/211720) fix: keep automation runs going after mid-turn compaction instead of failing on a re-sent prompt
+- [#211858](https://github.com/openclaw/openclaw/pull/211858) refactor(tts): one provider-choice order for sync, async and Gateway status
+- [#211855](https://github.com/openclaw/openclaw/pull/211855) fix(gateway): root requester-less plugin subagent runs at the woken session
 
 #### 🐛 New Issues
-- [#211568](https://github.com/openclaw/openclaw/issues/211568) [Feature]: Durable Goal pursuit: recover autonomously after run failures instead of requiring manual Resume `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `impact:session-state` 💬5
-- [#211209](https://github.com/openclaw/openclaw/issues/211209) [Bug]: SQLite automatic session maintenance fails every cycle: "expected Session maintenance preparation to be defined" (worker releases preparation via late metadata cleanup) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬4
-- [#211387](https://github.com/openclaw/openclaw/issues/211387) [Bug]: Anthropic prompt cache busted <5m across Telegram and internal/A2A wakes (tool emoji schema / Reasoning= toggle) `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬4
-- [#211410](https://github.com/openclaw/openclaw/issues/211410) [Bug]: an operator can't resolve a retained automation blocker (blocked/needs_attention) from the Gateway `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬3
-- [#211343](https://github.com/openclaw/openclaw/issues/211343) [Bug]: Enabling a plugin in openclaw.json triggers full plugin-reload that times out stopping memory-core-index (5s) and leaves /readyz permanently failing: ["plugin-reload"] `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-live-repro` 💬3
-- [#211280](https://github.com/openclaw/openclaw/issues/211280) [Bug]: Knowledge writes fail with "The ontology is unavailable" after the plugin-files location is re-pointed mid-session `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-info` 💬3
-- [#211219](https://github.com/openclaw/openclaw/issues/211219) [Bug]: Unreliable native Computer Use targeting with local Gemma 4 E4B on Windows `bug` `bug:behavior` `P2` `clawsweeper:needs-info` 💬3
+- [#211931](https://github.com/openclaw/openclaw/issues/211931) [Bug]: Control-UI initiated update fails with no-target ("No Git release is available for this channel") on npm installs; CLI path works `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `P0` `issue-rating: 🦪 silver shellfish` 💬6
+- [#211954](https://github.com/openclaw/openclaw/issues/211954) [Docs Bug]: Android notification forwarding docs omit the default target session and any warning that forwarded text is third-party content `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-security-review` `clawsweeper:source-repro` 💬4
+- [#211953](https://github.com/openclaw/openclaw/issues/211953) [Bug]: Android: enabling Forward Notifications forwards all apps by default (empty Blocklist), contrary to the "selected alerts" label `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:needs-security-review` 💬4
+- [#211982](https://github.com/openclaw/openclaw/issues/211982) [Bug]: Android notification title and text reach the agent without the external-content boundary `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-security-review` `clawsweeper:source-repro` 💬4
+- [#211929](https://github.com/openclaw/openclaw/issues/211929) [Bug]: Android: Notification forwarding has no Route Session Key field, so forwarded notifications can only go to the system agent `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬4
+- [#212169](https://github.com/openclaw/openclaw/issues/212169) [Bug]: OpenClaw upgrade issue. `bug` `regression` `P2` `clawsweeper:no-new-fix-pr` 💬3
+- [#212040](https://github.com/openclaw/openclaw/issues/212040) Update failure: package-doctor (2026.11.3) `P2` `clawsweeper:needs-info` `issue-rating: 🦪 silver shellfish` `impact:ux-friction` 💬3
+- [#211859](https://github.com/openclaw/openclaw/issues/211859) [Bug]: 2026.12.1 → 2026.12.2 rolls back after 20 minutes despite serving Gateway on Raspberry Pi 5 `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬3
+- [#211534](https://github.com/openclaw/openclaw/issues/211534) [Bug]: OpenRouter Anthropic routes reject an assistant-last turn (prefill 400), masked by silent fallback routing `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-live-repro` 💬3
+- [#211777](https://github.com/openclaw/openclaw/issues/211777) [Bug]: 2026.12.2 managed-release Gateway retains shared-state worker policy refusals after clean restart `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬3
+- [#211992](https://github.com/openclaw/openclaw/issues/211992) Mattermost: button clicks are dispatched with CommandAuthorized: false, so an authorized owner's click runs with reduced authority `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-live-repro` 💬3
+- [#212013](https://github.com/openclaw/openclaw/issues/212013) [Feature]: Gateway setting for the agent or session that forwarded phone notifications go to `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬3
+- [#212057](https://github.com/openclaw/openclaw/issues/212057) [Bug]: Chat Completions tool error replay ends on assistant prefill `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬2
+- [#212175](https://github.com/openclaw/openclaw/issues/212175) [Feature]: Let plugins record spans through the Gateway's diagnostics-otel pipeline `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬2
+- [#212156](https://github.com/openclaw/openclaw/issues/212156) [Bug]: macOS app dashboard window freezes, WebContent spins in rAF microtask loop and grows to 19 GB; app never recovers (2026.12.1) `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬2
+- [#211918](https://github.com/openclaw/openclaw/issues/211918) [Bug]: openclaw chat / terminal (tui --local) writes TUI escape codes to non-TTY stdout and exits 0 instead of refusing `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
+- [#212159](https://github.com/openclaw/openclaw/issues/212159) [Bug]: database-migration-owner-live refusal fires only after ~8 minutes of update preparation `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬2
+- [#212101](https://github.com/openclaw/openclaw/issues/212101) Update failure: requested (2026.12.1) `P2` `clawsweeper:needs-info` `issue-rating: 🦪 silver shellfish` `impact:ux-friction` 💬2
+- [#212142](https://github.com/openclaw/openclaw/issues/212142) [Bug]: sessions_spawn always fails from browser Talk delegated turns ("Operator subagent spawn requires its current Gateway binding") while the Gateway socket is live `P1` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬2
+- [#212020](https://github.com/openclaw/openclaw/issues/212020) Update failure: outcome (2026.12.1) `P2` `clawsweeper:needs-info` `issue-rating: 🦪 silver shellfish` `impact:ux-friction` 💬2
+- [#212052](https://github.com/openclaw/openclaw/issues/212052) Update failure: requested (2026.11.10) `clawsweeper:needs-info` `P0` `issue-rating: 🦐 gold shrimp` `impact:ux-release-blocker` 💬2
+- [#212075](https://github.com/openclaw/openclaw/issues/212075) [Regression 2026.12.1] Control UI: only first image attachment per chat session sends; subsequent image sends fail with 'Browser attachment storage is unavailable' `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-info` 💬2
+- [#212045](https://github.com/openclaw/openclaw/issues/212045) Durable background commands say earlier output is unrecoverable even when the log still has it `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
+- [#211971](https://github.com/openclaw/openclaw/issues/211971) Update failure: requested (2026.12.1) `P2` `clawsweeper:needs-info` `issue-rating: 🦪 silver shellfish` `impact:ux-friction` 💬2
+- [#211516](https://github.com/openclaw/openclaw/issues/211516) mcp serve: exec/plugin approvals are never pushed to MCP clients, and expiry is silent and indistinguishable from unknown `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬2
+- [#211958](https://github.com/openclaw/openclaw/issues/211958) [Bug]: Authorized `/new` in a Matrix room is accepted but never rotates the session — `successor-barrier` stays `waiting` with no matching `settled` `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-info` 💬2
+- [#212017](https://github.com/openclaw/openclaw/issues/212017) [Bug]: mid-turn precheck route=compact_only fails the run with 0 compactions at 120 tokens over budget (tool loop); next turn compacts fine `P2` `impact:session-state` `issue-rating: 🦪 silver shellfish` 💬2
+- [#211995](https://github.com/openclaw/openclaw/issues/211995) openclaw update --tag rejects composed archives that npm install -g accepts (ERESOLVE, baileys audio-decode peer) `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
+- [#211874](https://github.com/openclaw/openclaw/issues/211874) sessions_spawn with placement + projectGitUrl always fails with `sessions.create projectGitUrl requires an initial turn` `no-stale` `P1` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
+- [#212026](https://github.com/openclaw/openclaw/issues/212026) Supported first update for a macOS LaunchAgent with active work preserved? `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬2
+- [#211870](https://github.com/openclaw/openclaw/issues/211870) Session dispatch fails when bundled skill trees are hardlinked (npm install layout) `no-stale` `P1` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
+- [#211827](https://github.com/openclaw/openclaw/issues/211827) [Bug]: Codex root threads in isolated automation turns end early with ~10x fewer reasoning tokens after 2026.9.36 → 2026.10.34 `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬2
+- [#211621](https://github.com/openclaw/openclaw/issues/211621) [Bug]: Templates detail page previews only SOUL.md, though the docs say all workspace files are readable before Add `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `issue-rating: 🦪 silver shellfish` 💬2
+- [#211784](https://github.com/openclaw/openclaw/issues/211784) [Bug]: cold transcript selection takes 5-130 s per pass (sql only, no lock wait) on 2026.12.1 `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬2
+- [#211806](https://github.com/openclaw/openclaw/issues/211806) [Bug]: Control UI: a bug in processing `bug` `regression` `P1` `clawsweeper:no-new-fix-pr` 💬2
+- [#211796](https://github.com/openclaw/openclaw/issues/211796) [Bug]: Workboard board automation link cannot be removed, and its session-end nudge runs the job without its condition `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
+- [#211738](https://github.com/openclaw/openclaw/issues/211738) [Bug]: LM Studio setup says "could not be reached… Start LM Studio" when the server answered 200 with a different model list `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
+- [#211686](https://github.com/openclaw/openclaw/issues/211686) [Bug]: Windows npm backup stops at managed-browser directory realpath with EPERM and no actionable recovery diagnostic `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬2
 - [#211701](https://github.com/openclaw/openclaw/issues/211701) [Bug]: Ctrl-C on a local agent turn orphans a process holding the state DB; later --local runs demand "exclusive offline state ownership" and point at a gateway that isn't running `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-live-repro` 💬2
 - [#211739](https://github.com/openclaw/openclaw/issues/211739) [Feature]: Expose the running Gateway’s startup-selected config and held state root `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬2
-- [#211373](https://github.com/openclaw/openclaw/issues/211373) A successful npm upgrade drops bundled fixes and breaks local gateway discovery `P1` `issue-rating: 🦪 silver shellfish` `impact:other` 💬2
-- [#211534](https://github.com/openclaw/openclaw/issues/211534) [Bug]: OpenRouter Anthropic routes reject an assistant-last turn (prefill 400), masked by silent fallback routing `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-live-repro` 💬2
-- [#211270](https://github.com/openclaw/openclaw/issues/211270) [Bug]: Slack native Stop aborts the run but reports "The selected session changed before its operation committed" `bug` `bug:behavior` `P2` `clawsweeper:source-repro` 💬2
-- [#211392](https://github.com/openclaw/openclaw/issues/211392) [Bug]: Extension relay (attachOnly, headed Chrome): every screenshot and new tab raises the user's window on 2026.12.1 `bug` `no-stale` `bug:behavior` `P1` 💬2
 - [#211529](https://github.com/openclaw/openclaw/issues/211529) github_publish fails on Git < 2.42: attribute check runs `git var GIT_ATTR_GLOBAL` and the failure is reported as workspace_changed `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
-- [#211234](https://github.com/openclaw/openclaw/issues/211234) Update failure: requested (2026.12.1) `P2` `clawsweeper:needs-info` `issue-rating: 🦪 silver shellfish` `impact:ux-friction` 💬2
-- [#211359](https://github.com/openclaw/openclaw/issues/211359) [Bug]: Frozen source install fails with ERR_PNPM_TRUST_DOWNGRADE `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬2
-- [#211619](https://github.com/openclaw/openclaw/issues/211619) [Bug]: 2026.12.1 stops injecting skills catalog into system prompt after post-boot rescan; persisted snapshots ignored `P2` `impact:session-state` `issue-rating: 🦪 silver shellfish` 💬2
-- [#211618](https://github.com/openclaw/openclaw/issues/211618) [Bug]: 2026.12.1 stops injecting skills catalog into system prompt after post-boot rescan — persisted session_entry_snapshots ignored, empty rebuild `P2` `clawsweeper:needs-info` `impact:session-state` `issue-rating: 🦪 silver shellfish` 💬2
-- [#211363](https://github.com/openclaw/openclaw/issues/211363) Telegram approval buttons fail: approval lookup cannot resolve non-env SecretRefs for Telegram bot tokens ("approval lookup unavailable") `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-info` 💬2
-- [#211408](https://github.com/openclaw/openclaw/issues/211408) [Bug]: standalone doctor --fix on PostgreSQL families aborts with "Pre-repair recovery copy was unavailable" `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬2
-- [#211588](https://github.com/openclaw/openclaw/issues/211588) [Bug]: Plugin loads during agent runs recopy every package and dependency on the Gateway main thread (2.5–11.7 s stalls, 2026.12.1) `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-live-repro` 💬2
-- [#211491](https://github.com/openclaw/openclaw/issues/211491) [Bug]: Models whose ID starts with the provider ID are rejected as "model not allowed" when picked in the Control UI `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
-- [#211120](https://github.com/openclaw/openclaw/issues/211120) [Bug]: Stop does not end the model loop, and a run starts with continuation=restart without a gateway restart `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-info` 💬2
-- [#211452](https://github.com/openclaw/openclaw/issues/211452) [Bug]: skills library silently drops an explicitly empty --skill-id/--revision, widening refresh/attach scope `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬2
-- [#211436](https://github.com/openclaw/openclaw/issues/211436) [Feature]: Add Adaption to the official external provider catalog `P3` `impact:ux-friction` 💬2
+- [#212216](https://github.com/openclaw/openclaw/issues/212216) [Feature]: Add a Gateway-wide opt-out for app preview portals `clawsweeper:intake:feature` 💬1
+- [#212217](https://github.com/openclaw/openclaw/issues/212217) [Feature]: Let operators turn off agent presence queries without disabling Gateway connection tracking `clawsweeper:intake:feature` 💬1
+- [#212208](https://github.com/openclaw/openclaw/issues/212208) [Bug]: A refused pinned update switches the saved release channel `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212215](https://github.com/openclaw/openclaw/issues/212215) [Feature]: Omit theme and terminal agent tools when their respective features are disabled `clawsweeper:intake:feature` 💬1
+- [#212214](https://github.com/openclaw/openclaw/issues/212214) [Bug]: After a guard-plugin hot replacement, before_tool_call silently stops dispatching (fail-open, zero logs) until a full gateway restart (2026.12.1) `clawsweeper:intake:bug` 💬1
+- [#212207](https://github.com/openclaw/openclaw/issues/212207) [Bug]: /readyz stays ready while Gateway maintenance timers have stopped firing `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#212210](https://github.com/openclaw/openclaw/issues/212210) Slow links are treated as dead by the Gateway heartbeat, the Control UI and the iOS app: costly reconnect loops on high-latency networks `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:needs-live-repro` 💬1
+- [#212211](https://github.com/openclaw/openclaw/issues/212211) Clearing a chat breaks search results from its earlier transcripts `P2` `clawsweeper:source-repro` `impact:session-state` `issue-rating: 🦞 diamond lobster` 💬1
+- [#212203](https://github.com/openclaw/openclaw/issues/212203) [Feature]: Let operators disable the Gateway node subsystem and omit node-only agent tools `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#212209](https://github.com/openclaw/openclaw/issues/212209) [Feature]: Let operators turn off agent desktop control without disabling vision or other tools `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#212006](https://github.com/openclaw/openclaw/issues/212006) Update rolled back because another Gateway on the same release launcher restarted `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212201](https://github.com/openclaw/openclaw/issues/212201) [Feature]: Let operators turn off the Gateway GitHub integration without a tool deny policy `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#212149](https://github.com/openclaw/openclaw/issues/212149) Workspace-only read cannot open the full log of its own durable command `P2` `clawsweeper:source-repro` `impact:security` `issue-rating: 🦞 diamond lobster` 💬1
+- [#212178](https://github.com/openclaw/openclaw/issues/212178) [Bug]: openai provider models with ids starting with "openai/" fail with "Unable to materialize ... for its prepared api-key route" `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#212198](https://github.com/openclaw/openclaw/issues/212198) [Bug]: Replying under Slack compact progress starts a second session and leaves a deleted thread parent `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211925](https://github.com/openclaw/openclaw/issues/211925) [Bug]: fal lists unsupported video settings for MiniMax Live and HeyGen `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#212189](https://github.com/openclaw/openclaw/issues/212189) [Bug]: Control UI / WebChat turns without a `message` tool are instructed to reply via `message(action=send)` on peer `sessions_send` `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212186](https://github.com/openclaw/openclaw/issues/212186) Update failure: staging (2026.12.1) `P2` `clawsweeper:needs-info` `issue-rating: 🦪 silver shellfish` `impact:ux-friction` 💬1
+- [#212098](https://github.com/openclaw/openclaw/issues/212098) WhatsApp: using /help makes the next mention forget earlier group messages `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212049](https://github.com/openclaw/openclaw/issues/212049) session_status reports the session's stored thinking level during a run that has a per-run override `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212173](https://github.com/openclaw/openclaw/issues/212173) [Bug]: Quoted message-tool reply to a steered message is missing from chat history `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212023](https://github.com/openclaw/openclaw/issues/212023) Rerunning install.sh moves a Gateway installed with --port back to 18789 `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#212148](https://github.com/openclaw/openclaw/issues/212148) PostgreSQL chat search returns a digest-only preview instead of the matching line `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212158](https://github.com/openclaw/openclaw/issues/212158) [Bug]: Update falsely refused on multi-install host: state-dir ownership derived from an unrelated default-profile systemd unit `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#212153](https://github.com/openclaw/openclaw/issues/212153) [Bug]: Reply is lost when a background command started by another agent's message finishes `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
+- [#212143](https://github.com/openclaw/openclaw/issues/212143) Linux Quick Chat keeps showing Interrupted when a reply finishes while disconnected `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#212078](https://github.com/openclaw/openclaw/issues/212078) Setup pins the provider API on other saved models when one model is changed to text-only `P2` `clawsweeper:source-repro` `impact:auth-provider` `issue-rating: 🦞 diamond lobster` 💬1
+- [#212117](https://github.com/openclaw/openclaw/issues/212117) Custom model setup asks whether InternVL3 can accept images `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212136](https://github.com/openclaw/openclaw/issues/212136) [Feature]: Privacy-preserving targeted context diagnostics `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#212044](https://github.com/openclaw/openclaw/issues/212044) [Bug]: A hidden Claude CLI fork gets the spawning message’s text but not its pasted screenshot `P2` `clawsweeper:source-repro` `impact:session-state` `issue-rating: 🦞 diamond lobster` 💬1
+- [#212088](https://github.com/openclaw/openclaw/issues/212088) Ollama: view_image sends the PNG to the chat server instead of the configured vision server `P2` `clawsweeper:source-repro` `impact:auth-provider` `issue-rating: 🦞 diamond lobster` 💬1
+- [#212082](https://github.com/openclaw/openclaw/issues/212082) Opening a pinned Dashboard in a new tab can open Chat instead `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
+- [#212102](https://github.com/openclaw/openclaw/issues/212102) Changing an hourly reminder to a one-shot drops its queued notice `P2` `clawsweeper:source-repro` `impact:message-loss` `issue-rating: 🦞 diamond lobster` 💬1
+- [#211985](https://github.com/openclaw/openclaw/issues/211985) [Bug]: Reply-stall watchdog (~360 s) silently aborts healthy CLI-backend turns — native agy/Claude-CLI tool activity produces no semantic progress; auto-continuation replay livelocks `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `impact:message-loss` 💬1
+- [#212126](https://github.com/openclaw/openclaw/issues/212126) [Feature]: Add WorldRouter as a bundled model provider `P3` 💬1
+- [#212103](https://github.com/openclaw/openclaw/issues/212103) Process paste adds escape bytes to a plain answer after a terminal reset `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211604](https://github.com/openclaw/openclaw/issues/211604) Release tooling: simplify stale-notes recovery for already-signed stable tags `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `issue-rating: 🌊 off-meta tidepool` 💬1
+- [#212048](https://github.com/openclaw/openclaw/issues/212048) Google Interactions: a tool result with empty text makes every Gemini turn fail with HTTP 400 `no-stale` `P1` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212077](https://github.com/openclaw/openclaw/issues/212077) Classic setup saves changes before reporting a required database migration after a manual upgrade `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211885](https://github.com/openclaw/openclaw/issues/211885) [Bug]: Custom-provider setup saves Mistral Small 3.x, Llama 4 and Phi-4-multimodal as known text-only models, so setup never asks about image input `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212021](https://github.com/openclaw/openclaw/issues/212021) Chat history search can return an excerpt without the matching word `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212025](https://github.com/openclaw/openclaw/issues/212025) Rerunning the regular Linux installer starts a Gateway I explicitly stopped `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#212115](https://github.com/openclaw/openclaw/issues/212115) Local channel plugins never get a verified sender, so their DM senders cannot manage their own jobs `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:needs-security-review` 💬1
+- [#211980](https://github.com/openclaw/openclaw/issues/211980) Old worker runtimes can leave too little room to unpack the next runtime `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `issue-rating: 🦪 silver shellfish` 💬1
+- [#212091](https://github.com/openclaw/openclaw/issues/212091) Classic ACP child permission requests do not reach the approval broker `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211952](https://github.com/openclaw/openclaw/issues/211952) Generated session names retain “Título” when the provider uses a fullwidth colon `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211927](https://github.com/openclaw/openclaw/issues/211927) [Bug]: Update staging toast overlays a stale task-progress card `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#211977](https://github.com/openclaw/openclaw/issues/211977) Send now is missing while chat waits on a background command `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212084](https://github.com/openclaw/openclaw/issues/212084) test: Codex run-attempt filtered-catalog test fails on main after the fixed tool listing `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
+- [#211639](https://github.com/openclaw/openclaw/issues/211639) [Docs Bug]: Session JSON example uses model values that do not match the CLI `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211831](https://github.com/openclaw/openclaw/issues/211831) [Bug]: subagent registry sweep retries forever when the child's agent was removed from config (sessions.delete: Unknown agent id) `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211963](https://github.com/openclaw/openclaw/issues/211963) Managed proxy injects bracketed IPv6 `[::1]` into `no_proxy`, breaking Python httpx child processes `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212070](https://github.com/openclaw/openclaw/issues/212070) [Feature]: Cloud placement for the claude-cli runtime, so Claude Code agent turns can run off the Gateway host `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `issue-rating: 🌊 off-meta tidepool` 💬1
+- [#211947](https://github.com/openclaw/openclaw/issues/211947) [Bug]: Managed draft publication adds a commit without DCO sign-off `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
+- [#211873](https://github.com/openclaw/openclaw/issues/211873) Worker processes ignore OPENCLAW_PROXY_URL: sessions on proxy-only nodes fail with `worker could not reach gateway … ENOTFOUND` `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212043](https://github.com/openclaw/openclaw/issues/212043) [Bug]: setup.sh hangs forever at "Waiting for gateway health" on Ubuntu 25.10+ (uutils coreutils `timeout`) `bug` `no-stale` `bug:behavior` `P2` 💬1
+- [#212035](https://github.com/openclaw/openclaw/issues/212035) Wear OS blocks the next message after retrying a stopped reply `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211497](https://github.com/openclaw/openclaw/issues/211497) [Bug]: Ollama reply text is dropped from the assistant message when the stream fails or is stopped mid-answer `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211996](https://github.com/openclaw/openclaw/issues/211996) [Bug]: Gateway accepts an incomplete CA bundle during renewal and new clients cannot connect `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
+- [#212036](https://github.com/openclaw/openclaw/issues/212036) Ollama context configuration: configured num_ctx differs from standalone CLI runtime context `bug` `regression` 💬1
+- [#211984](https://github.com/openclaw/openclaw/issues/211984) Ollama image descriptions go to the chat server instead of the configured vision server `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211658](https://github.com/openclaw/openclaw/issues/211658) Install the npm update tarball into an empty staging prefix instead of reinstalling inside it `P1` `clawsweeper:needs-live-repro` `issue-rating: 🐚 platinum hermit` `impact:other` 💬1
+- [#211989](https://github.com/openclaw/openclaw/issues/211989) Updates from 2026.11.x run a second Doctor while the Gateway is down when any plugin is installed from a path or archive `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211994](https://github.com/openclaw/openclaw/issues/211994) Shortening a reminder’s interval leaves its queued notice waiting for the old time `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212024](https://github.com/openclaw/openclaw/issues/212024) Update failure: updater-runtime-retention (2026.10.2) `P2` `impact:ux-friction` 💬1
+- [#211970](https://github.com/openclaw/openclaw/issues/211970) Chat search finds an earlier message after an idle reset but cannot open it `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
+- [#211891](https://github.com/openclaw/openclaw/issues/211891) [Bug]: `openclaw infer embedding create` uses OpenAI when `memory.search.provider` is a local provider `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212016](https://github.com/openclaw/openclaw/issues/212016) Finished automation results are hard to find in the Control UI `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211919](https://github.com/openclaw/openclaw/issues/211919) [Bug]: Gateway does not handle SIGHUP — terminates immediately with no graceful drain, leaves -wal/-shm `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
+- [#211902](https://github.com/openclaw/openclaw/issues/211902) [Bug]: LM Studio: `infer model run --local` skips the model preload that agent turns do, so it fails when the model is not loaded `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#212019](https://github.com/openclaw/openclaw/issues/212019) [Feature]: Native app sign-in for non-Cloudflare identity-aware proxies (oauth2-proxy / OIDC) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:needs-security-review` 💬1
+- [#211812](https://github.com/openclaw/openclaw/issues/211812) [Docs Bug]: Models FAQ says context-overflow errors never reach model fallback, but they do once recovery is exhausted `no-stale` `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` 💬1
+- [#211886](https://github.com/openclaw/openclaw/issues/211886) Show what a running command is doing when the Processes pane has no output `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:source-repro` 💬1
+- [#211898](https://github.com/openclaw/openclaw/issues/211898) [Bug]: Custom local provider without an `api` field fails with "No API key found", though docs say `api` defaults to `openai-completions` `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211988](https://github.com/openclaw/openclaw/issues/211988) [Feature]: LiteLLM plugin: transcribe inbound audio through the LiteLLM provider `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#211942](https://github.com/openclaw/openclaw/issues/211942) [Bug]: Periphery can reject completed iOS and macOS reports before comparing them `P2` `issue-rating: 🦪 silver shellfish` `impact:other` 💬1
+- [#211959](https://github.com/openclaw/openclaw/issues/211959) Wear OS skips a repeated message after the phone reconnects `no-stale` `P1` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211904](https://github.com/openclaw/openclaw/issues/211904) [Bug]: ACP session/prompt on claude-cli runtime returns end_turn at the first text delta after a tool call; rest of the reply is never streamed `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `impact:message-loss` 💬1
+- [#211960](https://github.com/openclaw/openclaw/issues/211960) CI: Responses teardown test exits before its first request `bug` `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` 💬1
+- [#211845](https://github.com/openclaw/openclaw/issues/211845) Windows: health and channel probes time out when the Gateway listener is the release launcher's child `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211979](https://github.com/openclaw/openclaw/issues/211979) Reference another session by dropping it into the chat composer `enhancement` `clawsweeper:intake:feature` 💬1
+- [#211788](https://github.com/openclaw/openclaw/issues/211788) [Bug]: Failed managed-worktree base fetches can fill disk through idle retries `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211948](https://github.com/openclaw/openclaw/issues/211948) ACP cannot reopen a saved Claude CLI chat when older history is available only by offset `P2` `clawsweeper:source-repro` `impact:session-state` `issue-rating: 🦞 diamond lobster` 💬1
+- [#211700](https://github.com/openclaw/openclaw/issues/211700) [Bug]: exec is unusable in agent --local mode — node resolution demands gateway credentials when no gateway exists `P2` `clawsweeper:needs-info` `issue-rating: 🦐 gold shrimp` `impact:other` 💬1
+- [#211962](https://github.com/openclaw/openclaw/issues/211962) Cron: a job removed from an agent turn hands that turn's request scope to the next queued job `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211961](https://github.com/openclaw/openclaw/issues/211961) Transcript projection counter drift breaks every turn with "Active transcript bounded message page is incomplete" (2026.11.10) `no-stale` `P1` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211778](https://github.com/openclaw/openclaw/issues/211778) [Bug]: Exec completion wake in an isolated cron session runs on the agent default model instead of the job's model (cold cache, cost) `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211943](https://github.com/openclaw/openclaw/issues/211943) Swiping down inside command output loads older chat messages on Android `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211801](https://github.com/openclaw/openclaw/issues/211801) [Docs Bug]: Ollama troubleshooting says the repetition detector is limited to models under 34B; it runs on every model `clawsweeper:intake:docs` 💬1
+- [#211893](https://github.com/openclaw/openclaw/issues/211893) Cloud worker setup suggests installing tar when extraction fails for another reason `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
+- [#211520](https://github.com/openclaw/openclaw/issues/211520) [Bug]: A local model server that fails to start or is killed mid-reply is reported as a connection problem or timeout, with no exit status or stderr `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211606](https://github.com/openclaw/openclaw/issues/211606) [Docs Bug]: Ollama thinking example runs openclaw agent without a message and exits with an error `no-stale` `P3` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211922](https://github.com/openclaw/openclaw/issues/211922) Gateway start reports “still starting” when the installed service is ready on a different port `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211932](https://github.com/openclaw/openclaw/issues/211932) Active Memory: let operators add literal recall-intent phrases alongside the built-ins `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#211844](https://github.com/openclaw/openclaw/issues/211844) [Bug]: Sharing from iPhone to a deleted chat creates a new chat and shows “Sent” `P2` `clawsweeper:source-repro` `impact:session-state` `issue-rating: 🦞 diamond lobster` 💬1
+- [#211590](https://github.com/openclaw/openclaw/issues/211590) [Docs Bug]: LM Studio and Ollama config examples omit the required model name and fail validation `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211909](https://github.com/openclaw/openclaw/issues/211909) Moving a daily reminder earlier leaves its queued notice at the old time `P2` `clawsweeper:source-repro` `impact:message-loss` `issue-rating: 🦞 diamond lobster` 💬1
+- [#211905](https://github.com/openclaw/openclaw/issues/211905) A checkout that stops retrying can indefinitely block cleanup of healthy archived siblings `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211917](https://github.com/openclaw/openclaw/issues/211917) [Bug]: Node < 20 crashes at startup inside the Node-runtime recovery path — toSorted is not a function `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211914](https://github.com/openclaw/openclaw/issues/211914) Update failure: gateway-recovery-verification (2026.12.2) `P2` `clawsweeper:needs-info` `issue-rating: 🦪 silver shellfish` `impact:ux-friction` 💬1
+- [#211912](https://github.com/openclaw/openclaw/issues/211912) [Docs Bug]: vLLM page starts the server without `--enable-auto-tool-choice` / `--tool-call-parser`; agent turns then get HTTP 400 `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211895](https://github.com/openclaw/openclaw/issues/211895) Ctrl+Home and Ctrl+End sent through OpenClaw leave the middle item selected in fzf `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211910](https://github.com/openclaw/openclaw/issues/211910) [Bug]: Ollama model listed in config as the docs show (`params.keep_alive` only) is sent without `num_ctx` `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211460](https://github.com/openclaw/openclaw/issues/211460) [Docs Bug]: Automation guides omit completion-bound catch-up pacing `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211866](https://github.com/openclaw/openclaw/issues/211866) A failed checkout can keep the last slot and make a new session report the wrong branch `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
+- [#211828](https://github.com/openclaw/openclaw/issues/211828) Doctor --fix restarts a stopped local Gateway after switching to remote mode `P2` `clawsweeper:source-repro` `impact:crash-loop` `issue-rating: 🦞 diamond lobster` 💬1
+- [#211841](https://github.com/openclaw/openclaw/issues/211841) Pairing QR codes pin the replacement certificate before the Gateway serves it `P2` `clawsweeper:source-repro` `impact:security` `issue-rating: 🦞 diamond lobster` 💬1
+- [#211894](https://github.com/openclaw/openclaw/issues/211894) A full runtime-only worker image cannot be rebuilt from a clean base while retaining rollback `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:needs-live-repro` 💬1
+- [#211879](https://github.com/openclaw/openclaw/issues/211879) [Bug]: State on NFS (Amazon EFS): sidecar locks, SQLite identities and the scoped migration snapshot all fail `P1` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
+- [#211883](https://github.com/openclaw/openclaw/issues/211883) [Bug]: Mobile Control UI counts an idle cron-target session as a running subagent `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-info` 💬1
+- [#211843](https://github.com/openclaw/openclaw/issues/211843) PostgreSQL transcript search misses pasted words with combining accents `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211790](https://github.com/openclaw/openclaw/issues/211790) [Bug]: Custom-provider setup re-run with a trailing slash in the base URL creates a duplicate `-2` provider `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211565](https://github.com/openclaw/openclaw/issues/211565) [Bug]: plugin subagent.run without requester makes woken sessions children of agent main; Stop on main kills their subagents `no-stale` `P1` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211848](https://github.com/openclaw/openclaw/issues/211848) ACP editors cannot reopen a long chat after switching from Claude Code to an OpenAI model `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211863](https://github.com/openclaw/openclaw/issues/211863) Doctor migration backups in a configured external agent database root cannot be safely retired `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
+- [#211849](https://github.com/openclaw/openclaw/issues/211849) Discord button answers reference the click instead of the card `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211853](https://github.com/openclaw/openclaw/issues/211853) Session disk budget counts Doctor SQLite startup-migration backups `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211820](https://github.com/openclaw/openclaw/issues/211820) Shift+Space does not load earlier messages at the top of a chat `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211846](https://github.com/openclaw/openclaw/issues/211846) Windows: elevated gateway install --force moves an interactive task to S4U and the interactive CLI cannot supervise it `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬1
+- [#211830](https://github.com/openclaw/openclaw/issues/211830) [Bug]: diagnostics-prometheus still imports retired plugin-sdk barrels (plugin-runtime, security-runtime), so Doctor always flags it `security` `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` 💬1
+- [#211811](https://github.com/openclaw/openclaw/issues/211811) [Bug]: System-event queue saturation omits producer and drain diagnostics `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#211798](https://github.com/openclaw/openclaw/issues/211798) OpenRouter Gemini: replay strips the encrypted reasoning stored on tool calls, so each follow-up run rewrites history and misses the prompt cache `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
+- [#211785](https://github.com/openclaw/openclaw/issues/211785) [Bug]: The documented `extra_body.tool_choice: "required"` override is sent on requests that have no tools `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
+- [#211782](https://github.com/openclaw/openclaw/issues/211782) [Bug]: `openclaw memory index` reports "Memory index updated… 0 files indexed" and exits 0 when managed local embeddings fail `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211757](https://github.com/openclaw/openclaw/issues/211757) Memory search v2 times out on already indexed results while session indexing catches up `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211662](https://github.com/openclaw/openclaw/issues/211662) [Feature]: Browse local models you could run, with hardware fit, before pulling them `P3` `impact:ux-friction` 💬1
+- [#211633](https://github.com/openclaw/openclaw/issues/211633) [Feature]: Share compute from a multiplayer OpenClaw Gateway `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:needs-security-review` 💬1
+- [#211731](https://github.com/openclaw/openclaw/issues/211731) [Bug]: Token counts sent only as llama.cpp-style `timings.prompt_n` / `predicted_n` are not recovered; usage shows as unavailable `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
+- [#211729](https://github.com/openclaw/openclaw/issues/211729) PostgreSQL session search misses a phrase after repeated words in one message `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
+- [#211735](https://github.com/openclaw/openclaw/issues/211735) [Bug]: Code Mode bridge validation warnings omit rejected tool and field, blocking unattended remediation `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
+- [#211721](https://github.com/openclaw/openclaw/issues/211721) [Bug]: Signal container transport: signal-cli-rest-api 0.101 returns /v2/send as an array, so every messageId is "unknown" and approval reactions never register `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211726](https://github.com/openclaw/openclaw/issues/211726) Wear OS: Send again can block the next message after a silent reply `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211670](https://github.com/openclaw/openclaw/issues/211670) [Bug]: Local server out-of-memory HTTP 500 is retried for about a minute, then reported as "The AI service is having trouble. Please try again in a moment." `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211721](https://github.com/openclaw/openclaw/issues/211721) [Bug]: Signal container transport: signal-cli-rest-api 0.101 returns /v2/send as an array, so every messageId is "unknown" and approval reactions never register `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211741](https://github.com/openclaw/openclaw/issues/211741) [Bug]: A local model reply that is only reasoning ends as "No answer was returned" with no cause `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211731](https://github.com/openclaw/openclaw/issues/211731) [Bug]: Token counts sent only as llama.cpp-style `timings.prompt_n` / `predicted_n` are not recovered; usage shows as unavailable `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211737](https://github.com/openclaw/openclaw/issues/211737) [Bug]: Saving a queued chat edit jumps to the latest reply `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211735](https://github.com/openclaw/openclaw/issues/211735) [Bug]: Code Mode bridge validation warnings omit rejected tool and field, blocking unattended remediation `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211658](https://github.com/openclaw/openclaw/issues/211658) Install the npm update tarball into an empty staging prefix instead of reinstalling inside it `P1` `clawsweeper:needs-live-repro` `issue-rating: 🐚 platinum hermit` `impact:other` 💬1
-- [#211738](https://github.com/openclaw/openclaw/issues/211738) [Bug]: LM Studio setup says "could not be reached… Start LM Studio" when the server answered 200 with a different model list `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211729](https://github.com/openclaw/openclaw/issues/211729) PostgreSQL session search misses a phrase after repeated words in one message `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
 - [#211749](https://github.com/openclaw/openclaw/issues/211749) Detached image completion can pass the sandbox projection into the managed-worktree ownership check `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211747](https://github.com/openclaw/openclaw/issues/211747) Add MiniMax-M4 to the MiniMax provider catalog `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
 - [#211723](https://github.com/openclaw/openclaw/issues/211723) ACP cannot reopen a short Claude CLI chat after a large paste `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211709](https://github.com/openclaw/openclaw/issues/211709) Private child completion test reports a timeout before the next chat reply arrives `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211582](https://github.com/openclaw/openclaw/issues/211582) [Bug]: One failed model listing empties the discovered vLLM model list until the next successful refresh `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211350](https://github.com/openclaw/openclaw/issues/211350) [Bug]: Corrupt completion outcome aborts the pending input repair pass `bug` `bug:behavior` `P2` `clawsweeper:no-new-fix-pr` 💬1
 - [#211722](https://github.com/openclaw/openclaw/issues/211722) [Bug]: `openclaw models set <bare-id>` saves `openai/<id>` when a configured local provider is the only one that lists the model `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211724](https://github.com/openclaw/openclaw/issues/211724) [Bug]: WhatsApp connect/disconnect notices fill an idle session's system-event queue (20) and block later events `P2` `impact:session-state` 💬1
 - [#211707](https://github.com/openclaw/openclaw/issues/211707) Chat mention redo browser test can fail before the editor loads `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211641](https://github.com/openclaw/openclaw/issues/211641) Download disappears from an open tool output when chat refreshes `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211691](https://github.com/openclaw/openclaw/issues/211691) Profile binding wire test waits for a reply on a retired connection `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
-- [#211354](https://github.com/openclaw/openclaw/issues/211354) Live goal QA treats a steered continue as a missing completion reply `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
 - [#211699](https://github.com/openclaw/openclaw/issues/211699) Agent exec cleanup test can time out while its fake Claude CLI hangs on login checks `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
 - [#211695](https://github.com/openclaw/openclaw/issues/211695) [Bug]: Tool call with arguments sent as a JSON object fails the turn with a TypeError and a generic reply `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211680](https://github.com/openclaw/openclaw/issues/211680) [Bug]: Managed llama.cpp chat model with a missing file fails with "OpenClaw couldn't finish this reply" and no recovery step `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211306](https://github.com/openclaw/openclaw/issues/211306) Gateway cache-prefix test counts replayed assistant status as an extra compaction `P3` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
 - [#211692](https://github.com/openclaw/openclaw/issues/211692) [Bug]: Interrupted managed llama.cpp download leaves a .partial file that is never cleaned up or resumed `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:source-repro` 💬1
 - [#211702](https://github.com/openclaw/openclaw/issues/211702) [Bug]: Stopped local model server: connection refused retried for 107 s, classified as timeout, and reported as "check your connection" `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
-- [#211700](https://github.com/openclaw/openclaw/issues/211700) [Bug]: exec is unusable in agent --local mode — node resolution demands gateway credentials when no gateway exists `P2` `clawsweeper:needs-info` `issue-rating: 🦐 gold shrimp` `impact:other` 💬1
-- [#211299](https://github.com/openclaw/openclaw/issues/211299) Talk saves Cedar for OpenAI tts-1, then cannot speak replies `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
 - [#211687](https://github.com/openclaw/openclaw/issues/211687) Google provider: "Models unavailable" and "Invalid response" for google/gemini-2.5-flash on Windows[Bug]: Control UI: `bug` `bug:behavior` `clawsweeper:needs-info` `impact:auth-provider` 💬1
-- [#211686](https://github.com/openclaw/openclaw/issues/211686) [Bug]: Windows npm backup stops at managed-browser directory realpath with EPERM and no actionable recovery diagnostic `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬1
 - [#211636](https://github.com/openclaw/openclaw/issues/211636) [Bug]: Swiping sideways across a chat table loads older messages `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
 - [#211668](https://github.com/openclaw/openclaw/issues/211668) [Bug]: Ollama chat with a model that is not pulled says "Choose another model" instead of suggesting ollama pull `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211648](https://github.com/openclaw/openclaw/issues/211648) [Bug]: Local server with a smaller real context than the saved 128,000 dead-ends in "Context overflow… Try /reset"; auto-compaction finds nothing to compact `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
 - [#211656](https://github.com/openclaw/openclaw/issues/211656) [Bug]: Any HTTP 400 mentioning "role" from a local server is shown as "Message ordering conflict… use /new" `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211324](https://github.com/openclaw/openclaw/issues/211324) Live QA times out after the requester has reported its child’s result `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211398](https://github.com/openclaw/openclaw/issues/211398) [Bug]: auth-profile rate_limit cooldown outlives the provider limit and cannot be cleared on a running Gateway (state rewritten from memory) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
 - [#211620](https://github.com/openclaw/openclaw/issues/211620) [Feature]: Add a copy button to Template file previews in the Control UI `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211621](https://github.com/openclaw/openclaw/issues/211621) [Bug]: Templates detail page previews only SOUL.md, though the docs say all workspace files are readable before Add `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `issue-rating: 🦪 silver shellfish` 💬1
-- [#211662](https://github.com/openclaw/openclaw/issues/211662) [Feature]: Browse local models you could run, with hardware fit, before pulling them `P3` `impact:ux-friction` 💬1
 - [#211661](https://github.com/openclaw/openclaw/issues/211661) [Bug]: Third-party plugin harnesses do not receive a trajectory recorder `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211586](https://github.com/openclaw/openclaw/issues/211586) A nested Claude CLI fork can lose the original user request `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211651](https://github.com/openclaw/openclaw/issues/211651) [Feature]: Revocable SDK lifetime for member-started Gateway resources `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:needs-security-review` 💬1
-- [#211647](https://github.com/openclaw/openclaw/issues/211647) [Bug]: 2026.12.1 WSL gateway restart intermittently restarts twice and times out `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-info` 💬1
-- [#211639](https://github.com/openclaw/openclaw/issues/211639) [Docs Bug]: Session JSON example uses model values that do not match the CLI `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211638](https://github.com/openclaw/openclaw/issues/211638) Wiki pages cannot be found by ID after a YAML field beginning with three dashes `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211633](https://github.com/openclaw/openclaw/issues/211633) [Feature]: Share compute from a multiplayer OpenClaw Gateway `P3` 💬1
-- [#211307](https://github.com/openclaw/openclaw/issues/211307) [Bug]: Cron run marked error "child-session handoff completed without a final assistant payload" after agents_wait already collected a failed collect=true child (2026.12.1) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
-- [#211632](https://github.com/openclaw/openclaw/issues/211632) [Feature]: Settable session observer timeout `enhancement` `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` 💬1
-- [#211567](https://github.com/openclaw/openclaw/issues/211567) Chat search finds a message from before /clear but cannot open it `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211580](https://github.com/openclaw/openclaw/issues/211580) PostgreSQL memory indexing repeatedly fetches large messages from the same chat `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211371](https://github.com/openclaw/openclaw/issues/211371) [Bug]: Up cannot recall history in a running Node REPL started with exec `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
-- [#211606](https://github.com/openclaw/openclaw/issues/211606) [Docs Bug]: Ollama thinking example runs openclaw agent without a message and exits with an error `no-stale` `P3` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211584](https://github.com/openclaw/openclaw/issues/211584) [Bug]: Memory search blames a settings change and returns nothing when Ollama's /api/tags fails `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211603](https://github.com/openclaw/openclaw/issues/211603) [Docs Bug]: Ollama page says baseURL is accepted, but config validation rejects it `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211590](https://github.com/openclaw/openclaw/issues/211590) [Docs Bug]: LM Studio and Ollama config examples omit the required model name and fail validation `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211599](https://github.com/openclaw/openclaw/issues/211599) Code Mode process poll drops an early stderr diagnostic after large stdout `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
-- [#211577](https://github.com/openclaw/openclaw/issues/211577) Process paste adds escape bytes to a plain shell prompt `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
-- [#211554](https://github.com/openclaw/openclaw/issues/211554) [Bug]: Reinstalling with a named profile reports success but skips upgrade checks `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211372](https://github.com/openclaw/openclaw/issues/211372) macOS: starting a stopped Gateway silently switches away from the Node selected by the LaunchAgent `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
-- [#211329](https://github.com/openclaw/openclaw/issues/211329) OpenClaw ID nodes cannot reach pairing when the temporary directory contains a space `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211578](https://github.com/openclaw/openclaw/issues/211578) [Bug]: Automation preview shows a different Telegram topic from the outgoing report `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
-- [#211323](https://github.com/openclaw/openclaw/issues/211323) Deferred system event gets stuck on a repeating reminder whose active hours never open `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211585](https://github.com/openclaw/openclaw/issues/211585) Queued WhatsApp swipe replies lose an explicitly requested quote `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
-- [#211380](https://github.com/openclaw/openclaw/issues/211380) Space and Shift+Space type into the composer instead of scrolling the focused chat `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
-- [#211608](https://github.com/openclaw/openclaw/issues/211608) Copilot Auto can show “selected model unavailable” on a successful Control UI reply `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-live-repro` 💬1
-- [#211604](https://github.com/openclaw/openclaw/issues/211604) Release tooling: simplify stale-notes recovery for already-signed stable tags `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `issue-rating: 🌊 off-meta tidepool` 💬1
-- [#211561](https://github.com/openclaw/openclaw/issues/211561) Approving a Session Share permission can lock a paired device out `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-security-review` `clawsweeper:source-repro` 💬1
-- [#211589](https://github.com/openclaw/openclaw/issues/211589) Let channel senders create conversation-scoped automations without full operator.admin `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:needs-security-review` 💬1
-- [#211581](https://github.com/openclaw/openclaw/issues/211581) [Bug]: Premature Ollama compaction despite valid contextUsage causes full prompt reprocessing on second chat turn `bug` `bug:behavior` `P2` `impact:session-state` 💬1
-- [#211564](https://github.com/openclaw/openclaw/issues/211564) Gateway speech conversion rejects a model supported by the channel’s provider `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:other` 💬1
-- [#211573](https://github.com/openclaw/openclaw/issues/211573) Feishu Bitable comment notifications are dropped before reaching the agent `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211565](https://github.com/openclaw/openclaw/issues/211565) [Bug]: plugin subagent.run without requester makes woken sessions children of agent main; Stop on main kills their subagents `no-stale` `P1` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211562](https://github.com/openclaw/openclaw/issues/211562) Codex: report omitted tool-output images with count and source references `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211551](https://github.com/openclaw/openclaw/issues/211551) [Bug]: openclaw wiki compile rewrites hand-written frontmatter on reports/*.md `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211548](https://github.com/openclaw/openclaw/issues/211548) Quiet automation run is marked failed when the model revises its accepted record_result `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211207](https://github.com/openclaw/openclaw/issues/211207) Gateway startup can fail when a short schema lock overlaps the webhook completion read `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211540](https://github.com/openclaw/openclaw/issues/211540) [Docs Bug]: "Cold local model times out" advice sets timeoutSeconds to the value loopback models already get `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211532](https://github.com/openclaw/openclaw/issues/211532) [Bug]: Realtime Talk shows "Realtime provider error" every turn when a relay sends its own response.create `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211533](https://github.com/openclaw/openclaw/issues/211533) [Bug]: Custom OpenAI-compatible server on localhost gets the 30 s remote setup check, not the 90 s local one `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211527](https://github.com/openclaw/openclaw/issues/211527) [Bug]: Managed llama.cpp setup rejects 8 GiB hosts unless 6 GiB is free at that moment `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `impact:ux-friction` 💬1
-- [#211531](https://github.com/openclaw/openclaw/issues/211531) Recurring condition job stops evaluating after a cold-start admission failure, and a heartbeat waits until shutdown `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `issue-rating: 🦪 silver shellfish` 💬1
-- [#211494](https://github.com/openclaw/openclaw/issues/211494) [Bug]: Audio transcription with gpt-transcribe fails through LiteLLM proxies (verbose_json rejected) `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211523](https://github.com/openclaw/openclaw/issues/211523) [Bug]: Ollama setup says the server could not be reached when the base URL is typed without http:// `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211520](https://github.com/openclaw/openclaw/issues/211520) [Bug]: A local model server that fails to start or is killed mid-reply is reported as a connection problem or timeout, with no exit status or stderr `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211516](https://github.com/openclaw/openclaw/issues/211516) mcp serve: exec/plugin approvals are never pushed to MCP clients, and expiry is silent and indistinguishable from unknown `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
-- [#211512](https://github.com/openclaw/openclaw/issues/211512) [Bug]: A second request can stop a local model server that is still answering the first one `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211378](https://github.com/openclaw/openclaw/issues/211378) Skills lint reports an existing folder as missing when a Markdown link ends in / `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211508](https://github.com/openclaw/openclaw/issues/211508) [Feature]: Allow independent session writes to run concurrently within one PostgreSQL agent store `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211515](https://github.com/openclaw/openclaw/issues/211515) [Feature]: Use Gemini's speech-to-text models for voice notes and live transcription `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:linked-pr-open` `clawsweeper:needs-live-repro` 💬1
-- [#211504](https://github.com/openclaw/openclaw/issues/211504) [Bug]: Concurrent requests on lean-profile Gateways repeatedly rotate and respawn session-store workers `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211497](https://github.com/openclaw/openclaw/issues/211497) [Bug]: Ollama reply text is dropped from the assistant message when the stream fails or is stopped mid-answer `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211513](https://github.com/openclaw/openclaw/issues/211513) Update failure: plugin-target-unavailable (2026.9.4) `P0` `impact:ux-release-blocker` 💬1
-- [#211313](https://github.com/openclaw/openclaw/issues/211313) WhatsApp: group messages received during a reply are missing from the next mention `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211502](https://github.com/openclaw/openclaw/issues/211502) [Bug]: openai-completions clamps max_tokens to a useless value (16..2048) instead of compacting first — turn ends with stopReason=length and a 132-token "one heading" reply `P2` `impact:other` 💬1
-- [#211501](https://github.com/openclaw/openclaw/issues/211501) Localizable text and button labels for approval cards (exec, plugin, resolved/expired) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211490](https://github.com/openclaw/openclaw/issues/211490) [Bug]: Managed llama.cpp model download is cut off after 30 minutes and restarts from zero `no-stale` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` `clawsweeper:source-repro` 💬1
-- [#211180](https://github.com/openclaw/openclaw/issues/211180) Doctor model metadata persistence check retains four generated fields on main `P2` `issue-rating: 🦪 silver shellfish` `impact:other` 💬1
-- [#211486](https://github.com/openclaw/openclaw/issues/211486) [Bug]: Windows npm update to 2026.12.1 rolls back at Codex plugin Doctor preparation `bug` `regression` `P1` `clawsweeper:no-new-fix-pr` 💬1
-- [#211485](https://github.com/openclaw/openclaw/issues/211485) [Bug]: Unattended Ollama setup requests a model download when it cannot list installed models `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211488](https://github.com/openclaw/openclaw/issues/211488) [Bug]: Scheduled jobs on an on-demand local model server are skipped as "provider down" instead of starting the server `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211489](https://github.com/openclaw/openclaw/issues/211489) [Feature]: Configurable Responses model for Codex OAuth image generation (currently hard-coded to gpt-6-astra) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211478](https://github.com/openclaw/openclaw/issues/211478) [Feature]: Support MiniMax-M4 (adaptive thinking, default effort max) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211472](https://github.com/openclaw/openclaw/issues/211472) [Bug]: Node and browser reconnect delays restart after every short successful connection `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211474](https://github.com/openclaw/openclaw/issues/211474) [Bug]: Resized browser screenshots omit viewport click mapping `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211466](https://github.com/openclaw/openclaw/issues/211466) doctor --fix with isolated OPENCLAW_STATE_DIR deletes another gateway's session-archive-read-cache: repair resolves the host /tmp/openclaw root, not the state dir `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211469](https://github.com/openclaw/openclaw/issues/211469) Update to 2026.12.1 always rolls back (doctor-failed): post-activation doctor rejects legacy agents.defaults.heartbeat before migrating it `P1` `maturity:stable` `impact:ux-friction` 💬1
-- [#211465](https://github.com/openclaw/openclaw/issues/211465) [Bug]: Channel failure replies tell non-operator chat users to run `openclaw configure` / `openclaw doctor --fix` `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211468](https://github.com/openclaw/openclaw/issues/211468) [Feature]: diagnostics-otel: expose content-free tool result status on tool.execution spans `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
-- [#211399](https://github.com/openclaw/openclaw/issues/211399) [Bug]: npm upgrade 2026.11.7 → 2026.12.1: `doctor --fix` fails with "Plugin codex Doctor source must be prepared before loading" (version-bound codex plugin left as a pending deferred migration); re-running doctor fails the same way `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-info` 💬1
-- [#211464](https://github.com/openclaw/openclaw/issues/211464) [Feature]: Add a Knowledge section to the iOS app `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211460](https://github.com/openclaw/openclaw/issues/211460) [Docs Bug]: Automation guides omit completion-bound catch-up pacing `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211456](https://github.com/openclaw/openclaw/issues/211456) xAI Responses costs ignore the provider-reported bill `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211455](https://github.com/openclaw/openclaw/issues/211455) [Bug]: "Automation did not start" notice ignores failureAlert opt-outs and posts raw operator errors to the owner chat `no-stale` `P2` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211453](https://github.com/openclaw/openclaw/issues/211453) [Bug]: Google Chat drops the destination of links inserted with the Format menu `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211439](https://github.com/openclaw/openclaw/issues/211439) [Bug]: cron startup overflow jobs stall behind a long immediate agent run when startup scheduling is retried (2026.12.1) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211446](https://github.com/openclaw/openclaw/issues/211446) Gateway chat path persists the user turn before `before_agent_run`; a `block` verdict leaves the refused prompt in history and resends it on the next turn `P1` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-security-review` `clawsweeper:source-repro` 💬1
-- [#211444](https://github.com/openclaw/openclaw/issues/211444) [Bug]: Session disk budget never reaches its target on a busy Gateway because each pass stops at the first momentarily blocked WAL checkpoint `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211425](https://github.com/openclaw/openclaw/issues/211425) [Bug]: Ollama setup offers a 9.6 GB model download when it cannot list installed models `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211426](https://github.com/openclaw/openclaw/issues/211426) [Bug]: Memory status reports semantic vectors ready after the Ollama embedding check fails `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211427](https://github.com/openclaw/openclaw/issues/211427) [Bug]: doctor reports a Matrix account's client/credentials.sqlite as a "state" store with 40 pending migrations (false warning that --fix never clears) `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211286](https://github.com/openclaw/openclaw/issues/211286) Upgrade tests stop OpenClaw before its configured WhatsApp plugin finishes installing `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211388](https://github.com/openclaw/openclaw/issues/211388) [Bug]: Telegram join-intro infinite retry loop on Channel Direct Messages (is_direct_messages: true) spawns isolated LLM turn every ~3m `no-stale` `P1` `clawsweeper:fix-shape-clear` `clawsweeper:queueable-fix` 💬1
-- [#211251](https://github.com/openclaw/openclaw/issues/211251) Fallback QA scenario expects a backup after a normally completed blank reply `P3` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-product-decision` `clawsweeper:source-repro` 💬1
-- [#211282](https://github.com/openclaw/openclaw/issues/211282) Moving a one-shot reminder earlier loses its queued system event `P2` `clawsweeper:source-repro` `impact:data-loss` `issue-rating: 🦞 diamond lobster` 💬1
-- [#211266](https://github.com/openclaw/openclaw/issues/211266) Android Talk drops speech that takes longer than 45 seconds to generate `P2` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` `maturity:stable` 💬1
-- [#211389](https://github.com/openclaw/openclaw/issues/211389) [Bug]: Telegram and Discord step list disappears after each turn while steps are still open `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:source-repro` `clawsweeper:linked-pr-open` 💬1
-- [#211402](https://github.com/openclaw/openclaw/issues/211402) [Bug]: Automations saved on the Codex runtime can't be moved after the model's route switches to openclaw `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:needs-maintainer-review` `clawsweeper:needs-product-decision` 💬1
-- [#211393](https://github.com/openclaw/openclaw/issues/211393) [Bug]: Automations Owner field cannot set the ownership required for chat edits `P2` `clawsweeper:no-new-fix-pr` `clawsweeper:fix-shape-clear` `clawsweeper:needs-maintainer-review` 💬1
-- [#211397](https://github.com/openclaw/openclaw/issues/211397) Docs: explain reconnecting to an existing hosted Chrome desktop after pause `P3` `clawsweeper:source-repro` `issue-rating: 🦞 diamond lobster` 💬1
 
 #### 🔒 Closed Issues
-- [#160719](https://github.com/openclaw/openclaw/issues/160719) [Bug]: sessions.delete returns ok:true / deleted:false and silently keeps a running session_windows row when its session_nodes entry is empty and invalid (entry_valid=-1) — no CLI, doctor or reaper path can retire it
-- [#164065](https://github.com/openclaw/openclaw/issues/164065) Telegram requireMention does not gate bare slash commands in groups
-- [#162026](https://github.com/openclaw/openclaw/issues/162026) [Bug]: Selected tab sharing hangs in Dia when tab groups do not settle
-- [#143206](https://github.com/openclaw/openclaw/issues/143206) Bug: Dreaming run with failed and pending narratives is recorded as OK without retry
-- [#201468](https://github.com/openclaw/openclaw/issues/201468) fix(macos): launch alert gives generic credential recovery steps when the bundled CLI refuses a schema migration for an older Gateway service
 - [#176260](https://github.com/openclaw/openclaw/issues/176260) [Bug]: Enabling context-mode de laysgateway startup by~170s on ARM64/PROot
-- [#152916](https://github.com/openclaw/openclaw/issues/152916) [Bug]: Heartbeat scratch emptiness check treats boilerplate markdown as content, so one agent runs heartbeat turns while sibling agents skip
-- [#142681](https://github.com/openclaw/openclaw/issues/142681) Update failure: doctor-failed (2026.9.2)
+- [#105729](https://github.com/openclaw/openclaw/issues/105729) [Bug]: OpenAI-compatible proxy transport clamps max_completion_tokens to 1 after context precheck
+- [#206136](https://github.com/openclaw/openclaw/issues/206136) [Bug]: `openclaw agent` returns an empty "ok" when the turn calls sessions_yield, and the reply after the subagent finishes never reaches the caller
 - [#176223](https://github.com/openclaw/openclaw/issues/176223) workboard: refreshDiagnostics bumps workboard_cards.updated_at for every scanned card, defeating staleness heuristics
 - [#176183](https://github.com/openclaw/openclaw/issues/176183) Model fallback abandoned after first candidate in continuation sub-runs (lane FailoverError thrown before next_fallback step)
-- [#151790](https://github.com/openclaw/openclaw/issues/151790) Discord direct-mode CLI send can outlive the message by 30-47s; callers' deadlines kill it mid-bookkeeping
-- [#144179](https://github.com/openclaw/openclaw/issues/144179) sessions delete permanently vetoed by a retired Codex binding generation on non-Codex sessions
+- [#211954](https://github.com/openclaw/openclaw/issues/211954) [Docs Bug]: Android notification forwarding docs omit the default target session and any warning that forwarded text is third-party content
 - [#176236](https://github.com/openclaw/openclaw/issues/176236) docs(browser): no recovery steps for "Chromium profile lock names another hostname"
 - [#176159](https://github.com/openclaw/openclaw/issues/176159) [Bug]: Node bootstrap artifact prepare returns a deleted tarball path when the provider closes mid-preparation
 - [#211209](https://github.com/openclaw/openclaw/issues/211209) [Bug]: SQLite automatic session maintenance fails every cycle: "expected Session maintenance preparation to be defined" (worker releases preparation via late metadata cleanup)
-- [#211387](https://github.com/openclaw/openclaw/issues/211387) [Bug]: Anthropic prompt cache busted <5m across Telegram and internal/A2A wakes (tool emoji schema / Reasoning= toggle)
-- [#157587](https://github.com/openclaw/openclaw/issues/157587) [Bug]: Session Activity Indicators missing/not working MacOS App
+- [#211777](https://github.com/openclaw/openclaw/issues/211777) [Bug]: 2026.12.2 managed-release Gateway retains shared-state worker policy refusals after clean restart
+- [#191716](https://github.com/openclaw/openclaw/issues/191716) [Bug]: iOS app cannot load full conversation history while desktop shows older messages
 - [#178397](https://github.com/openclaw/openclaw/issues/178397) [Bug]: Combined MCP catalog serves stale sibling tools when invalidation lands during discovery
 - [#178396](https://github.com/openclaw/openclaw/issues/178396) [Bug]: Remote model catalog is published while a plugin replacement drain is pending
 - [#177455](https://github.com/openclaw/openclaw/issues/177455) [Bug]: Chat metadata catch-up can overwrite a publication failure with "available"
 - [#177393](https://github.com/openclaw/openclaw/issues/177393) [Bug]: Model fallback restoration notice is committed after the model selection changes mid-write
 - [#176162](https://github.com/openclaw/openclaw/issues/176162) [Bug]: Disposed context engine can be retained and run again for deferred maintenance
-- [#211280](https://github.com/openclaw/openclaw/issues/211280) [Bug]: Knowledge writes fail with "The ontology is unavailable" after the plugin-files location is re-pointed mid-session
-- [#144881](https://github.com/openclaw/openclaw/issues/144881) [Feature]: Make the 256 KB workspace file preview cap configurable (or raise the default)
+- [#212075](https://github.com/openclaw/openclaw/issues/212075) [Regression 2026.12.1] Control UI: only first image attachment per chat session sends; subsequent image sends fail with 'Browser attachment storage is unavailable'
+- [#212045](https://github.com/openclaw/openclaw/issues/212045) Durable background commands say earlier output is unrecoverable even when the log still has it
+- [#211995](https://github.com/openclaw/openclaw/issues/211995) openclaw update --tag rejects composed archives that npm install -g accepts (ERESOLVE, baileys audio-decode peer)
+- [#194226](https://github.com/openclaw/openclaw/issues/194226) [Docs]: Ollama compatible-mode guide overstates num_ctx enforcement
+- [#211874](https://github.com/openclaw/openclaw/issues/211874) sessions_spawn with placement + projectGitUrl always fails with `sessions.create projectGitUrl requires an initial turn`
+- [#194759](https://github.com/openclaw/openclaw/issues/194759) [Bug]: classifyCompactionReason labels a provider 429 on the summarizer as guard_blocked (the safeguard prefix contains "guard"), so compaction-diag and lifecycle events blame the quality guard
+- [#183723](https://github.com/openclaw/openclaw/issues/183723) [Docs]: Windows token-recovery instructions omit .cmd workaround for Restricted PowerShell policy
 - [#211270](https://github.com/openclaw/openclaw/issues/211270) [Bug]: Slack native Stop aborts the run but reports "The selected session changed before its operation committed"
 - [#211392](https://github.com/openclaw/openclaw/issues/211392) [Bug]: Extension relay (attachOnly, headed Chrome): every screenshot and new tab raises the user's window on 2026.12.1
-- [#211359](https://github.com/openclaw/openclaw/issues/211359) [Bug]: Frozen source install fails with ERR_PNPM_TRUST_DOWNGRADE
-- [#211619](https://github.com/openclaw/openclaw/issues/211619) [Bug]: 2026.12.1 stops injecting skills catalog into system prompt after post-boot rescan; persisted snapshots ignored
-- [#211618](https://github.com/openclaw/openclaw/issues/211618) [Bug]: 2026.12.1 stops injecting skills catalog into system prompt after post-boot rescan — persisted session_entry_snapshots ignored, empty rebuild
-- [#210724](https://github.com/openclaw/openclaw/issues/210724) [Bug]: Ollama JSON format prevents a local model from calling tools
-- [#202440](https://github.com/openclaw/openclaw/issues/202440) WhatsApp outbound send fails with 'No active WhatsApp Web listener' during an app-silent watchdog reconnect instead of waiting for the replacement listener
-- [#209711](https://github.com/openclaw/openclaw/issues/209711) [Bug]: Sandboxed runs ignore `skills.limits.maxSkillsPromptChars` — skills catalog is rebuilt at the 18,000-char default
-- [#211491](https://github.com/openclaw/openclaw/issues/211491) [Bug]: Models whose ID starts with the provider ID are rejected as "model not allowed" when picked in the Control UI
+- [#212006](https://github.com/openclaw/openclaw/issues/212006) Update rolled back because another Gateway on the same release launcher restarted
+- [#212149](https://github.com/openclaw/openclaw/issues/212149) Workspace-only read cannot open the full log of its own durable command
+- [#212178](https://github.com/openclaw/openclaw/issues/212178) [Bug]: openai provider models with ids starting with "openai/" fail with "Unable to materialize ... for its prepared api-key route"
+- [#211337](https://github.com/openclaw/openclaw/issues/211337) A graceful restart can lose an acknowledged follow-up before its reply starts
+- [#211925](https://github.com/openclaw/openclaw/issues/211925) [Bug]: fal lists unsupported video settings for MiniMax Live and HeyGen
+- [#212098](https://github.com/openclaw/openclaw/issues/212098) WhatsApp: using /help makes the next mention forget earlier group messages
+- [#212049](https://github.com/openclaw/openclaw/issues/212049) session_status reports the session's stored thinking level during a run that has a per-run override
+- [#212023](https://github.com/openclaw/openclaw/issues/212023) Rerunning install.sh moves a Gateway installed with --port back to 18789
+- [#212078](https://github.com/openclaw/openclaw/issues/212078) Setup pins the provider API on other saved models when one model is changed to text-only
+- [#212117](https://github.com/openclaw/openclaw/issues/212117) Custom model setup asks whether InternVL3 can accept images
+- [#209620](https://github.com/openclaw/openclaw/issues/209620) [Release]: Bind gbrain npm trusted publishing and investigate ENEEDAUTH deferral
+- [#212044](https://github.com/openclaw/openclaw/issues/212044) [Bug]: A hidden Claude CLI fork gets the spawning message’s text but not its pasted screenshot
+- [#212088](https://github.com/openclaw/openclaw/issues/212088) Ollama: view_image sends the PNG to the chat server instead of the configured vision server
+- [#212102](https://github.com/openclaw/openclaw/issues/212102) Changing an hourly reminder to a one-shot drops its queued notice
+- [#211985](https://github.com/openclaw/openclaw/issues/211985) [Bug]: Reply-stall watchdog (~360 s) silently aborts healthy CLI-backend turns — native agy/Claude-CLI tool activity produces no semantic progress; auto-continuation replay livelocks
+- [#212103](https://github.com/openclaw/openclaw/issues/212103) Process paste adds escape bytes to a plain answer after a terminal reset
+- [#212048](https://github.com/openclaw/openclaw/issues/212048) Google Interactions: a tool result with empty text makes every Gemini turn fail with HTTP 400
+- [#212077](https://github.com/openclaw/openclaw/issues/212077) Classic setup saves changes before reporting a required database migration after a manual upgrade
+- [#211885](https://github.com/openclaw/openclaw/issues/211885) [Bug]: Custom-provider setup saves Mistral Small 3.x, Llama 4 and Phi-4-multimodal as known text-only models, so setup never asks about image input
+- [#212021](https://github.com/openclaw/openclaw/issues/212021) Chat history search can return an excerpt without the matching word
+- [#212025](https://github.com/openclaw/openclaw/issues/212025) Rerunning the regular Linux installer starts a Gateway I explicitly stopped
+- [#211980](https://github.com/openclaw/openclaw/issues/211980) Old worker runtimes can leave too little room to unpack the next runtime
+- [#211952](https://github.com/openclaw/openclaw/issues/211952) Generated session names retain “Título” when the provider uses a fullwidth colon
+- [#211927](https://github.com/openclaw/openclaw/issues/211927) [Bug]: Update staging toast overlays a stale task-progress card
+- [#211977](https://github.com/openclaw/openclaw/issues/211977) Send now is missing while chat waits on a background command
+- [#211639](https://github.com/openclaw/openclaw/issues/211639) [Docs Bug]: Session JSON example uses model values that do not match the CLI
+- [#211963](https://github.com/openclaw/openclaw/issues/211963) Managed proxy injects bracketed IPv6 `[::1]` into `no_proxy`, breaking Python httpx child processes
+- [#211947](https://github.com/openclaw/openclaw/issues/211947) [Bug]: Managed draft publication adds a commit without DCO sign-off
+- [#193126](https://github.com/openclaw/openclaw/issues/193126) IMAP sender gate rejects valid comments around a trusted authserv-id
+- [#211873](https://github.com/openclaw/openclaw/issues/211873) Worker processes ignore OPENCLAW_PROXY_URL: sessions on proxy-only nodes fail with `worker could not reach gateway … ENOTFOUND`
+- [#212035](https://github.com/openclaw/openclaw/issues/212035) Wear OS blocks the next message after retrying a stopped reply
+- [#211497](https://github.com/openclaw/openclaw/issues/211497) [Bug]: Ollama reply text is dropped from the assistant message when the stream fails or is stopped mid-answer
+- [#211996](https://github.com/openclaw/openclaw/issues/211996) [Bug]: Gateway accepts an incomplete CA bundle during renewal and new clients cannot connect
+- [#211984](https://github.com/openclaw/openclaw/issues/211984) Ollama image descriptions go to the chat server instead of the configured vision server
+- [#211658](https://github.com/openclaw/openclaw/issues/211658) Install the npm update tarball into an empty staging prefix instead of reinstalling inside it
+- [#211994](https://github.com/openclaw/openclaw/issues/211994) Shortening a reminder’s interval leaves its queued notice waiting for the old time
+- [#200642](https://github.com/openclaw/openclaw/issues/200642) web_fetch returns a PDF as raw bytes instead of its text
+- [#212024](https://github.com/openclaw/openclaw/issues/212024) Update failure: updater-runtime-retention (2026.10.2)
+- [#211970](https://github.com/openclaw/openclaw/issues/211970) Chat search finds an earlier message after an idle reset but cannot open it
+- [#211891](https://github.com/openclaw/openclaw/issues/211891) [Bug]: `openclaw infer embedding create` uses OpenAI when `memory.search.provider` is a local provider
+- [#211919](https://github.com/openclaw/openclaw/issues/211919) [Bug]: Gateway does not handle SIGHUP — terminates immediately with no graceful drain, leaves -wal/-shm
+- [#211902](https://github.com/openclaw/openclaw/issues/211902) [Bug]: LM Studio: `infer model run --local` skips the model preload that agent turns do, so it fails when the model is not loaded
+- [#211812](https://github.com/openclaw/openclaw/issues/211812) [Docs Bug]: Models FAQ says context-overflow errors never reach model fallback, but they do once recovery is exhausted
+- [#211942](https://github.com/openclaw/openclaw/issues/211942) [Bug]: Periphery can reject completed iOS and macOS reports before comparing them
+- [#211959](https://github.com/openclaw/openclaw/issues/211959) Wear OS skips a repeated message after the phone reconnects
+- [#211904](https://github.com/openclaw/openclaw/issues/211904) [Bug]: ACP session/prompt on claude-cli runtime returns end_turn at the first text delta after a tool call; rest of the reply is never streamed
+- [#211960](https://github.com/openclaw/openclaw/issues/211960) CI: Responses teardown test exits before its first request
+- [#211845](https://github.com/openclaw/openclaw/issues/211845) Windows: health and channel probes time out when the Gateway listener is the release launcher's child
+- [#211788](https://github.com/openclaw/openclaw/issues/211788) [Bug]: Failed managed-worktree base fetches can fill disk through idle retries
+- [#211948](https://github.com/openclaw/openclaw/issues/211948) ACP cannot reopen a saved Claude CLI chat when older history is available only by offset
+- [#211700](https://github.com/openclaw/openclaw/issues/211700) [Bug]: exec is unusable in agent --local mode — node resolution demands gateway credentials when no gateway exists
+- [#211398](https://github.com/openclaw/openclaw/issues/211398) [Bug]: auth-profile rate_limit cooldown outlives the provider limit and cannot be cleared on a running Gateway (state rewritten from memory)
+- [#211778](https://github.com/openclaw/openclaw/issues/211778) [Bug]: Exec completion wake in an isolated cron session runs on the agent default model instead of the job's model (cold cache, cost)
+- [#211943](https://github.com/openclaw/openclaw/issues/211943) Swiping down inside command output loads older chat messages on Android
+- [#211801](https://github.com/openclaw/openclaw/issues/211801) [Docs Bug]: Ollama troubleshooting says the repetition detector is limited to models under 34B; it runs on every model
+- [#211893](https://github.com/openclaw/openclaw/issues/211893) Cloud worker setup suggests installing tar when extraction fails for another reason
+- [#211520](https://github.com/openclaw/openclaw/issues/211520) [Bug]: A local model server that fails to start or is killed mid-reply is reported as a connection problem or timeout, with no exit status or stderr
+- [#211606](https://github.com/openclaw/openclaw/issues/211606) [Docs Bug]: Ollama thinking example runs openclaw agent without a message and exits with an error
+- [#211922](https://github.com/openclaw/openclaw/issues/211922) Gateway start reports “still starting” when the installed service is ready on a different port
+- [#211590](https://github.com/openclaw/openclaw/issues/211590) [Docs Bug]: LM Studio and Ollama config examples omit the required model name and fail validation
+- [#211909](https://github.com/openclaw/openclaw/issues/211909) Moving a daily reminder earlier leaves its queued notice at the old time
+- [#211905](https://github.com/openclaw/openclaw/issues/211905) A checkout that stops retrying can indefinitely block cleanup of healthy archived siblings
+- [#211895](https://github.com/openclaw/openclaw/issues/211895) Ctrl+Home and Ctrl+End sent through OpenClaw leave the middle item selected in fzf
+- [#211350](https://github.com/openclaw/openclaw/issues/211350) [Bug]: Corrupt completion outcome aborts the pending input repair pass
+- [#211866](https://github.com/openclaw/openclaw/issues/211866) A failed checkout can keep the last slot and make a new session report the wrong branch
+- [#211828](https://github.com/openclaw/openclaw/issues/211828) Doctor --fix restarts a stopped local Gateway after switching to remote mode
+- [#211841](https://github.com/openclaw/openclaw/issues/211841) Pairing QR codes pin the replacement certificate before the Gateway serves it
+- [#211843](https://github.com/openclaw/openclaw/issues/211843) PostgreSQL transcript search misses pasted words with combining accents
+- [#211565](https://github.com/openclaw/openclaw/issues/211565) [Bug]: plugin subagent.run without requester makes woken sessions children of agent main; Stop on main kills their subagents
+- [#211848](https://github.com/openclaw/openclaw/issues/211848) ACP editors cannot reopen a long chat after switching from Claude Code to an OpenAI model
+- [#211103](https://github.com/openclaw/openclaw/issues/211103) [Bug]: Final-reply recovery describes a full context window as the model’s output token limit
+- [#211849](https://github.com/openclaw/openclaw/issues/211849) Discord button answers reference the click instead of the card
+- [#211820](https://github.com/openclaw/openclaw/issues/211820) Shift+Space does not load earlier messages at the top of a chat
+- [#211757](https://github.com/openclaw/openclaw/issues/211757) Memory search v2 times out on already indexed results while session indexing catches up
+- [#211731](https://github.com/openclaw/openclaw/issues/211731) [Bug]: Token counts sent only as llama.cpp-style `timings.prompt_n` / `predicted_n` are not recovered; usage shows as unavailable
+- [#211729](https://github.com/openclaw/openclaw/issues/211729) PostgreSQL session search misses a phrase after repeated words in one message
+- [#211735](https://github.com/openclaw/openclaw/issues/211735) [Bug]: Code Mode bridge validation warnings omit rejected tool and field, blocking unattended remediation
+- [#183928](https://github.com/openclaw/openclaw/issues/183928) [Bug]: macOS Mac tab reloads with no limit after its web content process crashes
+- [#183927](https://github.com/openclaw/openclaw/issues/183927) [Bug]: macOS Mac tab shows a blank white page with no error when a load fails
+- [#211721](https://github.com/openclaw/openclaw/issues/211721) [Bug]: Signal container transport: signal-cli-rest-api 0.101 returns /v2/send as an array, so every messageId is "unknown" and approval reactions never register
 - [#211726](https://github.com/openclaw/openclaw/issues/211726) Wear OS: Send again can block the next message after a silent reply
 - [#211737](https://github.com/openclaw/openclaw/issues/211737) [Bug]: Saving a queued chat edit jumps to the latest reply
 - [#210707](https://github.com/openclaw/openclaw/issues/210707) Scheduled-job prompt text ignores `sessionTarget: session:<key>` jobs (delivery off)
@@ -761,98 +928,59 @@ On December 4, 2026, OpenClaw released version 2026.12.2, introducing notable im
 - [#211299](https://github.com/openclaw/openclaw/issues/211299) Talk saves Cedar for OpenAI tts-1, then cannot speak replies
 - [#211636](https://github.com/openclaw/openclaw/issues/211636) [Bug]: Swiping sideways across a chat table loads older messages
 - [#211324](https://github.com/openclaw/openclaw/issues/211324) Live QA times out after the requester has reported its child’s result
-- [#211586](https://github.com/openclaw/openclaw/issues/211586) A nested Claude CLI fork can lose the original user request
-- [#211307](https://github.com/openclaw/openclaw/issues/211307) [Bug]: Cron run marked error "child-session handoff completed without a final assistant payload" after agents_wait already collected a failed collect=true child (2026.12.1)
-- [#211567](https://github.com/openclaw/openclaw/issues/211567) Chat search finds a message from before /clear but cannot open it
-- [#211580](https://github.com/openclaw/openclaw/issues/211580) PostgreSQL memory indexing repeatedly fetches large messages from the same chat
-- [#211371](https://github.com/openclaw/openclaw/issues/211371) [Bug]: Up cannot recall history in a running Node REPL started with exec
-- [#211599](https://github.com/openclaw/openclaw/issues/211599) Code Mode process poll drops an early stderr diagnostic after large stdout
-- [#211577](https://github.com/openclaw/openclaw/issues/211577) Process paste adds escape bytes to a plain shell prompt
-- [#211554](https://github.com/openclaw/openclaw/issues/211554) [Bug]: Reinstalling with a named profile reports success but skips upgrade checks
-- [#211372](https://github.com/openclaw/openclaw/issues/211372) macOS: starting a stopped Gateway silently switches away from the Node selected by the LaunchAgent
-- [#211329](https://github.com/openclaw/openclaw/issues/211329) OpenClaw ID nodes cannot reach pairing when the temporary directory contains a space
-- [#211578](https://github.com/openclaw/openclaw/issues/211578) [Bug]: Automation preview shows a different Telegram topic from the outgoing report
-- [#211323](https://github.com/openclaw/openclaw/issues/211323) Deferred system event gets stuck on a repeating reminder whose active hours never open
-- [#211585](https://github.com/openclaw/openclaw/issues/211585) Queued WhatsApp swipe replies lose an explicitly requested quote
-- [#211380](https://github.com/openclaw/openclaw/issues/211380) Space and Shift+Space type into the composer instead of scrolling the focused chat
-- [#210723](https://github.com/openclaw/openclaw/issues/210723) [Bug]: Refreshing oMLX models keeps the old context limit after the server changes it
-- [#209867](https://github.com/openclaw/openclaw/issues/209867) Images fail to load on later turns when the session runs in a worktree
-- [#211561](https://github.com/openclaw/openclaw/issues/211561) Approving a Session Share permission can lock a paired device out
-- [#211581](https://github.com/openclaw/openclaw/issues/211581) [Bug]: Premature Ollama compaction despite valid contextUsage causes full prompt reprocessing on second chat turn
-- [#211564](https://github.com/openclaw/openclaw/issues/211564) Gateway speech conversion rejects a model supported by the channel’s provider
-- [#211207](https://github.com/openclaw/openclaw/issues/211207) Gateway startup can fail when a short schema lock overlaps the webhook completion read
-- [#211532](https://github.com/openclaw/openclaw/issues/211532) [Bug]: Realtime Talk shows "Realtime provider error" every turn when a relay sends its own response.create
-- [#211494](https://github.com/openclaw/openclaw/issues/211494) [Bug]: Audio transcription with gpt-transcribe fails through LiteLLM proxies (verbose_json rejected)
-- [#211378](https://github.com/openclaw/openclaw/issues/211378) Skills lint reports an existing folder as missing when a Markdown link ends in /
-- [#211513](https://github.com/openclaw/openclaw/issues/211513) Update failure: plugin-target-unavailable (2026.9.4)
-- [#211313](https://github.com/openclaw/openclaw/issues/211313) WhatsApp: group messages received during a reply are missing from the next mention
-- [#211502](https://github.com/openclaw/openclaw/issues/211502) [Bug]: openai-completions clamps max_tokens to a useless value (16..2048) instead of compacting first — turn ends with stopReason=length and a 132-token "one heading" reply
-- [#211180](https://github.com/openclaw/openclaw/issues/211180) Doctor model metadata persistence check retains four generated fields on main
-- [#211469](https://github.com/openclaw/openclaw/issues/211469) Update to 2026.12.1 always rolls back (doctor-failed): post-activation doctor rejects legacy agents.defaults.heartbeat before migrating it
-- [#211399](https://github.com/openclaw/openclaw/issues/211399) [Bug]: npm upgrade 2026.11.7 → 2026.12.1: `doctor --fix` fails with "Plugin codex Doctor source must be prepared before loading" (version-bound codex plugin left as a pending deferred migration); re-running doctor fails the same way
-- [#210143](https://github.com/openclaw/openclaw/issues/210143) Failure alerts for owned isolated automations are lost when no channel route resolves
-- [#211286](https://github.com/openclaw/openclaw/issues/211286) Upgrade tests stop OpenClaw before its configured WhatsApp plugin finishes installing
-- [#211388](https://github.com/openclaw/openclaw/issues/211388) [Bug]: Telegram join-intro infinite retry loop on Channel Direct Messages (is_direct_messages: true) spawns isolated LLM turn every ~3m
-- [#211251](https://github.com/openclaw/openclaw/issues/211251) Fallback QA scenario expects a backup after a normally completed blank reply
-- [#211282](https://github.com/openclaw/openclaw/issues/211282) Moving a one-shot reminder earlier loses its queued system event
-- [#210258](https://github.com/openclaw/openclaw/issues/210258) [Bug]: Discord-created automation saves its origin but omits the authenticated requester
-- [#211266](https://github.com/openclaw/openclaw/issues/211266) Android Talk drops speech that takes longer than 45 seconds to generate
 
 ### Hermes Agent (`nousresearch/hermes-agent`)
 
-**Stars:** 268,070 · **Open issues:** 54,279 · **Last push:** <1h ago
+**Stars:** 268,215 · **Open issues:** 54,399 · **Last push:** <1h ago
 
-There were no new releases for Hermes Agent on December 4, 2026, but several significant updates were merged, including the restoration of the update/version button to the status bar (#163620) and a unification of the Items display into Overview, along with a new live Bot Computer Screen feature in the right panel (#163412). Key fixes were implemented to improve desktop functionality, such as ensuring that unattended turns can no longer push to main through git (#163680) and resolving a display issue with Thai sans-serif font fallbacks in the UI (#163415). A notable new issue has emerged concerning corrupt WhatsApp bridge sessions after reconnects, which may indicate deeper underlying problems that need urgent attention (#163178). Overall, it was a day focused on enhancements and addressing bugs within the system.
+Today, Hermes Agent released canary version v0.23.6 (canary.20261204T064749Z), making it available for download on macOS with Apple Silicon support. Significant changes include the refactoring of MCP components, notably with a reduced number of global variables and a newly added interactive MCP picker, enhancing utility and performance. Among the bug fixes, the desktop version now resolves issues related to state management during testing. Additionally, key new issues were raised, including a critical bug concerning the desktop redesign where the new chat row lost functionality, impacting user experience. Overall, the updates indicate a focused effort on enhancing performance and stability.
+
+#### 🚀 New Releases
+- [canary.20261204T064749Z-v0.23.6](https://github.com/nousresearch/hermes-agent/releases/tag/canary.20261204T064749Z-v0.23.6) Hermes Agent canary canary.20261204T064749Z-v0.23.6
 
 #### ✅ Merged PRs
-- [#163620](https://github.com/NousResearch/hermes-agent/pull/163620) Desktop: the update/version button is back at the right end of the redesign's status bar
-- [#163715](https://github.com/NousResearch/hermes-agent/pull/163715) fix(desktop): keep chat-plus only on the Agents header stand-in (HADESK-277)
-- [#163680](https://github.com/NousResearch/hermes-agent/pull/163680) Unattended turns can no longer push to main through git --git-dir=…/.git, or edit a release
-- [#163626](https://github.com/NousResearch/hermes-agent/pull/163626) Desktop tests: a Webapp boot retry test no longer fails at random
-- [#163412](https://github.com/NousResearch/hermes-agent/pull/163412) feat(desktop): live Bot Computer Screen in Overview & right panel, unify Items into Overview (HADESK-194, HADESK-311)
-- [#163644](https://github.com/NousResearch/hermes-agent/pull/163644) fix(desktop): Oswald Regular 400 / -1px display headers (HADESK-332)
-- [#163632](https://github.com/NousResearch/hermes-agent/pull/163632) fix(desktop): line Library's Added dates up in their column; keep the item-details copy button inline (HADESK-274)
-- [#163679](https://github.com/NousResearch/hermes-agent/pull/163679) feat(desktop): two-row Plugins & skills header with per-tab tools (HADESK-336)
-- [#163415](https://github.com/NousResearch/hermes-agent/pull/163415) fix(desktop): add native Thai sans-serif font fallbacks to UI font stack (HADESK-266)
+- [#163585](https://github.com/NousResearch/hermes-agent/pull/163585) perf(ci): cache main ruff + ty baseline in lint.yml
+- [#163981](https://github.com/NousResearch/hermes-agent/pull/163981) test(mcp): collapse 99 mocked MCP test files into 10 integration suites
+- [#163961](https://github.com/NousResearch/hermes-agent/pull/163961) chore(mcp): /no-comments pass across tools/mcp and MCP CLI/gateway (740 comments removed)
+- [#163956](https://github.com/NousResearch/hermes-agent/pull/163956) test(mcp): consolidate 65 single-issue MCP test files into 9 topic suites (492/492 preserved 1-to-1)
+- [#163952](https://github.com/NousResearch/hermes-agent/pull/163952) refactor(mcp): replace 20 client.py globals with typed MCPRuntimeStore, delete 7 legacy modules (23->16)
+- [#163933](https://github.com/NousResearch/hermes-agent/pull/163933) refactor(mcp): collapse auth (7->4), merge elicitation+sampling, fold osv_check and liveness
+- [#163904](https://github.com/NousResearch/hermes-agent/pull/163904) test(mcp): add live MCPManager reconcile conformance and consolidate 15 small MCP test files
+- [#163900](https://github.com/NousResearch/hermes-agent/pull/163900) refactor(mcp): add frozen domain specs, per-profile MCPManager, parallel parked wake, fold node_abi
+- [#163891](https://github.com/NousResearch/hermes-agent/pull/163891) feat(mcp): add interactive /mcp picker and unified plugin MCP server enable/disable
+- [#163989](https://github.com/NousResearch/hermes-agent/pull/163989) fix(desktop): eliminate Vitest isolate:false cross-file state and async-import leaks
 
 #### 🐛 New Issues
-- [#163178](https://github.com/NousResearch/hermes-agent/issues/163178) WhatsApp bridge sessions corrupt silently after reconnect (Bad MAC / registered=false loop) `type/bug` `comp/gateway` `comp/plugins` `platform/whatsapp` 💬5
-- [#163187](https://github.com/NousResearch/hermes-agent/issues/163187) [Bug]: Redesigned Desktop sidebar shares avatar artwork across gateways with the same profile ID `type/bug` `tool/file` `P2` `comp/desktop` 💬3
-- [#163640](https://github.com/NousResearch/hermes-agent/issues/163640) [Bug]: Edit-agent dialog doubles its width when 高级 is expanded, and the avatar artwork grid scales with it (32px cells → 80px, 2 visible rows) `type/bug` `P2` `comp/desktop` 💬2
-- [#163323](https://github.com/NousResearch/hermes-agent/issues/163323) Prompt cache clock: subprocess-transport routes (DirectSDK `process://`) are classified as OpenAI spec and as a local endpoint, so the cache never gets an expiry estimate `type/bug` `comp/agent` `P3` 💬2
-- [#163610](https://github.com/NousResearch/hermes-agent/issues/163610) [Bug]: Desktop (redesign) - version/update pill and other classic status bar items are buried in Settings → System; no update-available signal in the shell `type/bug` `P2` `comp/desktop` `desktop/settings` 💬1
-- [#163414](https://github.com/NousResearch/hermes-agent/issues/163414) [Bug]: Desktop (redesign) - the right panel's Items list is cut off, so some items can't be reached `type/bug` `P2` `comp/desktop` `area/webapp` 💬1
-- [#163444](https://github.com/NousResearch/hermes-agent/issues/163444) [Bug]: Desktop (redesign) - narrow windows lose navigation: nav gone below 640px, chat list gone below 1024px `type/bug` `P2` `comp/desktop` `desktop/shell` 💬1
-- [#163710](https://github.com/NousResearch/hermes-agent/issues/163710) browser.inactivity_timeout reaps the browser while the agent waits on clarify; no idle signal in results `type/bug` `comp/gateway` `comp/tools` `tool/browser` 💬1
-- [#163475](https://github.com/NousResearch/hermes-agent/issues/163475) Desktop on Windows freezes 15-25s every few minutes: one blocking python.exe CreateProcess per profile `type/bug` `P2` `comp/desktop` `area/profiles` 💬1
-- [#163671](https://github.com/NousResearch/hermes-agent/issues/163671) [Bug]: patch tool rewrites untouched LF lines to CRLF in mixed line-ending files `type/bug` `comp/tools` `tool/file` `P2` 💬1
-- [#163727](https://github.com/NousResearch/hermes-agent/issues/163727) [Bug]: Resuming a bound Codex app-server thread via thread/resume omits newer Hermes session messages `bug`
-- [#163321](https://github.com/NousResearch/hermes-agent/issues/163321) [Bug]: Model picker silently swaps to the fallback provider when the picked provider's login is dead (no error, no notice) `type/bug` `comp/agent` `provider/nous` `area/auth`
-- [#163719](https://github.com/NousResearch/hermes-agent/issues/163719) [Bug]: Whitespace-only Anthropic thinking signatures pass truthiness checks and replay as HTTP 400 `type/bug` `comp/agent` `provider/anthropic` `P3`
-- [#163718](https://github.com/NousResearch/hermes-agent/issues/163718) [Bug]: kanban PR acceptance pins GH_CONFIG_DIR=<profile>/gh, but routed profiles keep their gh login under <profile>/home/.config/gh (always 'gh has no login') `type/bug` `comp/cli` `comp/cron` `area/auth`
-- [#163712](https://github.com/NousResearch/hermes-agent/issues/163712) Cron output delivered into Bot Chat reaches memory providers as the user's own message `type/bug` `comp/cron` `tool/memory` `P2`
-- [#163711](https://github.com/NousResearch/hermes-agent/issues/163711) Linux/Wayland: headed Chrome for Testing never opens its DevTools port without --ozone-platform=x11 (working recipe) `type/bug` `comp/cli` `tool/browser` `area/config`
-- [#163709](https://github.com/NousResearch/hermes-agent/issues/163709) browser_exec: click_at_xy dispatches off-screen coordinates silently `type/bug` `comp/tools` `tool/browser` `P3`
-- [#163706](https://github.com/NousResearch/hermes-agent/issues/163706) [Bug]: Structural no-op backoff stays armed mid-turn and lets oversized CJK tool loops bypass compression `type/bug` `comp/agent` `P2` `area/compression`
-- [#163705](https://github.com/NousResearch/hermes-agent/issues/163705) Remote app re-sends a message queued during a running turn after every subsequent reply (duplicate user turns) `type/bug` `P2`
-- [#163703](https://github.com/NousResearch/hermes-agent/issues/163703) [Bug]: Bot "Edit agent" — the embedded live-capabilities list cannot scroll (overflow-hidden body × overflow:visible list cancel out) `type/bug` `P2` `comp/desktop` `desktop/settings`
-- [#163701](https://github.com/NousResearch/hermes-agent/issues/163701) [Bug]: Delegated subagents in API server runs lose parent approval routing and fail as unattended `type/bug` `comp/agent` `comp/tools` `tool/terminal`
-- [#163696](https://github.com/NousResearch/hermes-agent/issues/163696) [Bug]: Codex runtime unconditionally declines external MCP elicitation requests regardless of approval policy `type/bug` `comp/agent` `tool/mcp` `P2`
-- [#163695](https://github.com/NousResearch/hermes-agent/issues/163695) Anthropic OAuth: bridge tools (tool_describe/tool_call/tool_search) not unprefixed, trigger 'Auto-repaired tool name' every call `type/bug` `comp/agent` `tool/mcp` `provider/anthropic`
-- [#163690](https://github.com/NousResearch/hermes-agent/issues/163690) [Bug]: Webhook sessions expose clarify tool and hang waiting for an unreachable reply `type/bug` `comp/gateway` `comp/tools` `platform/webhook`
-- [#163683](https://github.com/NousResearch/hermes-agent/issues/163683) [Bug]: patch fuzzy matching overwrites unchanged context lines and drops original bytes `type/bug` `comp/tools` `tool/file` `P2`
+- [#163911](https://github.com/NousResearch/hermes-agent/issues/163911) [Bug]: Desktop (redesign) — the New chat row lost "Open in split" and cannot be dragged to a pane edge `type/bug` `P2` `comp/desktop` `area/sessions` 💬2
+- [#164005](https://github.com/NousResearch/hermes-agent/issues/164005) bug(gemini): stale-stream kill cannot abort hung GeminiNativeClient / GeminiClient / SolsticeClient sockets (tcp_force_closed=0) `type/bug` `comp/agent` `provider/gemini` `P2` 💬2
+- [#163789](https://github.com/NousResearch/hermes-agent/issues/163789) Worker persistence: a gateway stall longer than RECEIPT_RECOVERY_S (180 s) still kills every worker; make the window configurable and keep waiting while the owner is alive `type/bug` `comp/cli` `area/config` `P2` 💬2
+- [#164029](https://github.com/NousResearch/hermes-agent/issues/164029) [Bug] ATIF export emits every tool call twice plus a phantom hermes.tool_call step (breaks NeMo Compass analysis) `type/bug` `comp/cli` `P2` 💬1
+- [#164028](https://github.com/NousResearch/hermes-agent/issues/164028) [Bug] Control-socket-minted session tickets rejected at /api/ws with "unknown ticket" (two ticket stores in the gateway process; documented attach flow can never succeed) `type/bug` `comp/cli` `area/auth` `P2` 💬1
+- [#163909](https://github.com/NousResearch/hermes-agent/issues/163909) [Bug]: Desktop (redesign) — with a session tile focused, Chats in the nav rail is a no-op while Settings is open (it folds a covered sidebar instead of leaving the overlay) `type/bug` `P2` `comp/desktop` `desktop/settings` 💬1
+- [#163606](https://github.com/NousResearch/hermes-agent/issues/163606) [Bug]: Running sessions from another gateway appear in the scoped Desktop sidebar `type/bug` `P2` `comp/desktop` `area/sessions` 💬1
+- [#164004](https://github.com/NousResearch/hermes-agent/issues/164004) [Bug]: Discord delivers the text reply only after the auto-TTS voice message finishes `type/bug` `comp/gateway` `tool/tts` `platform/discord` 💬1
+- [#163834](https://github.com/NousResearch/hermes-agent/issues/163834) Custom endpoint ignores the exact models.dev entry it already has on disk: qwen4-max resolves to the bare "qwen" catch-all (131,072 instead of 1,000,000) `type/bug` `comp/agent` `P2` `area/compression` 💬1
+- [#164033](https://github.com/NousResearch/hermes-agent/issues/164033) Kanban task_events record no actor for status / promoted / unblock changes, so bulk moves cannot be traced `type/bug` `comp/cron` `comp/plugins` `P2`
+- [#164032](https://github.com/NousResearch/hermes-agent/issues/164032) Kanban crash records quote a previous run's output: worker_output is the tail of a log appended across runs `type/bug` `comp/cron` `comp/plugins` `P2`
+- [#164031](https://github.com/NousResearch/hermes-agent/issues/164031) [Bug]: Remote Desktop pointed at the dashboard port silently loses the Inbox surface (legacy dispatcher has no inbox.* RPC) `type/bug` `comp/gateway` `P2`
+- [#164027](https://github.com/NousResearch/hermes-agent/issues/164027) [Bug]: Desktop sidebar — carrying a chat out to split a pane also reorders the session list `type/bug` `P2` `comp/desktop` `desktop/sessions`
+- [#164024](https://github.com/NousResearch/hermes-agent/issues/164024) [Bug] Control-socket-minted session tickets rejected at /api/ws with "unknown ticket" (two ticket stores in the gateway process; documented attach flow can never succeed) `type/bug` `comp/cli` `area/auth` `P2`
+- [#164015](https://github.com/NousResearch/hermes-agent/issues/164015) Structured 404s from OpenAI-compatible routers (llama-swap code: not_found) fall through the error classifier and burn retries `type/bug` `comp/agent` `P2` `provider/other`
+- [#163760](https://github.com/NousResearch/hermes-agent/issues/163760) [Bug]: Desktop (redesign) - an opened step inside a tool-call group loses its padding and falls out of line with the other steps `type/bug` `P3` `comp/desktop` `desktop/chat`
+- [#164009](https://github.com/NousResearch/hermes-agent/issues/164009) [Bug]: Desktop project draft shows the previous profile’s model `type/bug` `P2` `comp/desktop` `area/sessions`
+- [#164008](https://github.com/NousResearch/hermes-agent/issues/164008) Desktop: session sidebar shows no chats for a device until switching back to it `type/bug` `P2` `comp/desktop` `area/sessions`
+- [#164006](https://github.com/NousResearch/hermes-agent/issues/164006) [Feature]: Desktop (redesign) — the 80px global nav rail has no zero-width state, so an immersive chat is unreachable at wide widths `type/feature` `P3` `comp/desktop` `desktop/shell`
+- [#164003](https://github.com/NousResearch/hermes-agent/issues/164003) [Bug]: Desktop (redesign) — Message bubble transparency slider has no effect in the portal shell `type/bug` `tool/file` `P2` `comp/desktop`
+- [#164002](https://github.com/NousResearch/hermes-agent/issues/164002) [Feature]: Support OpenAI Native web search for Codex MoA aggregators `type/bug` `comp/agent` `tool/web` `provider/openai`
+- [#163995](https://github.com/NousResearch/hermes-agent/issues/163995) [Bug]: Auto-reset/compression continuation session does not inherit the parent's user-set title — it gets re-titled by the LLM `type/bug` `comp/agent` `P2` `area/sessions`
+- [#163994](https://github.com/NousResearch/hermes-agent/issues/163994) A mid-thinking send the client retries carries a new submission_id: the message runs twice, or lands minutes late with no pending state shown `type/bug` `P2` `comp/desktop` `area/sessions`
+- [#163992](https://github.com/NousResearch/hermes-agent/issues/163992) Desktop: Stop and mid-thinking corrections are parked behind unrelated slow RPCs on the same socket, then lost when the 30 s deadline closes it `type/bug` `comp/gateway` `P2` `comp/tui-gateway`
+- [#163987](https://github.com/NousResearch/hermes-agent/issues/163987) [Bug]: prompt-cache generation count does a table lookup for every inactive message row of the session (seconds and ~100 MB of reads per call on long sessions) `type/perf` `P2` `area/sessions`
 
 #### 🔒 Closed Issues
-- [#163187](https://github.com/NousResearch/hermes-agent/issues/163187) [Bug]: Redesigned Desktop sidebar shares avatar artwork across gateways with the same profile ID
-- [#163099](https://github.com/NousResearch/hermes-agent/issues/163099) [Bug]: Desktop (redesign) - Library: "Added" dates misaligned in the Links table; copy button wraps in item details
-- [#163080](https://github.com/NousResearch/hermes-agent/issues/163080) [Bug]: Desktop (redesign) - Thai text, and Thai mixed with English, renders in a mismatched fallback font
-- [#163414](https://github.com/NousResearch/hermes-agent/issues/163414) [Bug]: Desktop (redesign) - the right panel's Items list is cut off, so some items can't be reached
-- [#162979](https://github.com/NousResearch/hermes-agent/issues/162979) desktop: local skins lose customCSS on the boot path, so skin CSS never reaches the window
-- [#163444](https://github.com/NousResearch/hermes-agent/issues/163444) [Bug]: Desktop (redesign) - narrow windows lose navigation: nav gone below 640px, chat list gone below 1024px
-- [#154196](https://github.com/NousResearch/hermes-agent/issues/154196) [Feature]: /new in long-lived gateway chats: "Conversation started" should reflect the reset boundary (opt-in flag)
-- [#163475](https://github.com/NousResearch/hermes-agent/issues/163475) Desktop on Windows freezes 15-25s every few minutes: one blocking python.exe CreateProcess per profile
-- [#163671](https://github.com/NousResearch/hermes-agent/issues/163671) [Bug]: patch tool rewrites untouched LF lines to CRLF in mixed line-ending files
-- [#163102](https://github.com/NousResearch/hermes-agent/issues/163102) [UX]: Desktop (redesign) - two identical + buttons next to the sidebar's Agents heading do different things
+- [#164005](https://github.com/NousResearch/hermes-agent/issues/164005) bug(gemini): stale-stream kill cannot abort hung GeminiNativeClient / GeminiClient / SolsticeClient sockets (tcp_force_closed=0)
+- [#164028](https://github.com/NousResearch/hermes-agent/issues/164028) [Bug] Control-socket-minted session tickets rejected at /api/ws with "unknown ticket" (two ticket stores in the gateway process; documented attach flow can never succeed)
+- [#164004](https://github.com/NousResearch/hermes-agent/issues/164004) [Bug]: Discord delivers the text reply only after the auto-TTS voice message finishes
 
 ---
 
@@ -860,79 +988,86 @@ There were no new releases for Hermes Agent on December 4, 2026, but several sig
 
 ### vLLM (`vllm-project/vllm`)
 
-**Stars:** 98,135 · **Open issues:** 11,778 · **Last push:** <1h ago
+**Stars:** 98,187 · **Open issues:** 11,784 · **Last push:** <1h ago
 
-On December 4, 2026, there were no new releases for vLLM; however, notable merged pull requests included enhancements related to ROCm and performance, such as the fix for `hipccl` include paths and improvements to the KV cache write on gfx950. The ongoing development also saw a focus on bug fixes, including addressing issues with the FlashInfer metadata builder and modern model components like the ModernBertDecoder. Among the new issues, a bug was reported where `get_device_attribute` only caches the first call, potentially causing stale values for subsequent queries. This day's activities reflect continued refinement and optimization of vLLM's capabilities within the AI ecosystem.
+On December 4, 2026, vLLM experienced a routine maintenance day with no new releases. However, several significant changes were made through merged pull requests, including the implementation of offset positions for RoBERTa-style encoders and enhanced support for language-backbone LoRA in LFM3-VL. Notable bug fixes were also introduced, such as ensuring explicit zero penalties in gRPC and addressing NaN errors that arose during FlashInfer operations. Among the newly reported issues, a bug regarding top-p sampling being batch-dependent was highlighted as a significant concern that may affect model behavior.
 
 #### ✅ Merged PRs
-- [#71149](https://github.com/vllm-project/vllm/pull/71149) [ROCm][Misc] Keep the indexer gather despecialization to the per-chunk sizes
-- [#71664](https://github.com/vllm-project/vllm/pull/71664) [ROCm][CI] Build ci-selector's ROCm kernel recorder in the AMD Docker Build Metadata step
-- [#71625](https://github.com/vllm-project/vllm/pull/71625) [Build] Declare CUDA kernel sources with per-compiler arch lists
-- [#70906](https://github.com/vllm-project/vllm/pull/70906) [Core] PP microbatch cap: count waiting requests' computed tokens
-- [#70889](https://github.com/vllm-project/vllm/pull/70889) [ROCm][MoE] Support routed-experts capture on monolithic MXFP4 experts
-- [#71640](https://github.com/vllm-project/vllm/pull/71640) [CI] Skip failing inkling2 test on ROCm requiring humming until #67685 lands
-- [#71120](https://github.com/vllm-project/vllm/pull/71120) [CI] Bump Transformers version to 5.25.1
-- [#70540](https://github.com/vllm-project/vllm/pull/70540) [ROCm][Perf] Launch the per-token-head KV cache write with one wave on gfx950
-- [#71212](https://github.com/vllm-project/vllm/pull/71212) [Spec Decode] Give HY-V4 DFly draft layers a construction-time writable KV alias
-- [#70801](https://github.com/vllm-project/vllm/pull/70801) [XPU] Refactor XPU_MLA_SPARSE onto the common sparse MLA classes
-- [#71276](https://github.com/vllm-project/vllm/pull/71276) [Feature][Nemotron Shortcut] Long-context BF16 serving: bounded SDSA workspaces and SDSA decode context parallelism
-- [#68083](https://github.com/vllm-project/vllm/pull/68083) [Bugfix][Multimodal] Pass FlashInfer metadata in the Qwen3-Omni audio encoder
-- [#71628](https://github.com/vllm-project/vllm/pull/71628) [CI] Fix a cross-stream race in the SimpleCPUOffload round-trip test
-- [#71423](https://github.com/vllm-project/vllm/pull/71423) [Elastic EP] Fix CuteDSL accuracy after scaling
-- [#71608](https://github.com/vllm-project/vllm/pull/71608) [Bugfix][Multimodal] Charge the stacked output of video/jpeg frame sequences
-- [#70961](https://github.com/vllm-project/vllm/pull/70961) [Bugfix][Attention] Avoid invalid or draft-inherited skip_page_size_padded on SWA
-- [#61584](https://github.com/vllm-project/vllm/pull/61584) [Bugfix] Reserve peer microbatch workspaces after profiling
-- [#71267](https://github.com/vllm-project/vllm/pull/71267) [Bugfix][HiSparse] Keep residency scatter inputs contiguous
-- [#71538](https://github.com/vllm-project/vllm/pull/71538) [CI][ROCm] Keep vLLM out of the spawned HIP memory probe in tests
-- [#69390](https://github.com/vllm-project/vllm/pull/69390) [Bugfix][ROCm][Quantization] Use kFp8StaticChannelSym for FBGEMM & ModelOpt per-channel FP8
-- [#71321](https://github.com/vllm-project/vllm/pull/71321) [Perf][Model Loader] Stream runai_streamer weights to the GPU on one rank
-- [#71442](https://github.com/vllm-project/vllm/pull/71442) [Bugfix] Fix ModernBertDecoder on middle pipeline parallel stages
-- [#71496](https://github.com/vllm-project/vllm/pull/71496) [CI] Enforce banned torch.cuda APIs with Ruff
-- [#68033](https://github.com/vllm-project/vllm/pull/68033) [ROCm][DSv4.1] gfx942 large-step MoE for decode steps above the mono limit
-- [#71357](https://github.com/vllm-project/vllm/pull/71357) [ROCm] Fix `hipccl` include path for `ROCm 10.3`
-- [#71601](https://github.com/vllm-project/vllm/pull/71601) [CI] Allow time for cold MoE kernel compilation
-- [#71076](https://github.com/vllm-project/vllm/pull/71076) [Bugfix][EPLB] Avoid duplicate profile buffer allocation and skip NCCL profile reservation for `torch_gloo`
-- [#69369](https://github.com/vllm-project/vllm/pull/69369) [NIXL] Allow Mamba/SSM hybrids under PP and DCP in push mode
-- [#69422](https://github.com/vllm-project/vllm/pull/69422) [Perf][Gemma4] Run attention and FFN only for logit rows in the last KV-producing layer
-- [#71570](https://github.com/vllm-project/vllm/pull/71570) [MoE] Route compressed-tensors MXFP4 W4A16 MoE through the MXFP4 oracle
-- [#70957](https://github.com/vllm-project/vllm/pull/70957) [CI/Build] Install `libturbojpeg` and `libwebp` for `vllm-rs` in Docker images
-- [#71597](https://github.com/vllm-project/vllm/pull/71597) [Bugfix][Rust Frontend] Keep the continued DeepSeek V3.2 assistant turn's reasoning
-- [#71596](https://github.com/vllm-project/vllm/pull/71596) [Rust Frontend] Export KVCR secondary-tier metrics
-- [#71578](https://github.com/vllm-project/vllm/pull/71578) [Rust Frontend] Match Qwen3 Coder tool-call wrappers by token identity
-- [#71595](https://github.com/vllm-project/vllm/pull/71595) [Rust Frontend] Accept top_k -1 on /v1/messages
-- [#71535](https://github.com/vllm-project/vllm/pull/71535) [MM] Support mm_device_do_normalize for DiffusionGemma
-- [#67585](https://github.com/vllm-project/vllm/pull/67585) [Model] Add Alpamayo 2 Edge (reasoning model)
-- [#68978](https://github.com/vllm-project/vllm/pull/68978) [LoRA][MoE] Match plain checkpoint names on LoRA-wrapped experts
-- [#67535](https://github.com/vllm-project/vllm/pull/67535) [KV Offload] Add tiering lookup sync time counters, deprecate the sync delay histogram
-- [#71498](https://github.com/vllm-project/vllm/pull/71498) [Perf][EC Connector] Build NIXL transfer descriptors as an Nx3 array
-- [#71190](https://github.com/vllm-project/vllm/pull/71190) [Inkling2] Warn when sharing KV across loop passes
-- [#71579](https://github.com/vllm-project/vllm/pull/71579) [CI] Fix check-dead-code failures on main
+- [#70577](https://github.com/vllm-project/vllm/pull/70577) [Bugfix][Transformers backend] Offset positions of RoBERTa-style encoders by their padding_idx
+- [#71832](https://github.com/vllm-project/vllm/pull/71832) [Doc][AMD] Add Kimi-K3.1-Pro MoRI P/D recipe
+- [#71663](https://github.com/vllm-project/vllm/pull/71663) [Rust Frontend] Support repetition detection over gRPC
+- [#71156](https://github.com/vllm-project/vllm/pull/71156) [Rust Frontend] Export HiSparseConnector metrics
+- [#70649](https://github.com/vllm-project/vllm/pull/70649) [MM] Support mm_device_do_normalize for LLaVA
+- [#71491](https://github.com/vllm-project/vllm/pull/71491) [XPU][UT] Use current_platform.device_type in single_pp_stage_test_worker
+- [#71653](https://github.com/vllm-project/vllm/pull/71653) [Bugfix][Rust Frontend] Keep explicit zero penalties over gRPC
+- [#67145](https://github.com/vllm-project/vllm/pull/67145) [ROCm][Attention] AITER FA: FP8-query prefill attention (use_prefill_query_quantization)
+- [#69435](https://github.com/vllm-project/vllm/pull/69435) [LoRA][Perf] Route absorbed MLA kv_b_proj through Punica
+- [#71792](https://github.com/vllm-project/vllm/pull/71792) [CI][ROCm] Run Inkling 2 tests from the repository root
+- [#71613](https://github.com/vllm-project/vllm/pull/71613) [CI][ROCm] Fill the model info cache in the background at AMD job start
+- [#71736](https://github.com/vllm-project/vllm/pull/71736) [LoRA] Support language-backbone LoRA for LFM3-VL
+- [#61962](https://github.com/vllm-project/vllm/pull/61962) [AMD][DSV4.1Flash] Quantize MoE activations to MXFP8 before the MoRI dispatch
+- [#67506](https://github.com/vllm-project/vllm/pull/67506) [Perf] Batch per-output sample logprobs in EngineCoreOutputs for transport
+- [#71527](https://github.com/vllm-project/vllm/pull/71527) [Rust Frontend][gRPC] Report prompt cache counts on the prompt frame
+- [#71796](https://github.com/vllm-project/vllm/pull/71796) [Recipe] Kimi-K3.1-Pro: B200 AgentX preset, align with InferenceX#5279
+- [#57153](https://github.com/vllm-project/vllm/pull/57153) [Doc] Fix security endpoint inventory: dev-only RL routes, fault_tolerance, metrics
+- [#71018](https://github.com/vllm-project/vllm/pull/71018) [Rust Frontend] Add lossless JSON forms for gRPC `Struct` fields
+- [#71566](https://github.com/vllm-project/vllm/pull/71566) [Misc][AuxOutput] Warn when missing routed experts refuse KV connector hits
+- [#69771](https://github.com/vllm-project/vllm/pull/69771) [RL] Aux outputs: release the samples that share a cache salt one by one
+- [#71508](https://github.com/vllm-project/vllm/pull/71508) [CI][XPU] Re-enable test_speculators_correctness.py in Intel CI
+- [#66485](https://github.com/vllm-project/vllm/pull/66485) [ROCm][Perf] Use 64 split-KV segments for small decode batches on gfx942
+- [#71117](https://github.com/vllm-project/vllm/pull/71117) [Model] Add Ergo support
+- [#70913](https://github.com/vllm-project/vllm/pull/70913) [Frontend][Multimodal] Support Azure Blob Storage in features.kwargs_refs
+- [#70949](https://github.com/vllm-project/vllm/pull/70949) [Bugfix][EC] Invalidate CPU embeddings on encoder cache reset
+- [#53918](https://github.com/vllm-project/vllm/pull/53918) [ROCm][Perf] Enable AITER fuse_qk_norm_rope_kvcache for Gemma4 (head_dim 512 + V-norm)
+- [#66484](https://github.com/vllm-project/vllm/pull/66484) [ROCm][Perf] Tune MXFP4 MoE tiles on gfx942
+- [#68189](https://github.com/vllm-project/vllm/pull/68189) [Bugfix][ROCm][DSv4.1] Fix online fp8_per_channel on gfx942 with and without --monokernel
+- [#66013](https://github.com/vllm-project/vllm/pull/66013) [Bugfix][EPLB] Fix startup hangs with a pipeline stage that has no MoE layers
+- [#67532](https://github.com/vllm-project/vllm/pull/67532) [KV Connector][Mooncake] Support KV cache reuse across different PP sizes or layer partitions
+- [#71076](https://github.com/vllm-project/vllm/pull/71076) [Perf][EPLB] Avoid duplicate profile buffer allocation and skip NCCL profile reservation for `torch_gloo`
+- [#60358](https://github.com/vllm-project/vllm/pull/60358) [ROCm] [Feat] Enable HiSparse on ROCm
+- [#71316](https://github.com/vllm-project/vllm/pull/71316) [Bugfix][Model] Nemotron Shortcut: remove GPU syncs from ragged MTP verify in GDP
+- [#69378](https://github.com/vllm-project/vllm/pull/69378) [ROCm][Perf] AITER FA: build the extend metadata without a host sync
+- [#71560](https://github.com/vllm-project/vllm/pull/71560) [ROCm][Perf][DSv4.1] Build the SWA decode metadata in one or two launches at any batch size on gfx950
+- [#71741](https://github.com/vllm-project/vllm/pull/71741) [Recipe] Enable Qwen4-35B-A3B FP8 on M890
+- [#70788](https://github.com/vllm-project/vllm/pull/70788) [KV Connector] Update FlexKVConnectorV1 to the current connector API
+- [#69539](https://github.com/vllm-project/vllm/pull/69539) [Rust Frontend][gRPC] Stream KV cache events
+- [#62530](https://github.com/vllm-project/vllm/pull/62530) [ROCm][CI] Bump the ROCm 10.1 image to torch 2.14
+- [#71737](https://github.com/vllm-project/vllm/pull/71737) [Recipe] Add Qwen4-35B-A3B
+- [#71525](https://github.com/vllm-project/vllm/pull/71525) [ROCm][Perf][DSv4.1] Use MHCPostOp for the DSpark draft's last post-mix
+- [#61310](https://github.com/vllm-project/vllm/pull/61310) [XPU][LoRA] Support FP8 and W4A16 MoE LoRA via XpuFusedMoe hooks
 
 #### 🐛 New Issues
-- [#71462](https://github.com/vllm-project/vllm/issues/71462) [RFC]: Shared `mm_device_do_resize`: image resize + patchify on GPU 💬6
-- [#71521](https://github.com/vllm-project/vllm/issues/71521) [Bug]: `get_device_attribute` in `csrc/cuda_utils_kernels.cu` caches only the first call in a single `static int`, returning stale values for all subsequent `(attribute, device)` queries `bug` `rocm` 💬4
-- [#71487](https://github.com/vllm-project/vllm/issues/71487) [Performance]: Batch-invariant matmul on A100 (SM 8.0) has no tuned or generic config; decode 2-3x slower than with batch invariance off `batch-invariance` 💬3
-- [#71486](https://github.com/vllm-project/vllm/issues/71486) [Performance]: Breakable CUDA graphs cost Gemma-2-9B ~18% prefill / ~15% decode under VLLM_BATCH_INVARIANT=1 (H100) `batch-invariance` 💬3
-- [#71537](https://github.com/vllm-project/vllm/issues/71537) [RFC]: Pad unaligned vision MLP intermediate sizes for faster BF16 inference `quantization` 💬3
-- [#71443](https://github.com/vllm-project/vllm/issues/71443) Weight-checker verdict lacks candidate/update identity; stale verdict can be reused 💬3
-- [#71494](https://github.com/vllm-project/vllm/issues/71494) [Bug]: FlashInfer metadata builder: paged_kv_indptr staging buffer can be overwritten by the next step while its async H2D copy is still in flight `bug` 💬3
+- [#71701](https://github.com/vllm-project/vllm/issues/71701) [Bug]: top-p sampling is still batch-dependent under VLLM_BATCH_INVARIANT=1 after #66792 `batch-invariance` 💬4
+- [#71747](https://github.com/vllm-project/vllm/issues/71747) [RFC]: Enable deferred GDN state stores with prefix caching `RFC` `kv-cache-manager` 💬3
+- [#71763](https://github.com/vllm-project/vllm/issues/71763) [Bug]: scheduler_reserve_full_isl admits long prompts past the KV cache and preempts them, with chunked prefill 💬3
+- [#71690](https://github.com/vllm-project/vllm/issues/71690) [Bug]: FlashInfer all-reduce fallback to backend=trtllm produces NaN / corrupted generations at TP=8 on B200 (SM100) 💬2
+- [#71666](https://github.com/vllm-project/vllm/issues/71666) [RFC]: Fine-grained parallelism `RFC` 💬2
 - [#71647](https://github.com/vllm-project/vllm/issues/71647) [RFC]: Fused gated-MLP GEMM epilogue `RFC` 💬2
-- [#71499](https://github.com/vllm-project/vllm/issues/71499) [Bug]: Greedy output diverges when a batch mixes `repetition_penalty` and `n>1` and a later request joins `bug` 💬2
+- [#71730](https://github.com/vllm-project/vllm/issues/71730) [Feature]: Let the platform or model allow GQA DCP above tp_size // num_kv_heads 💬1
+- [#71723](https://github.com/vllm-project/vllm/issues/71723) [Performance]: count_reasoning_tokens re-parses tool calls, quadratic in the tool argument length `tool-calling` 💬1
+- [#71781](https://github.com/vllm-project/vllm/issues/71781) [Bug]: TRITON_ATTN with per-token-head KV quant and a sliding window multiplies the null block's V scale into the output `quantization` 💬1
+- [#71658](https://github.com/vllm-project/vllm/issues/71658) [Feature]: Support language-backbone LoRA for LFM3-VL 💬1
+- [#71782](https://github.com/vllm-project/vllm/issues/71782) [Bug]: FLEX_ATTENTION multiplies the unwritten tail of each request's last KV block by 0, so NaN there reaches the output 💬1
+- [#71790](https://github.com/vllm-project/vllm/issues/71790) [Bug]: NaN logits make structured-output requests fail as "grammar rejected tokens [0]" (HTTP 500), hiding the NaN `structured-output` 💬1
+- [#71757](https://github.com/vllm-project/vllm/issues/71757) [Bug]: Tensorizer export looks up the served model alias on Hugging Face for a local model `bug` 💬1
 - [#71610](https://github.com/vllm-project/vllm/issues/71610) [Bug]: Qwen3.5 next-token logprobs vary with prefill chunking when FlashInfer GDN CP is enabled `bug` `qwen` 💬1
 - [#71623](https://github.com/vllm-project/vllm/issues/71623) [Bug]: --cpu-offload-gb no longer reduces GPU memory for an AWQ (Marlin) model (0.33.0 and 0.34.0; worked in 0.25.1) `quantization` 💬1
 - [#71632](https://github.com/vllm-project/vllm/issues/71632) [RFC]: Network-cost-aware EPLB: the rearrangement gate on every platform, topology-aware migration and locality-aware replica selection 💬1
-- [#71531](https://github.com/vllm-project/vllm/issues/71531) [RFC]: GQA-aware per-channel int4 KV-cache decode kernel to close the int4-vs-bf16 decode gap (measured 3.3-3.7x on MI300X) `rocm` 💬1
-- [#71520](https://github.com/vllm-project/vllm/issues/71520) [Bug]: Qwen3.5/3.6/3.8 tokenized with Qwen2's split rule under transformers 5.16 (NVIDIA 26.09 container) — Thai/Hindi/Arabic combining marks split off, generation drops vowel/tone marks `qwen` `nvidia` 💬1
-- [#71503](https://github.com/vllm-project/vllm/issues/71503) [Performance][ROCm] CDNA ranks ROCM_ATTN first for models with sliding-window layers, where it runs the Triton paged-attention fallback (~10x slower than ROCM_AITER_UNIFIED_ATTN on MI355X at 100k context) `rocm` `quantization` 💬1
-- [#71430](https://github.com/vllm-project/vllm/issues/71430) [RFC]: [CPU] Inkling 2 Mini on Xeon (AMX): is an inkling2/cpu/ backend wanted, and what first? `quantization` `inkling` 💬1
-- [#71440](https://github.com/vllm-project/vllm/issues/71440) [Bug]: Garbage output after the GPU sits idle on RTX PRO 4500 Blackwell (sm_120), with enforce_eager; only a process restart recovers 💬1
-- [#71427](https://github.com/vllm-project/vllm/issues/71427) [RFC]: Allocate per-loop KV cache by each request's loop count `RFC` `quantization` 💬1
-- [#71429](https://github.com/vllm-project/vllm/issues/71429) [Bug]: PyNccl grouped send/recv (all_to_all_single, batch-sharded sampling) raises "NCCL operation in progress" when NCCL_COMM_BLOCKING=0 `rocm` 💬1
-- [#71690](https://github.com/vllm-project/vllm/issues/71690) [Bug]: FlashInfer all-reduce fallback to backend=trtllm produces NaN / corrupted generations at TP=8 on B200 (SM100)
+- [#71849](https://github.com/vllm-project/vllm/issues/71849) [Bug]: Hopper FA4 compiles head-dim 512 FP8 KV kernels on the first cached-prefix continuation `quantization`
+- [#71829](https://github.com/vllm-project/vllm/issues/71829) [RFC]: Miss-only KV refill and two-layer prefetch for dense decode
+- [#71806](https://github.com/vllm-project/vllm/issues/71806) [Bug]: Weight checker can miss an omitted all-zero parameter after reset `bug`
+- [#71767](https://github.com/vllm-project/vllm/issues/71767) [Performance]: EPLB profile reservation reserves a full MoE layer that the real P2P transfer path never allocates `performance`
+- [#71749](https://github.com/vllm-project/vllm/issues/71749) [Bug]: Rust vllm-bench silently ignores --num-runs and sweep flags for modes it doesn't run `rust`
+- [#71731](https://github.com/vllm-project/vllm/issues/71731) [Feature]: Opt-in decode priority for K steps after a large prefill step
+- [#71729](https://github.com/vllm-project/vllm/issues/71729) [Feature]: BlockPool hooks for KV connectors: watch reuse of free blocks, prefer consecutive block ids
+- [#71728](https://github.com/vllm-project/vllm/issues/71728) [Performance]: FastIncrementalDetokenizer primes the decode stream with the whole prompt
+- [#71727](https://github.com/vllm-project/vllm/issues/71727) [Performance]: Send new requests' prompt token ids to workers as an int32 array
+- [#71726](https://github.com/vllm-project/vllm/issues/71726) [Performance]: HybridKVCacheCoordinator calls every group's manager per request per step (many Mamba align groups)
+- [#71725](https://github.com/vllm-project/vllm/issues/71725) [Feature]: Partial hash hits when the DCP split lives inside the KV cache spec
+- [#71724](https://github.com/vllm-project/vllm/issues/71724) [Feature]: Exact segment-cached tokenization for long multi-turn chat prompts
+- [#71706](https://github.com/vllm-project/vllm/issues/71706) [Feature]: Support Sirocco-ASR-v1 main checkpoint (HybridAsrForConditionalGeneration)
 - [#71688](https://github.com/vllm-project/vllm/issues/71688) [Doc]: Contributing guide test steps fail on CPU with missing tblib
 - [#71672](https://github.com/vllm-project/vllm/issues/71672) [Bug]: Audio transcriptions silently ignore top-level no_repeat_ngram_size
-- [#71666](https://github.com/vllm-project/vllm/issues/71666) [RFC]: Fine-grained parallelism `RFC`
-- [#71658](https://github.com/vllm-project/vllm/issues/71658) [Feature]: Support language-backbone LoRA for LFM3-VL
 - [#71651](https://github.com/vllm-project/vllm/issues/71651) [Bug]: verbose_json transcriptions omit duration-based usage
 - [#71643](https://github.com/vllm-project/vllm/issues/71643) [Bug]: _has_module logs a false "was found but failed to import" traceback when a parent package is not installed (torchcodec)
 - [#71642](https://github.com/vllm-project/vllm/issues/71642) [Bug]: _copy_runs_kernel takes ~42 ms per copy-on-write on hybrid models with LBNHC: _block_copy_runs splits contiguous pages into 144-byte runs
@@ -941,145 +1076,175 @@ On December 4, 2026, there were no new releases for vLLM; however, notable merge
 - [#71600](https://github.com/vllm-project/vllm/issues/71600) [Security] Request remediation and release timeline for 26 Snyk findings in vLLM 0.34.0 `bug`
 - [#71588](https://github.com/vllm-project/vllm/issues/71588) [Bug]: Inkling 2 HummingNVFP4Experts.bmm passes tile-padded plan.rows as valid_shape_m instead of routed rows `bug` `quantization` `inkling`
 - [#71590](https://github.com/vllm-project/vllm/issues/71590) [Feature]: Option to release the model weights in checkpoint prepare `feature request`
-- [#71553](https://github.com/vllm-project/vllm/issues/71553) [RFC]: Prefill lane: prefill long prompts concurrently with decode `RFC`
-- [#71539](https://github.com/vllm-project/vllm/issues/71539) [Bug]: Mooncake connector applies one kernel-block split ratio to every KV cache group
-- [#71545](https://github.com/vllm-project/vllm/issues/71545) [RFC]: [NIXL Push] Let the producer cover a slow or failed decode-side Store read `RFC` `kv-connector`
-- [#71515](https://github.com/vllm-project/vllm/issues/71515) [Feature]: Warn when an EAGLE-3 draft vocabulary cannot draft the served language `speculative-decoding`
-- [#71516](https://github.com/vllm-project/vllm/issues/71516) [RFC]: Should hybrid KV cache groups share capacity at different physical page sizes?
-- [#71514](https://github.com/vllm-project/vllm/issues/71514) [Doc]: Suffix decoding guidance for high-fertility scripts (e.g. Indian languages)
-- [#71509](https://github.com/vllm-project/vllm/issues/71509) [Feature]: [RFC]: UMBP framework observability roadmap `feature request`
-- [#71506](https://github.com/vllm-project/vllm/issues/71506) [Bug]: RayExecutorV2 leaks workers on init failure and triggers Ray auto-init / ActorHandleNotFoundError on disconnected shutdown
-- [#71500](https://github.com/vllm-project/vllm/issues/71500) [Feature]: Add support for Tencent OmniEVIE-4B multimodal multi-vector embedding model `feature request` `multi-modality` `pooling`
-- [#71483](https://github.com/vllm-project/vllm/issues/71483) [Performance]: CPU KV hint release scans unrelated pending retains on the scheduler thread `scheduler`
-- [#71480](https://github.com/vllm-project/vllm/issues/71480) [RFC]: Consolidate SM120 Fused-MoE Backend Defaults (RTX 5090 & RTX PRO 6000 Benchmark Matrix) `quantization`
-- [#71465](https://github.com/vllm-project/vllm/issues/71465) Ripple-65B-Preview [Docs] Feedback for `/en/latest/design/plugin_system/` `documentation`
 
 #### 🔒 Closed Issues
-- [#48297](https://github.com/vllm-project/vllm/issues/48297) [RFC] LoRA Correctness and Lifecycle for RL Training
-- [#53013](https://github.com/vllm-project/vllm/issues/53013) [Bug]: CUDA graph memory profiling estimation is too huge
-- [#67865](https://github.com/vllm-project/vllm/issues/67865) [RFC]: Opt-in online quantization of the target model LM head
-- [#51220](https://github.com/vllm-project/vllm/issues/51220) [RFC][Rust Frontend] Complete RL control-plane endpoint parity
-- [#70636](https://github.com/vllm-project/vllm/issues/70636) [Bug][KV Offload]: GDS offload (FSOffloadingSpec) with canonical_layout and TP>=2 silently loads another rank's KV
-- [#69490](https://github.com/vllm-project/vllm/issues/69490) [XPU][INC] Should `VLLM_XPU_INC_WNA16_BACKEND=auto` keep selecting ARK for sym int4 on Arc Pro B70? w4a16 decodes 17–33% faster end to end
+- [#49816](https://github.com/vllm-project/vllm/issues/49816) [Feature]: per gpu gpu-memory-utilization
+- [#50084](https://github.com/vllm-project/vllm/issues/50084) [Bug]: NVFP4 KV writes V block scales in the SM100 trtllm-gen swizzle unconditionally, silently corrupting the SM120 FlashInfer XQA route
+- [#50235](https://github.com/vllm-project/vllm/issues/50235) [Bug]: Kimi-K3 prefix cache miss when prompt length is exactly a 1536-token boundary
+- [#50438](https://github.com/vllm-project/vllm/issues/50438) [RFC]: Lookahead-aware prefix-cache hashing for EAGLE-style draft models
+- [#50616](https://github.com/vllm-project/vllm/issues/50616) [Bug]: runai_streamer multi-node: aux (non-tensor) files are not pulled on peer nodes
+- [#51409](https://github.com/vllm-project/vllm/issues/51409) [Bug]: LoRA set_lora on merged QKV/gate_up raises IndexError when lora_a is a single tensor
+- [#49826](https://github.com/vllm-project/vllm/issues/49826) [Bug]: Cross-node Pipeline Parallelism (PP) fails with "invalid device ordinal" at PyNccl warmup on ROCm (AMD RDNA4 / R9700), reproducible on first inference even after context-corruption workaround
+- [#50159](https://github.com/vllm-project/vllm/issues/50159) [Bug]: Model Runner V2 + Gemma-4: memory profiler reports ~0.9 GiB more "available KV" than MRv1 → no runtime headroom → CUDA OOM under saturating load (no spec involved); with EAGLE it crashes earlier at cudagraph capture (stable-ABI aten::empty)
+- [#50206](https://github.com/vllm-project/vllm/issues/50206) [New Model]: Support GLM-5.2-Vision-NVFP4
+- [#50425](https://github.com/vllm-project/vllm/issues/50425) [Bug][PD][Mooncake] Client disconnect on decode node does not release prefill KV cache
+- [#50557](https://github.com/vllm-project/vllm/issues/50557) [Bug]: MiniMax-M3-NVFP4 illegal memory access
+- [#50577](https://github.com/vllm-project/vllm/issues/50577) [Bug]: AxionML/Gemma-4-12B-NVFP4 fails with shape mismatch in flashinfer_scaled_fp4_mm on RTX 5060 Ti (sm_120)
+- [#50781](https://github.com/vllm-project/vllm/issues/50781) FlashInfer MLA decode workspace buffer overflow with decode-context-parallel
+- [#57117](https://github.com/vllm-project/vllm/issues/57117) [Doc]: security.md miscategorizes dev-only endpoints as production and omits /fault_tolerance/*, /metrics
+- [#49810](https://github.com/vllm-project/vllm/issues/49810) [Bug]: PCP (#46570) broken for non-compress models (GLM-5.2, compress_ratio=1) — multiple crash paths
+- [#50031](https://github.com/vllm-project/vllm/issues/50031) [RFC]: Back-pressure detection for KV cache offloading tiers
+- [#50158](https://github.com/vllm-project/vllm/issues/50158) [Bug]: EAGLE embed_tokens sharing decision is made per-rank without cross-rank agreement — TP ranks build different drafters (rank0 keeps drafter embeddings, rank1 ties target's); acceptance collapses to ~0.45/draft
+- [#50271](https://github.com/vllm-project/vllm/issues/50271) [Bug]: Rust HF benchmark hard-codes the Dataset Viewer endpoint and can stall when it is unreachable
+- [#50292](https://github.com/vllm-project/vllm/issues/50292) VLLM_ATTENTION_BACKEND env var is silently ignored — attention_backend= LLM()/EngineArgs kwarg is the only mechanism that works
+- [#50433](https://github.com/vllm-project/vllm/issues/50433) [Performance][MooncakeStoreConnector] Overlapping async cold-prefix loads cause duplicate Gets into distinct GPU blocks
+- [#50623](https://github.com/vllm-project/vllm/issues/50623) [Bug] gdn_attn: cudagraph padding branch guards on num_decodes but slices by batch_size
+- [#50925](https://github.com/vllm-project/vllm/issues/50925) [Bug]: NVFP4 MoE falls back to Marlin on sm_121 (GB10) in published builds, making the model unservable on a unified 121 GiB pool
+- [#50953](https://github.com/vllm-project/vllm/issues/50953) [Bug][Rocm] LMcache running issues for the kimik3 Dspark
+- [#50954](https://github.com/vllm-project/vllm/issues/50954) [Bug]: System crash: Rust panic loading a tiktoken vocab file with duplicate ranks
+- [#51163](https://github.com/vllm-project/vllm/issues/51163) [Bug]: cache_config_info reports block_size=4 despite --block-size 256, and num_gpu_blocks × block_size ≠ kv_cache_size_tokens (DeepSeek-V4, fp8_ds_mla)
+- [#58246](https://github.com/vllm-project/vllm/issues/58246) [Bug]: An Anthropic messages test is not compatible with Anthropic SDK 1.x
+- [#49783](https://github.com/vllm-project/vllm/issues/49783) [Bug]: DeepGEMM 2.6.x UE8M0 assert - vLLM passes uninitialized FP32 scale-factor padding to the packing kernel
+- [#49861](https://github.com/vllm-project/vllm/issues/49861) [Bug]: VLLM_WSL2_ENABLE_PIN_MEMORY=1 is silently ignored on the ROCm platform
+- [#49886](https://github.com/vllm-project/vllm/issues/49886) [Bug]: GLM-5.2-NVFP4 produces garbled/incorrect output and hits NotImplementedError in forward_mha on GB10 (SM121a) with FLASHINFER_MLA_SPARSE_SM120
+- [#49983](https://github.com/vllm-project/vllm/issues/49983) [Bug]: /metrics returns 500 when PROMETHEUS_MULTIPROC_DIR resolves to a network-backed/mounted volume (TP>1)
+- [#50012](https://github.com/vllm-project/vllm/issues/50012) DSpark: num_speculative_tokens < dspark_block_size guard (from #47419) has no corresponding code path — should be a warning
+- [#50018](https://github.com/vllm-project/vllm/issues/50018) [CI Failure]: LM Eval Qwen3.5 Models Accuracy issues
+- [#50151](https://github.com/vllm-project/vllm/issues/50151) [Feature]: Balanced MoE routing between GPUs
+- [#50179](https://github.com/vllm-project/vllm/issues/50179) [Bug]: Multicast check disables the symmetric memory two-shot all-reduce path, which never uses multicast
+- [#50184](https://github.com/vllm-project/vllm/issues/50184) [CI Failure]: test_deep_ep_v2_moe FP8 output tolerance failure
+- [#50427](https://github.com/vllm-project/vllm/issues/50427) [Bug]: FlexAttention paged K/V offsets overflow int32 once `num_gpu_blocks ≥ 2**31 / (block_size · 2 · num_kv_heads · head_size)` — crash *or* silent wrong output
+- [#50430](https://github.com/vllm-project/vllm/issues/50430) [Bug]: vllm hangs at using NCCL message on 8xB200
+- [#50454](https://github.com/vllm-project/vllm/issues/50454) [Bug]: EngineCore crash: AssertionError at num_locally_computed_tokens in OffloadingConnector (kv offloading + mamba-hybrid + prefix caching + MTP) on 0.25.1
+- [#50963](https://github.com/vllm-project/vllm/issues/50963) [Feature]: shared expert fusion via Flashinfer kernels
+- [#51106](https://github.com/vllm-project/vllm/issues/51106) [Bug]: DeepSeek-V4-Flash-0731 crashes on RTX PRO 5000 because FlashInfer cannot reshape a tensor with 0 elements into the shape [0, -1]
+- [#51122](https://github.com/vllm-project/vllm/issues/51122) [Bug]: `enable_prompt_embeds` + `enable_lora` on Llama crashes with `illegal memory access` under concurrency
+- [#58841](https://github.com/vllm-project/vllm/issues/58841) [Tracking] Gemma4 AITER QK-norm+RoPE+KVCache fusion + RoPE IR-op migration (ROCm)
+- [#49752](https://github.com/vllm-project/vllm/issues/49752) [RFC]: vLLM Agentic Coding Readiness Survey
+- [#49972](https://github.com/vllm-project/vllm/issues/49972) [Bug]: FT recovery reads residual responses from unconsumed response_mqs after worker failure
+- [#50215](https://github.com/vllm-project/vllm/issues/50215) [Installation]: VLLM_PRECOMPILED_WHEEL_COMMIT=nightly is rejected
+- [#50217](https://github.com/vllm-project/vllm/issues/50217) [Cleanup] Orphaned SamplingParams.output_text_buffer_length and stale spec-decode startup warning after V0 removal
+- [#50245](https://github.com/vllm-project/vllm/issues/50245) [Feature]: Add DFly speculative decoding and D-Cut support
+- [#50309](https://github.com/vllm-project/vllm/issues/50309) [Installation]: Regarding unsafe use of pickle
+- [#50442](https://github.com/vllm-project/vllm/issues/50442) [Feature]: k3 kvcache-dtype fp8 support on hopper
+- [#50509](https://github.com/vllm-project/vllm/issues/50509) [Feature]: Allow an explicit expert override of the startup KV capacity check
+- [#50708](https://github.com/vllm-project/vllm/issues/50708) [Bug] Speculative decoding with a large num_speculative_tokens fails with a bare negative max_num_scheduled_tokens instead of naming the flags that fix it
+- [#50714](https://github.com/vllm-project/vllm/issues/50714) [Bug]: NixlConnector rejects packed hybrid KV cache after HMA rewrites block size
+- [#50860](https://github.com/vllm-project/vllm/issues/50860) [Bug]: Resumable (realtime) sessions retain raw mm_feature.data for every committed frame → unbounded engine-core host memory
+- [#50881](https://github.com/vllm-project/vllm/issues/50881) [Bug]: MiniMax-M3 fp8 KV cache on SM80 (A100/A800): coherent with --enforce-eager, garbage under CUDA graphs — root cause + working fix
+- [#50968](https://github.com/vllm-project/vllm/issues/50968) [Bug]: Kimi-K2.6 TP=4 segfaults in gptq_marlin_repack on GB200 ARM64 with vLLM 0.26.0
+- [#51028](https://github.com/vllm-project/vllm/issues/51028) [Bug]: `SWIGLUOAI_UNINTERLEAVE requires clamp_limit` crash for compressed-tensors W4A4 MXFP4 MoE (blocks MiniMax-M3 MXFP4)
+- [#51188](https://github.com/vllm-project/vllm/issues/51188) [Bug]: compressed-tensors models with format: dense sparsity_config fail to load
+- [#51211](https://github.com/vllm-project/vllm/issues/51211) Question: content-based LoRA adapter selection (routing from the query, not the request naming the adapter)
+- [#71658](https://github.com/vllm-project/vllm/issues/71658) [Feature]: Support language-backbone LoRA for LFM3-VL
 - [#69388](https://github.com/vllm-project/vllm/issues/69388) [Bug]: FBGEMM & ModelOpt per-channel FP8 emit kFp8StaticTokenSym, bypassing ROCm AITER linear kernels
 - [#69010](https://github.com/vllm-project/vllm/issues/69010) [Feature]: Use Ruff banned-api to block torch.cuda calls
-- [#71520](https://github.com/vllm-project/vllm/issues/71520) [Bug]: Qwen3.5/3.6/3.8 tokenized with Qwen2's split rule under transformers 5.16 (NVIDIA 26.09 container) — Thai/Hindi/Arabic combining marks split off, generation drops vowel/tone marks
-- [#67851](https://github.com/vllm-project/vllm/issues/67851) Race in auto NUMA binding when workers start concurrently: AssertionError in _mp_set_executable
-- [#71407](https://github.com/vllm-project/vllm/issues/71407) [Doc]:
-- [#71483](https://github.com/vllm-project/vllm/issues/71483) [Performance]: CPU KV hint release scans unrelated pending retains on the scheduler thread
-- [#63945](https://github.com/vllm-project/vllm/issues/63945) [Bug]: FLEX_ATTENTION fails on EmbeddingGemma 2 (encoder-only): create_block_mask compiled with mode="reduce-overhead" returns CUDAGraph outputs that get overwritten
 
 ### SGLang (`sgl-project/sglang`)
 
-**Stars:** 39,356 · **Open issues:** 7,824 · **Last push:** <1h ago
+**Stars:** 39,384 · **Open issues:** 7,884 · **Last push:** <1h ago
 
-On December 4, 2026, SGLang saw no new releases but a series of important merged pull requests that enhance its functionality and performance. Notable improvements include the introduction of grouped attention for high-quality steps in diffusion processes (#54887) and documentation enhancements related to per-model choices of MoE and linear attention (#55093). Significant fixes were made to ensure compatibility with various models and to address issues such as normalization in fused add-norm kernels (#54242) and padding audio embeddings in batching (#54241). Among new issues, a particularly concerning bug was reported related to EAGLE/EAGLE3 speculative decoding on OPT models, which caused crashes due to an attribute error (#54854).
+There were no new releases for SGLang today, but several important pull requests were merged, enhancing performance and fixing bugs. Notably, performance improvements included tuning the intranode dispatch in deepep and overlapping CUDA-graph memory for the dsv41-flash decode-path projections. Additionally, there were key fixes to relax numerical tolerance for the combined all-reduce push and to match the official sampling schedule for diffusion/ming. On the issue front, a significant bug was reported regarding CUDA initialization at import, causing idle GPUs to remain at boost clocks, which has sparked concern among users.
 
 #### ✅ Merged PRs
-- [#51710](https://github.com/sgl-project/sglang/pull/51710) [CI] test-kits: Report their metrics through dump_metric
-- [#53825](https://github.com/sgl-project/sglang/pull/53825) [Feat] pd: Negotiate the transfer backend and control-plane wire version on /route
-- [#54887](https://github.com/sgl-project/sglang/pull/54887) [Perf] Diffusion: Use grouped attention on late HiDream-O1 high-quality steps on SM100
-- [#55093](https://github.com/sgl-project/sglang/pull/55093) [Doc] speculative: Document per-model MoE and linear-attention choices
-- [#55054](https://github.com/sgl-project/sglang/pull/55054) [Refactor] moe: Retire the draft MoE swap contexts and read per-model values in a model scope
-- [#55053](https://github.com/sgl-project/sglang/pull/55053) [Fix] speculative: Build and run STANDALONE and multi-layer EAGLE drafts with their own MoE runner
-- [#55052](https://github.com/sgl-project/sglang/pull/55052) [Refactor] moe: Resolve MoE backends and the shared-expert layout once per model
-- [#55051](https://github.com/sgl-project/sglang/pull/55051) [Refactor] attention: Resolve linear-attention kernels once per model
-- [#55050](https://github.com/sgl-project/sglang/pull/55050) [Refactor] model-runner: Bind a runner's per-model values in one scope
-- [#54242](https://github.com/sgl-project/sglang/pull/54242) [Fix] [CPU] normalization: Respect residual strides in fused add-norm kernels
-- [#54241](https://github.com/sgl-project/sglang/pull/54241) [Fix] gemma3n: Pad audio embeddings before batching
-- [#54224](https://github.com/sgl-project/sglang/pull/54224) [Fix] multimodal: Preserve token IDs in MiMo-ASR audio prompts
-- [#54561](https://github.com/sgl-project/sglang/pull/54561) [Feat] mem_cache: Tell the KV pool which request rows static storage handed out, at the next forward
-- [#52402](https://github.com/sgl-project/sglang/pull/52402) [Feat] hicache: Publish KVCR DRAM residency for Dynamo
-- [#52125](https://github.com/sgl-project/sglang/pull/52125) [Fix] rust-server: Resume streamed Gemma 4 reasoning after a tool response
-- [#51821](https://github.com/sgl-project/sglang/pull/51821) [Fix] multimodal: Match the uncached RGB conversion on artifact cache misses
-- [#51754](https://github.com/sgl-project/sglang/pull/51754) [Feat] rust-server: Accept the encoder an external router selected
-- [#54060](https://github.com/sgl-project/sglang/pull/54060) [Fix] weight_cache: Include MoE runner in cache compatibility checks
-- [#54426](https://github.com/sgl-project/sglang/pull/54426) [Fix] multimodal: Keep KV prefix sharing across requests with different media
-- [#54925](https://github.com/sgl-project/sglang/pull/54925) [Doc] install: Add native build prerequisites before first launch
-- [#49773](https://github.com/sgl-project/sglang/pull/49773) [Doc] hicache: Document buffer_only anchor-lock cap and DP-attention scaling of schedule conservativeness
-- [#54945](https://github.com/sgl-project/sglang/pull/54945) [Perf] Diffusion: Avoid repeated quality-fusion scans on unmarked transformers
-- [#53509](https://github.com/sgl-project/sglang/pull/53509) [Refactor] mem_cache: Split path components through one shared node-split policy
-- [#54961](https://github.com/sgl-project/sglang/pull/54961) [AMD] amd_march: Rebase onto v1.0.0
-- [#55076](https://github.com/sgl-project/sglang/pull/55076) [Perf] Diffusion: Fuse SANA-WM bidirectional temporal K filtering
-- [#54331](https://github.com/sgl-project/sglang/pull/54331) [Refactor] cleanup: Remove dead code left by recent refactors, with no behavior change
-- [#54995](https://github.com/sgl-project/sglang/pull/54995) [Perf] Diffusion: Replay camera-conditioned SANA-WM Stage 1 denoising with breakable CUDA graphs
-- [#55059](https://github.com/sgl-project/sglang/pull/55059) [Fix] tests: Initialize device capability in the FA4 tree attention fixture
-- [#55075](https://github.com/sgl-project/sglang/pull/55075) [Fix] tests: Set the Mooncake metrics port in the speculative HiCache storage test
-- [#53351](https://github.com/sgl-project/sglang/pull/53351) [Feat] [Intel] quantization: Support AutoRound W8A16 and mixed W4/W8/W16
-- [#54973](https://github.com/sgl-project/sglang/pull/54973) [Perf] Diffusion: speed up the high-quality Qwen decoder upsample on SM103
-- [#54392](https://github.com/sgl-project/sglang/pull/54392) [Fix] [AMD] diffusion: Set not default to aiter attention on gfx1151
-- [#49827](https://github.com/sgl-project/sglang/pull/49827) [Perf] [NVIDIA] minimax-h3: add prepared QKV exchange for dense and SubBlock Sage
-- [#51578](https://github.com/sgl-project/sglang/pull/51578) [Fix] fp8: Accept pre-quantized MXFP8 experts in a weight update
-- [#55065](https://github.com/sgl-project/sglang/pull/55065) [Doc] cookbook: Add GLM-5.3-Flash AgentX launches and refresh SemiAnalysis AgentX lanes
-- [#48400](https://github.com/sgl-project/sglang/pull/48400) [Chore] [AMD] Triton3.9: triton3.9 for rocm10 gfx950
-- [#54947](https://github.com/sgl-project/sglang/pull/54947) [Perf] Diffusion: Use native grouped SDPA for masked HiDream attention
+- [#51636](https://github.com/sgl-project/sglang/pull/51636) [Perf] dsv41-flash: overlap decode-path projections and cut CUDA-graph memory
+- [#54332](https://github.com/sgl-project/sglang/pull/54332) [Fix] comm: Relax numerical tolerance in test_fused_all_reduce_push
+- [#51126](https://github.com/sgl-project/sglang/pull/51126) [Perf] [AMD] GLM-5.3-Flash: One FlyDSL kernel for KDA MTP verify on gfx950
+- [#49036](https://github.com/sgl-project/sglang/pull/49036) [Perf] [AMD] GLM5.3: Run KDA decode and HIP prefill on a BF16 state pool on gfx950
+- [#53026](https://github.com/sgl-project/sglang/pull/53026) [CI] docker: Bump nltk and keep the Cargo cache out of the image
+- [#44417](https://github.com/sgl-project/sglang/pull/44417) [Perf] [AMD] GLM-5.3-Flash: Fewer DSA k-pool indexer launches in MTP verify
+- [#52236](https://github.com/sgl-project/sglang/pull/52236) [Perf] deepep: tune intranode dispatch and combine SMs on single-node SM100
+- [#55211](https://github.com/sgl-project/sglang/pull/55211) [Fix] cookbook: Fix the Qwen4-35B-A3B cookbook checks on main after #55185
+- [#55302](https://github.com/sgl-project/sglang/pull/55302) [Doc] cookbook: Add the day-0 exempt list step to the add-model skill
+- [#55085](https://github.com/sgl-project/sglang/pull/55085) [Chore] [AMD] aiter: Bump the gfx942/gfx950 pin to 09497204
+- [#55283](https://github.com/sgl-project/sglang/pull/55283) [CI] pr-test: Run only the CPU stage for Cookbook command JSON changes
+- [#55245](https://github.com/sgl-project/sglang/pull/55245) [Fix] sgl-router: Merge prefill routed experts into the chat choice meta_info under PD
+- [#49863](https://github.com/sgl-project/sglang/pull/49863) [Refactor] scheduler: Give the PD queues and preemption the retirer explicitly, and read the PD role from config
+- [#53198](https://github.com/sgl-project/sglang/pull/53198) [Feat] mem_cache: Let out-of-tree platforms opt in to --prefill-only-disable-kv-cache
+- [#54029](https://github.com/sgl-project/sglang/pull/54029) [Feat] [MLU] runtime: Add graph execution and profiling
+- [#54994](https://github.com/sgl-project/sglang/pull/54994) [Fix] diffusion/ming: Match the official sampling schedule and HTTP noise
+- [#53521](https://github.com/sgl-project/sglang/pull/53521) [Perf] [NVIDIA] marlin: Compile only the caller's weight type in the Marlin MoE JIT module
+- [#52346](https://github.com/sgl-project/sglang/pull/52346) [Fix] diffusion: Gate TP peer partials on a delivered peer write, not the peer-access bit
+- [#51843](https://github.com/sgl-project/sglang/pull/51843) [Fix] attn-tp: Run prefill-graph replays unscattered
+- [#49963](https://github.com/sgl-project/sglang/pull/49963) [Fix] [AMD] compat: Repair fixture and Torch fallback compatibility
+- [#55106](https://github.com/sgl-project/sglang/pull/55106) [Perf] Diffusion: Tile full-context FLUX.2 VAE attention at 2048px on SM103
+- [#55097](https://github.com/sgl-project/sglang/pull/55097) [Perf] Diffusion: Fuse resident Anima gated residual normalization on SM103
+- [#55112](https://github.com/sgl-project/sglang/pull/55112) [Perf] Diffusion: Fuse the SANA-WM spatial depthwise convolution and rounded GLU on SM100
+- [#55096](https://github.com/sgl-project/sglang/pull/55096) [Perf] Diffusion: Fuse the SANA-WM RMSNorm weight epilogue
+- [#51596](https://github.com/sgl-project/sglang/pull/51596) [Perf] [NVIDIA] minimax-m3.1: Overlap the routed-input NVFP4 quant with the router GEMM
+- [#55172](https://github.com/sgl-project/sglang/pull/55172) [Fix] sgl-router: Merge prefill routed experts into buffered PD OpenAI responses
+- [#55206](https://github.com/sgl-project/sglang/pull/55206) [Doc] cookbook: Fix Qwen4 source installation
+- [#55119](https://github.com/sgl-project/sglang/pull/55119) [Fix] tests: Give the DSV4 attention mock runner a model scope
+- [#55188](https://github.com/sgl-project/sglang/pull/55188) [Doc] cookbook: Verify Qwen4 FP8 on M890 and disable it on 810E
+- [#55247](https://github.com/sgl-project/sglang/pull/55247) [CI] permissions: Grant CI access to chunxiaozheng
 
 #### 🐛 New Issues
-- [#55024](https://github.com/sgl-project/sglang/issues/55024) [Feature] Complete sgl-router gateway loopback mode over sglang.api.v1 💬2
-- [#55026](https://github.com/sgl-project/sglang/issues/55026) [CI] test_tree_attention.py fails on main: FlashAttentionBackend has no attribute device_capability 💬2
-- [#54960](https://github.com/sgl-project/sglang/issues/54960) [Feature] Experimental Ascend 310P backend support 💬2
-- [#54854](https://github.com/sgl-project/sglang/issues/54854) [Bug] EAGLE/EAGLE3 speculative decoding on OPT crashes: `'OPTModel' object has no attribute 'embed_tokens'` 💬2
-- [#54851](https://github.com/sgl-project/sglang/issues/54851) [Bug] `--attention-backend flashmla` on a non-MLA model crashes with `'ModelConfig' object has no attribute 'kv_lora_rank'` 💬2
-- [#54910](https://github.com/sgl-project/sglang/issues/54910) [Bug] Inkling2 on GB10 (sm_121): FA4 extend fails with CUDA_LAUNCH_INVALID_CONFIG after a long cached prefix 💬1
-- [#54867](https://github.com/sgl-project/sglang/issues/54867) [Bug] `--kv-canary` on hybrid linear-attention models crashes: no attacher registered for `HybridLinearKVPool` 💬1
+- [#55056](https://github.com/sgl-project/sglang/issues/55056) [Bug] Main server process initializes CUDA at import, so idle GPUs stay at boost clocks and CUDA_DISABLE_PERF_BOOST can't be set by a flag 💬8
+- [#55240](https://github.com/sgl-project/sglang/issues/55240) AMD Qwen4 Day-0 💬1
+- [#55298](https://github.com/sgl-project/sglang/issues/55298) [NPU] [Roadmap] Qwen4-35B-A3B Day-0 Support & Optimization on Ascend 950 (arch35) 💬1
+- [#55291](https://github.com/sgl-project/sglang/issues/55291) [Bug] Anthropic Messages streaming omits `delta.stop_sequence` when generation reaches `max_tokens` 💬1
+- [#55148](https://github.com/sgl-project/sglang/issues/55148) [Bug] mamba state cache: extra_buffer_lazy caps by 4 slots/request while admission spends 5, so requests queue with no warning 💬1
+- [#55340](https://github.com/sgl-project/sglang/issues/55340) [Roadmap] Simulation-Accelerated Framework for Closed-Loop Auto-Optimization of LLM Inference
+- [#55337](https://github.com/sgl-project/sglang/issues/55337) [Roadmap] Live code update: swap edits into a running engine
+- [#55312](https://github.com/sgl-project/sglang/issues/55312) [Roadmap] HiCache: Mooncake placement affinity keeps L3 prefixes readable after losing a segment `roadmap`
+- [#55267](https://github.com/sgl-project/sglang/issues/55267) [Bug] Multimodal preprocessing blocks TokenizerManager event loop when mm_processor_worker_num=1
+- [#55262](https://github.com/sgl-project/sglang/issues/55262) [Bug] metrics: token_usage on hybrid SSM models tracks the Mamba pool, but its description does not say so
+- [#55253](https://github.com/sgl-project/sglang/issues/55253) [Feature] Add native MLX support for /update_weights_from_disk
+- [#55167](https://github.com/sgl-project/sglang/issues/55167) [Tracking] Upstream sglang-miles v1.0.0 to main
+- [#55207](https://github.com/sgl-project/sglang/issues/55207) [CI] test_serve_backends.py and Lint docs links fail on main: Qwen4-35B-A3B cookbook commands (after #55185)
+- [#55196](https://github.com/sgl-project/sglang/issues/55196) [Feature][NPU][DSpark] Follow-up for #52849: Eliminate remaining compact-verify D2H syncs and refactor replay metadata logic
+- [#55169](https://github.com/sgl-project/sglang/issues/55169) [Tracking] Remove sglang-mm: one Rust image library, dynamo-multimodal
 - [#55113](https://github.com/sgl-project/sglang/issues/55113) [Bug] minimax-m3 tool parser: Optional[int] arguments come back as strings, and non-streaming strips trailing newlines from string values
 - [#55108](https://github.com/sgl-project/sglang/issues/55108) [Feature] Serve Amazon Ergo on Hopper (SM90) via W4AFP8 (INT4 experts + FP8 activations)
 - [#55090](https://github.com/sgl-project/sglang/issues/55090) [Bug] Llama 3.2 tool-call parser drops the first character of trailing text
 - [#55055](https://github.com/sgl-project/sglang/issues/55055) [RFC] Share the API server and make routing policies optional
-- [#55056](https://github.com/sgl-project/sglang/issues/55056) [Bug] Main server process initializes CUDA at import, so idle GPUs stay at boost clocks and CUDA_DISABLE_PERF_BOOST can't be set by a flag
-- [#55023](https://github.com/sgl-project/sglang/issues/55023) [Bug] sgl-router rejects thinking.display="updates" from Claude Code with HTTP 400
-- [#54979](https://github.com/sgl-project/sglang/issues/54979) [CI] [AMD] Runner maintenance switch for PR Test (AMD)
-- [#54972](https://github.com/sgl-project/sglang/issues/54972) [Bug] DeepSeek-V4 HiSparse rejects valid decode page allocations when C4 is full
-- [#54928](https://github.com/sgl-project/sglang/issues/54928) [Bug][NPU] logprob_processor selects CUDA-only paths on Ascend because Tensor.is_cuda is aliased to NPU
-- [#54926](https://github.com/sgl-project/sglang/issues/54926) [Bug] Streaming with stop_regex emits part of the stop sequence before the match completes
-- [#54904](https://github.com/sgl-project/sglang/issues/54904) PyTorch sampler: use the `torch.topk(max_top_k)` shortcut when capturing the sampling mask
-- [#54900](https://github.com/sgl-project/sglang/issues/54900) [Bug] Xing4_0 drops JSON tool calls when argument text contains <param_key>
-- [#54860](https://github.com/sgl-project/sglang/issues/54860) [Bug] --dtype float32 fails at startup on B200: rmsnorm / qknorm kernels have no float32 path
-- [#54857](https://github.com/sgl-project/sglang/issues/54857) [Bug] Triton attention on MLA models OOMs at startup on B200 (attn_logits sized by 256 KV splits x max_running_requests)
-- [#54855](https://github.com/sgl-project/sglang/issues/54855) [Bug] EAGLE/NEXTN with omitted `--speculative-eagle-topk` crashes: `'>' not supported between instances of 'NoneType' and 'int'`
-- [#54852](https://github.com/sgl-project/sglang/issues/54852) [Bug] Invalid `--log-level` raises `AttributeError: module 'logging' has no attribute ...` instead of a validation error
-- [#54850](https://github.com/sgl-project/sglang/issues/54850) [Bug] `--encoder-only` on a multimodal model crashes with `IndexError: list index out of range` while initializing the Triton KV pool
-- [#54824](https://github.com/sgl-project/sglang/issues/54824) [Bug] gpt-oss with --speculative-algorithm NGRAM is rejected at startup on B200
-- [#54818](https://github.com/sgl-project/sglang/issues/54818) [Bug] float16 hybrid (mamba/GDN) models crash at the first prefill: conv-state pool is always bfloat16
 
 #### 🔒 Closed Issues
-- [#45816](https://github.com/sgl-project/sglang/issues/45816) [RFC] Complete migration to the shared api.v1 backend API
-- [#42369](https://github.com/sgl-project/sglang/issues/42369) [Bug][KV Cache] nvfp4 KV silently reuses the checkpoint's fp8-calibrated k/v_scale as NVFP4 global scale → deterministic long-context corruption (single-variable proof, sm_120)
-- [#41743](https://github.com/sgl-project/sglang/issues/41743) [Bug] `--enable-return-routed-experts` returns all-zero routings on the triton-kernels / flashinfer top-k paths
-- [#48232](https://github.com/sgl-project/sglang/issues/48232) [RFC] Engine-free render service for sglang-processor over gRPC (Lower/Respond), including Messages and Responses
+- [#40921](https://github.com/sgl-project/sglang/issues/40921) [Bug] trtllm_mha for both prefill and decode on H200 (SM90) is accepted in v0.5.20 and returns wrong completions (gpt-oss-120b); v0.5.17 refused it; either half alone is correct
+- [#31118](https://github.com/sgl-project/sglang/issues/31118) Fix infinite thinking loop caused by cross-chunk tag truncation in Qwen3 streaming
+- [#35582](https://github.com/sgl-project/sglang/issues/35582) Qwen-VL: literal vision marker in text is parsed as extra image when request contains an image
+- [#53341](https://github.com/sgl-project/sglang/issues/53341) [CI] Nightly Docker images not published since 2026-11-22: build runners moirai-a10-runner-0 and labubu stopped picking up jobs
+- [#53149](https://github.com/sgl-project/sglang/issues/53149) Hybrid SWA + state radix cache: windows on state-less nodes outlive prompt-end checkpoint windows, causing full prefix misses in multi-turn workloads
+- [#42144](https://github.com/sgl-project/sglang/issues/42144) [Bug] XGrammarGrammarBackend._sanitize_structural_format` skips `optional`, `star`, `plus`, `repeat`, `dispatch`, `token_dispatch` and `token_triggered_tags`, so a `null` `json_schema` inside them is rejected
+- [#53738](https://github.com/sgl-project/sglang/issues/53738) [Doc] benchmark_and_profiling.mdx documents --batch for sglang.benchmark.one_batch, but argparse rejects it as ambiguous
+- [#42361](https://github.com/sgl-project/sglang/issues/42361) [Bug] DeepSeek V4 Pro loading on Lustre takes 95 minutes despite prefetch; limiting tensor-copy workers reduces it to 3.3 minutes
 - [#55026](https://github.com/sgl-project/sglang/issues/55026) [CI] test_tree_attention.py fails on main: FlashAttentionBackend has no attribute device_capability
-- [#42367](https://github.com/sgl-project/sglang/issues/42367) [Bug] SM120: DeepSeek-V4.1-Flash decode CUDA graph capture fails with FlashInfer 0.7.0 because `_DECODE_DSV4_DISPATCH` is no longer iterable
+- [#46293](https://github.com/sgl-project/sglang/issues/46293) [Bug] minimax-m2 streaming: next invoke's parameters overwrite the current call's arguments when one delta spans </invoke>
+- [#42459](https://github.com/sgl-project/sglang/issues/42459) [Feature] Upgrade Nsight Compute bundled by the CUDA devel base image
+- [#54338](https://github.com/sgl-project/sglang/issues/54338) [Bug] diffusion: MiniMax-H3 with a LoRA fails every request at TP 1 since #52480 ('RowParallelLinearWithLoRA' object has no attribute 'tp_size')
 - [#51866](https://github.com/sgl-project/sglang/issues/51866) [Feature] muse-spark: Cap Marlin M blocks at 16 rows for small batches under EP
 - [#51865](https://github.com/sgl-project/sglang/issues/51865) [Feature] muse-spark: trtllm_mha is ~12% faster than the default fa3 on H200 (TP8/EP8, FP8 KV, DFLASH)
 - [#54592](https://github.com/sgl-project/sglang/issues/54592) [Bug] multimodal: Per-request media cache_salt (#47120) wipes KV prefix cache on every multi-turn image append (fixed by #54426)
-- [#46418](https://github.com/sgl-project/sglang/issues/46418) [Bug] JIT link fails with the pip CUDA toolkit: -L$CUDA_HOME/lib64 -lcudart doesn't match its lib/libcudart.so.13 layout
-- [#42397](https://github.com/sgl-project/sglang/issues/42397) [Bug] --speculative-token-map crashes at TP>1 (device-side assert in init_lm_head): global hot-token ids index a vocab-sharded lm_head
-- [#42373](https://github.com/sgl-project/sglang/issues/42373) [Bug] DeepSeekV31Detector streaming drops the arguments when a complete tool call arrives in one delta
-- [#42327](https://github.com/sgl-project/sglang/issues/42327) [Bug] DeepSeek V3 tool-call parser streams arguments "{}" when the closing fence and end tokens arrive in one stream event (MTP / --stream-interval > 1)
+- [#55207](https://github.com/sgl-project/sglang/issues/55207) [CI] test_serve_backends.py and Lint docs links fail on main: Qwen4-35B-A3B cookbook commands (after #55185)
 - [#53179](https://github.com/sgl-project/sglang/issues/53179) [Bug] Nemotron VL: a text prompt with several images puts every image at the first placeholder
 - [#53178](https://github.com/sgl-project/sglang/issues/53178) [Bug] Nemotron 3.5 Super VL: video frames are resized to a 224 px square instead of the checkpoint's aspect-preserving size
 - [#53177](https://github.com/sgl-project/sglang/issues/53177) [Bug] Nemotron VL: every video request returns HTTP 500 on the default GPU video decode
-- [#53597](https://github.com/sgl-project/sglang/issues/53597) [Bug] sampling: a custom_params that is not an object of scalars crashes the scheduler
 
 ### llama.cpp (`ggml-org/llama.cpp`)
 
-**Stars:** 137,160 · **Open issues:** 2,765 · **Last push:** <1h ago
+**Stars:** 137,231 · **Open issues:** 2,785 · **Last push:** <1h ago
 
-Today, the llama.cpp project released version b12969, featuring the new qwen4 model, and improved performance for the hexagon's conv2d_dw 5x5 kernels in version b12966. Additionally, several user interface enhancements were merged, including a fix for CORS origin handling in #33602 and an updated image slideshow feature in #33622. Notably, new issues surfaced, including a significant bug in checkpoint loading related to attention biases for qwen3 and related models (#33594), which could impact users' workflows. Overall, it was an active day in development, with key updates enhancing both model capabilities and user experience.
+On December 4, 2026, the llama.cpp library released version 1.1.1, introducing notable features such as support for the Qwen4-35B-A3B model, Amazon-FMR/Ergo (1.1T MoE), and enhancements including clef-omni text capabilities and a reworked decision-model batch API with background tasks in `llama-server`. Significant merged pull requests included optimizations for hexagon's CONV_2D/3D processing and improvements for the Vulkan and RPC subsystems, addressing issues like stale allocation size cache entries. A noteworthy new issue reported concerns illegal memory access with CUDA when using Qwen4-35B-A3B under certain conditions, indicating potential challenges for users migrating to this latest model.
 
 #### 🚀 New Releases
+- [v1.1.1](https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1) v1.1.1
+- [b12977](https://github.com/ggml-org/llama.cpp/releases/tag/b12977) b12977
+- [b12974](https://github.com/ggml-org/llama.cpp/releases/tag/b12974) b12974
+- [b12973](https://github.com/ggml-org/llama.cpp/releases/tag/b12973) b12973
+- [b12972](https://github.com/ggml-org/llama.cpp/releases/tag/b12972) b12972
+- [b12971](https://github.com/ggml-org/llama.cpp/releases/tag/b12971) b12971
 - [b12969](https://github.com/ggml-org/llama.cpp/releases/tag/b12969) b12969
 - [b12966](https://github.com/ggml-org/llama.cpp/releases/tag/b12966) b12966
 - [b12963](https://github.com/ggml-org/llama.cpp/releases/tag/b12963) b12963
 - [b12962](https://github.com/ggml-org/llama.cpp/releases/tag/b12962) b12962
-- [b12957](https://github.com/ggml-org/llama.cpp/releases/tag/b12957) b12957
-- [b12952](https://github.com/ggml-org/llama.cpp/releases/tag/b12952) b12952
-- [b12951](https://github.com/ggml-org/llama.cpp/releases/tag/b12951) b12951
-- [b12950](https://github.com/ggml-org/llama.cpp/releases/tag/b12950) b12950
-- [b12948](https://github.com/ggml-org/llama.cpp/releases/tag/b12948) b12948
-- [b12946](https://github.com/ggml-org/llama.cpp/releases/tag/b12946) b12946
 
 #### ✅ Merged PRs
+- [#29354](https://github.com/ggml-org/llama.cpp/pull/29354) opencl: split ggml-opencl.cpp
+- [#33608](https://github.com/ggml-org/llama.cpp/pull/33608) metal : support bf16 K/V and fix the FA kv_rows partial chunks
+- [#33463](https://github.com/ggml-org/llama.cpp/pull/33463) cuda : batch contiguous concat slices in one launch
+- [#33672](https://github.com/ggml-org/llama.cpp/pull/33672) llama.cpp : bump version to 1.1.1
+- [#33670](https://github.com/ggml-org/llama.cpp/pull/33670) sync : ggml
+- [#32989](https://github.com/ggml-org/llama.cpp/pull/32989) hexagon: CONV_2D/3D Cin chunking and cost-based tile solver
 - [#32982](https://github.com/ggml-org/llama.cpp/pull/32982) hexagon: move conv2d_dw kernels to a separate file
 - [#33221](https://github.com/ggml-org/llama.cpp/pull/33221) vulkan: add subgroup shader for pool1d
 - [#33611](https://github.com/ggml-org/llama.cpp/pull/33611) rpc : fix stale alloc_size cache entry reused for larger src tensor
@@ -1096,21 +1261,24 @@ Today, the llama.cpp project released version b12969, featuring the new qwen4 mo
 - [#31022](https://github.com/ggml-org/llama.cpp/pull/31022) vulkan: hoist K-quant dequant in mul_mat_vecq
 - [#25584](https://github.com/ggml-org/llama.cpp/pull/25584) ggml : fix view init skipped after buft max_size split
 - [#33598](https://github.com/ggml-org/llama.cpp/pull/33598) ui: name the MCP server of each tool in /tools, and let MCP servers' icons load
-- [#33600](https://github.com/ggml-org/llama.cpp/pull/33600) CUDA: add internal ops
-- [#33599](https://github.com/ggml-org/llama.cpp/pull/33599) ui: lighten the secondary badge in light mode
-- [#33587](https://github.com/ggml-org/llama.cpp/pull/33587) tests: fix test-jinja build on Windows with MSVC
-- [#33389](https://github.com/ggml-org/llama.cpp/pull/33389) cuda : add flat 1D kernel for small-ne0 non-contiguous CONCAT
-- [#33507](https://github.com/ggml-org/llama.cpp/pull/33507) CUDA: vectorize Inkling 2 depth_mix with float4
-- [#33495](https://github.com/ggml-org/llama.cpp/pull/33495) deepseek41 : cut the indexer candidate mask memory
-- [#33534](https://github.com/ggml-org/llama.cpp/pull/33534) metal : remove the quantized FA kernels for head sizes that are not multiples of 32
-- [#33000](https://github.com/ggml-org/llama.cpp/pull/33000) ggml : add internal ops
 
 #### 🐛 New Issues
-- [#33580](https://github.com/ggml-org/llama.cpp/issues/33580) Misc. bug: ggml-hrx: deadlock in cleanup path on Windows (affects all binaries) `bug-unconfirmed` 💬2
-- [#33594](https://github.com/ggml-org/llama.cpp/issues/33594) Eval bug: attention_bias=true checkpoints fail to load for qwen3, qwen3moe, olmo2, arcee, smollm3 and command-r (attn_output.bias is not created) 💬2
-- [#33631](https://github.com/ggml-org/llama.cpp/issues/33631) Feature Request: show input-layer weights (token_embd, per_layer_token_embd) apart in the memory breakdown 💬1
-- [#33593](https://github.com/ggml-org/llama.cpp/issues/33593) Eval bug: Qwen2-MoE checkpoints with tied embeddings fail to load (output.weight not found), and mlp_only_layers fails to convert 💬1
-- [#33568](https://github.com/ggml-org/llama.cpp/issues/33568) Misc. bug: memory breakdown for --split-mode tensor is reported on "Meta()" instead of per GPU `bug-unconfirmed` 💬1
+- [#33673](https://github.com/ggml-org/llama.cpp/issues/33673) Misc. bug: CUDA illegal memory access with draft-mtp depth >= 2 on Qwen4-35B-A3B (qwen4exp), MTP replay path 💬3
+- [#33631](https://github.com/ggml-org/llama.cpp/issues/33631) Feature Request: show input-layer weights (token_embd, per_layer_token_embd) apart in the memory breakdown 💬2
+- [#33662](https://github.com/ggml-org/llama.cpp/issues/33662) Eval bug: fit-params does not accommodate lazy-mode off for UMA devices `bug-unconfirmed` 💬1
+- [#33663](https://github.com/ggml-org/llama.cpp/issues/33663) Misc. bug: convert_hf_to_gguf.py: EXAONE 3.x GGUF fails to load (missing attention.layer_norm_rms_epsilon) `bug-unconfirmed`
+- [#33680](https://github.com/ggml-org/llama.cpp/issues/33680) Eval bug: CUDA: VMM pool aborts on transient CUDA_ERROR_NOT_READY from cuMemSetAccess `bug-unconfirmed`
+- [#33681](https://github.com/ggml-org/llama.cpp/issues/33681) Eval bug: CUDA: VMM pool aborts on transient CUDA_ERROR_NOT_READY from cuMemSetAccess `bug-unconfirmed`
+- [#33675](https://github.com/ggml-org/llama.cpp/issues/33675) Misc. bug: load_model pushing an event with legacy progress payload when mmproj_model file starts loading `bug-unconfirmed`
+- [#33666](https://github.com/ggml-org/llama.cpp/issues/33666) Feature Request: llama-batched-bench: mixed step test (decode tokens + prompt chunk in same batch) `enhancement`
+- [#33667](https://github.com/ggml-org/llama.cpp/issues/33667) Eval bug: Inkling 2 Mini ignores tool_choice "required" (loops until max_tokens) and returns empty content with tool_choice "none" `bug-unconfirmed`
+- [#33661](https://github.com/ggml-org/llama.cpp/issues/33661) Misc. bug: convert_hf_to_gguf.py: EXAONE 3.x GGUF fails to load (missing attention.layer_norm_rms_epsilon) `bug-unconfirmed`
+- [#33660](https://github.com/ggml-org/llama.cpp/issues/33660) Feature Request: load only a range of layers of a model
+- [#33655](https://github.com/ggml-org/llama.cpp/issues/33655) ggml-cpu AMX: buffer freed with free() but allocated with ggml_aligned_malloc (heap corruption on Windows)
+- [#33654](https://github.com/ggml-org/llama.cpp/issues/33654) Eval bug: llama4 ignores no_rope_layers and attention_chunk_size; Llama-Guard-4-12B runs 12 of 48 layers without RoPE
+- [#33649](https://github.com/ggml-org/llama.cpp/issues/33649) Eval bug: ERNIE-4.5-MoE ignores moe_norm_min (router weight normalization)
+- [#33648](https://github.com/ggml-org/llama.cpp/issues/33648) Eval bug: convert_hf_to_gguf.py fails on openai-community/gpt2 and on StableLM with qk_layernorm (both since #18866)
+- [#33643](https://github.com/ggml-org/llama.cpp/issues/33643) Misc. bug: control vectors are silently ignored on hy_v4 and hy_v4_flash `bug-unconfirmed`
 - [#33637](https://github.com/ggml-org/llama.cpp/issues/33637) Eval bug: HIP tensor split deadlocks in internal AllReduce copy-engine path during long prefill (2x RX 6900 XT, gfx1030)
 - [#33635](https://github.com/ggml-org/llama.cpp/issues/33635) Misc. bug: CUDA: flash attention over K/V rows (#29510) is disabled on Volta, so --kv-unified keeps the multi-sequence penalty `bug-unconfirmed`
 - [#33634](https://github.com/ggml-org/llama.cpp/issues/33634) Misc. bug: SYCL LIGHTNING_INDEXER returns NaN/inf for q4_0/q4_1/q5_1 K with one oneAPI image only `bug-unconfirmed`
@@ -1119,85 +1287,124 @@ Today, the llama.cpp project released version b12969, featuring the new qwen4 mo
 - [#33630](https://github.com/ggml-org/llama.cpp/issues/33630) Metal: run every kernel at any SIMD-group width (Intel 8/16/32, AMD 64) through a virtual 32-lane simdgroup
 - [#33627](https://github.com/ggml-org/llama.cpp/issues/33627) Misc. bug: [UI] Conversation navigation shortcuts conflict with standard macOS text editing shortcuts `bug-unconfirmed`
 - [#33625](https://github.com/ggml-org/llama.cpp/issues/33625) Vulkan: pp regression on Radeon 780M (RDNA3 iGPU, RADV) since #32528
-- [#33574](https://github.com/ggml-org/llama.cpp/issues/33574) Misc. bug: gguf_convert_endian.py rejects F64 and integer tensors `bug-unconfirmed`
 - [#33623](https://github.com/ggml-org/llama.cpp/issues/33623) Feature Request: gguf-new-metadata: set or add any scalar metadata key
 - [#33616](https://github.com/ggml-org/llama.cpp/issues/33616) Eval bug: Ergo + draft-dspark on Metal: missing t_layer_inp, FP16 overflow NaN in prefill and in draft flash attention
-- [#33605](https://github.com/ggml-org/llama.cpp/issues/33605) Compile bug: XTheadVector build fails as the incorrect macro is checked in ggml-cpu in vec.cpp `bug-unconfirmed`
-- [#33603](https://github.com/ggml-org/llama.cpp/issues/33603) Misc. bug: HIP ~19% prompt-processing regression on gfx1151 (Strix Halo) since #31617 `bug-unconfirmed`
-- [#33601](https://github.com/ggml-org/llama.cpp/issues/33601) cuda/cpu/vulkan: `wrap_around` in `ggml_pad_ext_circular` (`pad.cu`, `ops.cpp`, `pad.comp`) produces negative indices and out-of-bounds global reads when `lp > ne` `bug-unconfirmed`
-- [#33597](https://github.com/ggml-org/llama.cpp/issues/33597) Eval bug: most text graphs ignore the activation in config.json (hidden_act / hidden_activation); e.g. DanTagGen (Llama + mish) runs with SiLU
-- [#33596](https://github.com/ggml-org/llama.cpp/issues/33596) Feature Request: Add Support for Granite Docling V2 2B in llama.cpp `enhancement`
-- [#33590](https://github.com/ggml-org/llama.cpp/issues/33590) Eval bug: : google/cellgemma-e4b, outputs only <ctrl32> `bug-unconfirmed`
-- [#33592](https://github.com/ggml-org/llama.cpp/issues/33592) Eval bug: HF-format GLM-4 conversion (GlmForCausalLM) ignores rms_norm_eps and max_position_embeddings
-- [#33577](https://github.com/ggml-org/llama.cpp/issues/33577) ERNIE 5.5: converter layout mismatch with the official Preview checkpoint; working dspark draft path + supersede offer `bug-unconfirmed`
-- [#33573](https://github.com/ggml-org/llama.cpp/issues/33573) Eval bug: hy_v4_flash vision MLP uses tanh GELU, transformers and vLLM use exact GELU
-- [#33572](https://github.com/ggml-org/llama.cpp/issues/33572) Eval bug: GGML_ASSERT(src_ss[0].axis != GGML_BACKEND_SPLIT_AXIS_0) failed; SIGABRT with -sm tensor (gemma-4-12B-it-qat) `bug-unconfirmed`
 
 #### 🔒 Closed Issues
-- [#26116](https://github.com/ggml-org/llama.cpp/issues/26116) allow `llama serve -hf` to use llama-server in router mode
-- [#29798](https://github.com/ggml-org/llama.cpp/issues/29798) Eval bug: OpenCL set_tensor drops writes to q8_0 views, so restoring a sequence state with a q8_0 KV cache yields an empty cache
-- [#30799](https://github.com/ggml-org/llama.cpp/issues/30799) Eval bug: serve slow down after 1st request vulkan multigpu moe
+- [#30794](https://github.com/ggml-org/llama.cpp/issues/30794) RPC: DeepSeek V4 output degenerates to a repeated token with two RPC workers after a long prompt, and the slot stays corrupted
+- [#28814](https://github.com/ggml-org/llama.cpp/issues/28814) Compile bug: Linker error for bin/ggml-rpc-server, LLVM 23 and HIP
+- [#28230](https://github.com/ggml-org/llama.cpp/issues/28230) Eval bug: mtmd_helper_bitmap_init_from_buf: failed to decode webp buffer
+- [#30759](https://github.com/ggml-org/llama.cpp/issues/30759) Eval bug: Gemma 4 thinking control not working via OpenAI API
 - [#32603](https://github.com/ggml-org/llama.cpp/issues/32603) Feature Request: Vulkan support for K/V rows in FLASH_ATTN_EXT
-- [#29078](https://github.com/ggml-org/llama.cpp/issues/29078) convert_hf_to_gguf.py: very large models need either the full model in RAM or 2x its size on disk (streaming two-pass mode?)
-- [#29371](https://github.com/ggml-org/llama.cpp/issues/29371) CUDA flash attention inefficiency in quantized KV cache handling, worsening with context length
-- [#30240](https://github.com/ggml-org/llama.cpp/issues/30240) Misc. bug: Vulkan: MUL_MAT_ID small tile hangs Intel Arc A770 (DG2) at small batch sizes → VK_ERROR_DEVICE_LOST
+- [#28676](https://github.com/ggml-org/llama.cpp/issues/28676) Eval bug: HIP/ROCm multi-GPU on Windows 11 produces silently corrupted output (fluent gibberish) with gfx1100 + gfx1201 -- single-GPU HIP and dual-GPU Linux HIP are correct
+- [#29880](https://github.com/ggml-org/llama.cpp/issues/29880) Eval bug: llama-bench - state_read_data: incompatible V transposition, failed to restore kv cache
+- [#30258](https://github.com/ggml-org/llama.cpp/issues/30258) Misc. bug: Smart App Control blocks DLLs in official Windows Vulkan bundles (b11429 / b11535)
+- [#30675](https://github.com/ggml-org/llama.cpp/issues/30675) Misc. bug: llama-server: a request can hang for tens of seconds with more keep-alive connections than --threads-http
+- [#30841](https://github.com/ggml-org/llama.cpp/issues/30841) Misc. bug: Vulkan GPU device ordering affects PP performance
+- [#30888](https://github.com/ggml-org/llama.cpp/issues/30888) Vulkan (AMD, Windows, no ReBAR): DEVICE_LOCAL|HOST_VISIBLE buffers are backed by system memory and exhaust the WDDM shared budget -> vkQueueSubmit returns ErrorOutOfDeviceMemory
 - [#33325](https://github.com/ggml-org/llama.cpp/issues/33325) Eval bug: Vulkan: `GGML_ASSERT(tensors[i]->data != NULL && "tensor not allocated")` in `server_slot::prompt_save` on Vulkan when a second request reuses the cached slot (CPU backend works)
-- [#33304](https://github.com/ggml-org/llama.cpp/issues/33304) ggml-cpu: AMX extra buffer aborts Clef GET_ROWS during graph scheduling
-- [#30075](https://github.com/ggml-org/llama.cpp/issues/30075) Eval bug: --split-mode tensor output degenerates into repeated garbage tokens after 2-3 requests (meta backend, 2x Tesla P100)
-- [#30624](https://github.com/ggml-org/llama.cpp/issues/30624) Eval bug: GGML_SYCL_SPARSE_FA set to 1 causes corrupt token output at long contexts on Windows SYCL + Arc B70 Pro
-- [#30638](https://github.com/ggml-org/llama.cpp/issues/30638) [Regression]: draft-mtp decode ~10-13% slower on master vs a02c7f58c (RADV, RDNA3) — verify-step slowdown + cache-reuse-dependent acceptance instability
-- [#30790](https://github.com/ggml-org/llama.cpp/issues/30790) Feature Request: native q8_0 KV in the CUDA flash-attention TILE kernel (bs=1 decode)
-- [#28841](https://github.com/ggml-org/llama.cpp/issues/28841) Feature Request: skip redundant recurrent-state gather when n_rs == 1 && n_seqs == 1
-- [#30786](https://github.com/ggml-org/llama.cpp/issues/30786) Misc. bug: Incorrect affected and patched versions in security advisories
-- [#30822](https://github.com/ggml-org/llama.cpp/issues/30822) Feature Request: Add i18n / multi-language support to Web UI for Chinese and other languages
-- [#30834](https://github.com/ggml-org/llama.cpp/issues/30834) Misc. bug: llama-server: Unbounded from_json recursion causes SIGSEGV
-- [#30844](https://github.com/ggml-org/llama.cpp/issues/30844) tq2
+- [#30896](https://github.com/ggml-org/llama.cpp/issues/30896) Eval bug: Laguna repeats <assistant> on Metal for ubatches >= 32 tokens (ffn_moe_down input exceeds F16 range)
+- [#33663](https://github.com/ggml-org/llama.cpp/issues/33663) Misc. bug: convert_hf_to_gguf.py: EXAONE 3.x GGUF fails to load (missing attention.layer_norm_rms_epsilon)
+- [#33680](https://github.com/ggml-org/llama.cpp/issues/33680) Eval bug: CUDA: VMM pool aborts on transient CUDA_ERROR_NOT_READY from cuMemSetAccess
 - [#33574](https://github.com/ggml-org/llama.cpp/issues/33574) Misc. bug: gguf_convert_endian.py rejects F64 and integer tensors
 - [#33547](https://github.com/ggml-org/llama.cpp/issues/33547) Misc. bug: gguf-set-metadata cannot set a bool field to false
 
 ### Ollama (`ollama/ollama`)
 
-**Stars:** 189,012 · **Open issues:** 4,930 · **Last push:** <1h ago
+**Stars:** 189,077 · **Open issues:** 4,940 · **Last push:** 1h ago
 
-On December 4, 2026, Ollama did not release any new versions, but several important features and fixes were merged into the codebase. Notably, PR #20133 introduced logging for failed thinking processes, while PR #20131 added molmo3 grounding support, enhancing the overall functionality of the platform. Additionally, PR #20015 streamlined the macOS menu by removing Claude and ChatGPT switches, likely improving user experience. Among the new issues reported, #20134 highlighted concerns around making YaRN optional for qwen3.5 and the need to download older model revisions, indicating ongoing discussions about user flexibility and model management.
+On December 4, 2026, Ollama released version 0.40.21, which included a significant version bump of llama.cpp to b12973 and added support for the sm120 CUDA WOA preset. Key merged features comprised enhancements for the new model and the addition of support for molmo3 grounding in the server architecture. Additionally, documentation updates clarified the licenses field in the show API, enhancing transparency for users. Notably, the new issue #20134 raised concerns about making YaRN optional on qwen3.5, suggesting the need for flexibility in user configurations. Overall, while the day's developments were mostly incremental, the advancements in model support and configuration options are noteworthy.
+
+#### 🚀 New Releases
+- [v0.40.21](https://github.com/ollama/ollama/releases/tag/v0.40.21) v0.40.21
 
 #### ✅ Merged PRs
+- [#20145](https://github.com/ollama/ollama/pull/20145) llama.cpp: version bump b12973
+- [#20144](https://github.com/ollama/ollama/pull/20144) New model
+- [#20138](https://github.com/ollama/ollama/pull/20138) build: add sm120 to cuda woa preset
+- [#20125](https://github.com/ollama/ollama/pull/20125) docs: document licenses field in show api
 - [#20133](https://github.com/ollama/ollama/pull/20133) int: log thinking on failure
 - [#20131](https://github.com/ollama/ollama/pull/20131) server: add molmo3 grounding support
 - [#17058](https://github.com/ollama/ollama/pull/17058) launch: pass fixed local context to Claude Code
 - [#20126](https://github.com/ollama/ollama/pull/20126) Add molmo3 model to MLX
-- [#20106](https://github.com/ollama/ollama/pull/20106) ux: show multiple licenses
-- [#20015](https://github.com/ollama/ollama/pull/20015) app: remove Claude and ChatGPT switches from the macOS menu bar
-- [#20046](https://github.com/ollama/ollama/pull/20046) model/parsers: return an error for Gemma 4 tool calls that fail to parse
-- [#20105](https://github.com/ollama/ollama/pull/20105) openai: emit SSE errors when completion streams fail
 
 #### 🐛 New Issues
-- [#20134](https://github.com/ollama/ollama/issues/20134) Make YaRN optional on qwen3.5 / Download older model revisions `feature request` 💬2
-- [#20119](https://github.com/ollama/ollama/issues/20119) macOS update not working `bug` 💬2
-- [#20114](https://github.com/ollama/ollama/issues/20114) Default --fit free-VRAM target (1024 MiB) puts layers on the CPU on 4 GB GPUs even when the model fits (1.6× slower) 💬2
+- [#20134](https://github.com/ollama/ollama/issues/20134) Make YaRN optional on qwen3.5 / Download older model revisions `feature request` 💬4
+- [#20161](https://github.com/ollama/ollama/issues/20161) Ollama Cloud: intermittent prompt cache drops with concurrent sessions `bug` 💬2
+- [#20141](https://github.com/ollama/ollama/issues/20141) Qwen2.5-Coder 7B warm-up crashes with bundled CUDA 13 but passes with CUDA 12.8 on RTX 3080 Ti Laptop (WSL2, Ollama 0.40.19) `bug` 💬1
+- [#20164](https://github.com/ollama/ollama/issues/20164) Add OMega (omega-harness) to `ollama launch` `feature request`
+- [#20154](https://github.com/ollama/ollama/issues/20154) ollama ps under-reports CPU memory when llama-server logs several CPU_Mapped buffers
+- [#20153](https://github.com/ollama/ollama/issues/20153) Runner heap grows without bound under short text-only /api/chat requests (qwen3.5:2b with mmproj, macOS, 0.40.19)
 - [#20130](https://github.com/ollama/ollama/issues/20130) MLX runner stopped by the scheduler never exits; untracked process holds 99–145 GB until macOS kills it (0.40.19)
 - [#20129](https://github.com/ollama/ollama/issues/20129) embeddinggemma fails to load on 0.40.19: wrong number of tensors; expected 316, got 314
 - [#20121](https://github.com/ollama/ollama/issues/20121) `ollama launch chatgpt` leaves openai_base_url in ~/.codex/config.toml permanently; Codex app hangs on "Reconnecting… waiting for network" whenever Ollama is not running
 
 #### 🔒 Closed Issues
-- [#16890](https://github.com/ollama/ollama/issues/16890) ollama-cloud /api/chat rejects num_predict > 65536 for deepseek-v4-pro despite published 384K output / 1M context specs
-- [#19833](https://github.com/ollama/ollama/issues/19833) the model (qwen3.8:27b-mtp_q8)uses 127g vram instead of 51g before
+- [#3839](https://github.com/ollama/ollama/issues/3839) Feature Request: Detect Truncation Due to Exceeding Context Size
+- [#20134](https://github.com/ollama/ollama/issues/20134) Make YaRN optional on qwen3.5 / Download older model revisions
+- [#5977](https://github.com/ollama/ollama/issues/5977) After changing settings with set, model crashes (sometimes 2/3 of time out of 3 sets of set commands)
+- [#3534](https://github.com/ollama/ollama/issues/3534) When I ask a longer question, the output is arbitrary
+- [#14964](https://github.com/ollama/ollama/issues/14964) Add capabilities field to /api/tags response
+- [#18683](https://github.com/ollama/ollama/issues/18683) [CRITICAL BUG][Billing] Accounts stuck in automated Stripe loop with unresponsive support
 - [#20119](https://github.com/ollama/ollama/issues/20119) macOS update not working
-- [#19517](https://github.com/ollama/ollama/issues/19517) ollama-cloud: deepseek-v4-pro rejects max_tokens > 65536 despite model's ~384k output capability
-- [#19800](https://github.com/ollama/ollama/issues/19800) Ollama wont run on alpine linux
-- [#19782](https://github.com/ollama/ollama/issues/19782) Windows: /api/embed returns 400 because the runner POST /tokenize to 127.0.0.1:<high-port> is actively refused (connectex)
-- [#19921](https://github.com/ollama/ollama/issues/19921) CUDA_VISIBLE_DEVICES set on dual-GPU host (RTX 4090 + RTX 5090): 5090 is discovered, then filtered as "didn't fully initialize" -> CPU-only inference (0.40.18)
+- [#13152](https://github.com/ollama/ollama/issues/13152) GPT-OSS: 120B doesnt share between CPU/GPU @ CTX over 8192
+- [#10781](https://github.com/ollama/ollama/issues/10781) AMD GPU not being detected in docker ROCm windows 11 RX 7800 XT
+- [#9329](https://github.com/ollama/ollama/issues/9329) MultiModality [500] Internal Server Error - {"error":"POST predict: Post \"http://127.0.0.1:54956/completion\": EOF"}
+- [#19895](https://github.com/ollama/ollama/issues/19895) subscription roken
+- [#20154](https://github.com/ollama/ollama/issues/20154) ollama ps under-reports CPU memory when llama-server logs several CPU_Mapped buffers
 
 ### LiteLLM (`BerriAI/litellm`)
 
-**Stars:** 64,436 · **Open issues:** 5,832 · **Last push:** <1h ago
+**Stars:** 64,478 · **Open issues:** 5,888 · **Last push:** <1h ago
 
-Today, LiteLLM released version 1.108.24, marking its latest Long Term Support (LTS) update. Key merged changes include improvements to the proxy and cost mapping, notably soft budget alerts for tags and model access groups (PR #56063) and the addition of new rows for the Fal FLUX 3.1 Image (PR #56080). Multiple critical fixes were also implemented, such as addressing error responses from vertex AI (PR #56093) and ensuring that the cost-map reflects updated Azure AI rates (PR #56064). Among the new issues, a significant bug (#55999) was raised regarding vertex_ai's deepseek-v4.1-flash model, which is reportedly causing 400 errors due to incorrect max_output_tokens settings.
+Today, LiteLLM released versions v1.114.0-dev.1 and v1.108.24 (LTS), with the latter intended to point users to the latest long-term support updates. Key changes in the merged pull requests included the addition of Lyceum as an OpenAI-compatible provider and a fix that enables custom-priced video generation, enhancing both feature set and usability. Notably, bugs related to JWT requests and cost mapping have been reported, including a critical issue in which concurrent requests for new teams fail with a 401 error. This combination of new features and emerging issues reflects ongoing improvement and user engagement in the LiteLLM ecosystem.
 
 #### 🚀 New Releases
+- [v1.114.0-dev.1](https://github.com/BerriAI/litellm/releases/tag/v1.114.0-dev.1) v1.114.0-dev.1
 - [v1.108.24](https://github.com/BerriAI/litellm/releases/tag/v1.108.24) 1.108.24 (LTS)
 
 #### ✅ Merged PRs
+- [#56253](https://github.com/BerriAI/litellm/pull/56253) fix(videos): bill video generation at the custom price set in litellm_params
+- [#54831](https://github.com/BerriAI/litellm/pull/54831) feat(mcp): carry named credentials on the server model
+- [#53674](https://github.com/BerriAI/litellm/pull/53674) feat(mcp): read profile grants from the admitted caller
+- [#56233](https://github.com/BerriAI/litellm/pull/56233) feat(gateway): serve /v1/messages under encrypted_content_affinity
+- [#55796](https://github.com/BerriAI/litellm/pull/55796) feat(providers): add Lyceum as an OpenAI-compatible provider
+- [#56196](https://github.com/BerriAI/litellm/pull/56196) fix(github-copilot)!: backport sending the GitHub token directly instead of exchanging it to lts/1.108.x
+- [#56199](https://github.com/BerriAI/litellm/pull/56199) fix(cost-map): set Baseten GLM-5.4 cached input price to $0.18 per 1M
+- [#55716](https://github.com/BerriAI/litellm/pull/55716) fix(otel): honor message redaction and the mask flags on Langfuse OTel v2 observations
+- [#56107](https://github.com/BerriAI/litellm/pull/56107) feat(ui): show gateway Wrapped recap to proxy admins after upgrade
+- [#56137](https://github.com/BerriAI/litellm/pull/56137) refactor(agents): rename _forget_bindings to _evict_cached_bindings
+- [#55868](https://github.com/BerriAI/litellm/pull/55868) fix(otel): honour OTEL_METRIC_EXPORT_INTERVAL for the OTel metric readers
+- [#56113](https://github.com/BerriAI/litellm/pull/56113) fix(alerts): route budget refusals through shared policies
+- [#56181](https://github.com/BerriAI/litellm/pull/56181) fix(github_copilot): backport GHE.com host and custom GitHub client ID for per-user connections to lts/1.108.x (#47610, #50116)
+- [#56165](https://github.com/BerriAI/litellm/pull/56165) ci: cap outside contributor PRs at 20 changed files
+- [#56146](https://github.com/BerriAI/litellm/pull/56146) fix(responses): refuse by-id response calls for Azure AI Claude with a clear not supported error
+- [#56078](https://github.com/BerriAI/litellm/pull/56078) fix(cost-map): add Databricks priority rates for 13 open rows, the Grok promotional price and long context rates, and the databricks-claude-sonnet-4-5 retirement date
+- [#56130](https://github.com/BerriAI/litellm/pull/56130) ci: remove the issue classifier and duplicate issue check workflows
+- [#56158](https://github.com/BerriAI/litellm/pull/56158) fix(cost-map): point gpt-sol-latest and gpt-astra-latest at GPT-6.2
+- [#56135](https://github.com/BerriAI/litellm/pull/56135) test(integration): stop the batch poller from consuming scripted Bedrock job statuses
+- [#56141](https://github.com/BerriAI/litellm/pull/56141) test(integration): stop the slow-input health check from failing the stream partition test on busy runners
+- [#56139](https://github.com/BerriAI/litellm/pull/56139) test(integration): keep a background retry loop from spanning provider recovery in the batch output refresh test
+- [#56117](https://github.com/BerriAI/litellm/pull/56117) fix(logging): account for every code interpreter model round
+- [#56075](https://github.com/BerriAI/litellm/pull/56075) fix(proxy): copy a shared budget row when a project edits its budget limits
+- [#56142](https://github.com/BerriAI/litellm/pull/56142) chore: bump versions on main
+- [#56091](https://github.com/BerriAI/litellm/pull/56091) feat(cost-map): add 43 more fal 3D endpoints priced from fal's billable units header
+- [#54171](https://github.com/BerriAI/litellm/pull/54171) fix(router): count least-busy calls under the deployment's group and free rejected pass-through calls
+- [#55450](https://github.com/BerriAI/litellm/pull/55450) feat(router): count billed failures against router-core token limits
+- [#53604](https://github.com/BerriAI/litellm/pull/53604) refactor(agents): scope cached bindings to their identity provider
+- [#56082](https://github.com/BerriAI/litellm/pull/56082) build(docker): refresh the Wolfi base image for OpenSSL 4.0.4
+- [#55855](https://github.com/BerriAI/litellm/pull/55855) fix(images): accept native b64_json on Gemini image edits, Bedrock and Azure AI FLUX image generation
+- [#56129](https://github.com/BerriAI/litellm/pull/56129) fix(wandb): set DeepSeek V4.1-Flash output price to $0.59 per 1M
+- [#56123](https://github.com/BerriAI/litellm/pull/56123) test(cost): expect whitespace-inclusive speech cost on the tts-next cost tracking cases
+- [#56115](https://github.com/BerriAI/litellm/pull/56115) fix(deepinfra): bill token-priced rerank deployments for input tokens
+- [#55339](https://github.com/BerriAI/litellm/pull/55339) fix(rate-limits): charge and enforce the team PTU share on Responses WebSocket turns
+- [#56055](https://github.com/BerriAI/litellm/pull/56055) fix(proxy): retain model attribution in spend logs without router metadata
+- [#55401](https://github.com/BerriAI/litellm/pull/55401) test(e2e): add three-turn prompt cache growth tests for GPT models on OpenAI, Azure and Bedrock
+- [#55668](https://github.com/BerriAI/litellm/pull/55668) refactor(rust): share warn-once key tracking as FirstSeen in core-utils
+- [#56110](https://github.com/BerriAI/litellm/pull/56110) fix(cost): set the SDK stream wrapper's response_cost once the stream ends (lts/1.108.x)
+- [#55723](https://github.com/BerriAI/litellm/pull/55723) fix(cost): set the SDK stream wrapper's response_cost once the stream ends
+- [#56090](https://github.com/BerriAI/litellm/pull/56090) fix(proxy): include the interaction cost in completed status responses
+- [#56031](https://github.com/BerriAI/litellm/pull/56031) fix(proxy): preserve local TPM errors for dictionary fallbacks
 - [#56098](https://github.com/BerriAI/litellm/pull/56098) fix(cost-map): move five azure_ai deprecation dates to the latest Azure date
 - [#56093](https://github.com/BerriAI/litellm/pull/56093) fix(vertex_ai): return the provider's error when a MaaS model answers HTTP 200 with an error body
 - [#56049](https://github.com/BerriAI/litellm/pull/56049) fix(pass-through): only send interaction poll credentials to the provider's own host
@@ -1219,143 +1426,166 @@ Today, LiteLLM released version 1.108.24, marking its latest Long Term Support (
 - [#56086](https://github.com/BerriAI/litellm/pull/56086) fix(ollama_chat): split a replayed tool call whose arguments glue JSON objects (lts/1.108.x)
 - [#55348](https://github.com/BerriAI/litellm/pull/55348) fix(responses): forward caller fields named like bridge keywords instead of answering 500
 - [#55781](https://github.com/BerriAI/litellm/pull/55781) fix(ollama_chat): split a replayed tool call whose arguments glue JSON objects
-- [#55888](https://github.com/BerriAI/litellm/pull/55888) feat(fal_ai): price Tripo, Meshy and Hunyuan 3D models from fal's billable units header
-- [#56079](https://github.com/BerriAI/litellm/pull/56079) fix(cost-map): add github_copilot/mai-code-1.1-flash deprecation date 2026-12-18
-- [#56081](https://github.com/BerriAI/litellm/pull/56081) fix(cost-map): drop the footnote digit from the azure_ai Cohere command-a successor_model
-- [#56072](https://github.com/BerriAI/litellm/pull/56072) test(integration): expect the regular gpt-5.6-sol price on the Bedrock Mantle Responses body
-- [#56071](https://github.com/BerriAI/litellm/pull/56071) test(integration): compare usage.speed again in the native and bridged Responses contract
-- [#51238](https://github.com/BerriAI/litellm/pull/51238) feat(agents): add workload_principal_id column to LiteLLM_AgentIdentity
-- [#56057](https://github.com/BerriAI/litellm/pull/56057) fix(accounting): apply retried spend deliveries in batches
-- [#56076](https://github.com/BerriAI/litellm/pull/56076) test(management): expect a permitted member's bulk update of another member's key to be refused per key
-- [#56048](https://github.com/BerriAI/litellm/pull/56048) fix(responses): forward reasoning.effort for a Router deployment of a model the cost map does not list
-- [#56070](https://github.com/BerriAI/litellm/pull/56070) test(router): pin the clock in the refused image fallback rate limit tests
-- [#56058](https://github.com/BerriAI/litellm/pull/56058) fix(proxy): require an enterprise license for model_max_budget on /user/update, /user/bulk_update and /customer/new
-- [#56059](https://github.com/BerriAI/litellm/pull/56059) fix(reset-budget): skip a scheduled reset when the budget changed after it was read
-- [#56068](https://github.com/BerriAI/litellm/pull/56068) docs(pr template): rename the Caveats heading, dropping "(if any)"
-- [#56056](https://github.com/BerriAI/litellm/pull/56056) fix(proxy): start without a shared prometheus directory when no temp directory is usable
-- [#53448](https://github.com/BerriAI/litellm/pull/53448) fix(agents): skip an agent row this version cannot read instead of dropping every agent
-- [#56053](https://github.com/BerriAI/litellm/pull/56053) chore: bump versions on lts/1.108.x
-- [#55871](https://github.com/BerriAI/litellm/pull/55871) fix(proxy): release the budget reservation when a client leaves an unbilled stream after output started
-- [#55884](https://github.com/BerriAI/litellm/pull/55884) fix(proxy): keep a user's budget when /user/update resends the internal_user role
-- [#55883](https://github.com/BerriAI/litellm/pull/55883) fix(proxy): fail closed when the cached spend is above the counter and nothing verified it
-- [#56047](https://github.com/BerriAI/litellm/pull/56047) fix(proxy): refuse pass-through batch create from another caller's input file
-- [#55975](https://github.com/BerriAI/litellm/pull/55975) test(integration): size the stream scope Postgres outage test timeout from the measured boot budget
-- [#54429](https://github.com/BerriAI/litellm/pull/54429) fix(rust-auth-aws): hash SigV4 payloads and canonical requests in the AWS-LC FIPS module
-- [#54422](https://github.com/BerriAI/litellm/pull/54422) fix(rust-auth): verify JWT signatures in the AWS-LC FIPS module
-- [#55907](https://github.com/BerriAI/litellm/pull/55907) fix(proxy): fall back on any Redis refusal of the cold seed script on lts/1.108.x
-- [#55516](https://github.com/BerriAI/litellm/pull/55516) fix(proxy): backport cold spend counter seeding to lts/1.108.x (#52806)
-- [#56046](https://github.com/BerriAI/litellm/pull/56046) fix(proxy): reject null values for key generation required_params
-- [#55969](https://github.com/BerriAI/litellm/pull/55969) test(integration): match the Langfuse limit sweep on the LLM span's response id
-- [#55376](https://github.com/BerriAI/litellm/pull/55376) feat(cost): switch cost map prices by date with scheduled_pricing
-- [#56042](https://github.com/BerriAI/litellm/pull/56042) fix(cost-map): lower max_output_tokens for vertex_ai deepseek-v4.1-flash maas rows
-- [#55875](https://github.com/BerriAI/litellm/pull/55875) fix(cost-map): update Azure Gov embedding limits, Azure Whisper retirement, grok-4-1-fast Data Zone and scx-ai/GLM-5.4 prices, and Mistral alias retirements
-- [#55755](https://github.com/BerriAI/litellm/pull/55755) test(cost): sync gemini cache_read usage shape and azure gpt-6-luna 12h cache write price field
-- [#56044](https://github.com/BerriAI/litellm/pull/56044) fix(batches): name the creating key's project on managed batch cost events
-- [#56015](https://github.com/BerriAI/litellm/pull/56015) fix(proxy): stop the cached master key from carrying one end user's budget to the next
-- [#55930](https://github.com/BerriAI/litellm/pull/55930) ci(e2e): install e2e-dev for record and replay and look up the bundle by name
-- [#56039](https://github.com/BerriAI/litellm/pull/56039) feat(elevenlabs): add scribe_v3_live realtime transcription (lts/1.108.x)
-- [#56019](https://github.com/BerriAI/litellm/pull/56019) feat(ui): set per-model TPM and RPM limits on keys from the create and edit forms
-- [#55963](https://github.com/BerriAI/litellm/pull/55963) test(integration): give the guardrail Postgres outage test 360 seconds
-- [#55962](https://github.com/BerriAI/litellm/pull/55962) test(integration): hold the S3 sink rejecting until the failed flush is logged
-- [#55953](https://github.com/BerriAI/litellm/pull/55953) test(integration): expect the billed usage.cost on non-streaming Responses bodies in the extensions group
-- [#55966](https://github.com/BerriAI/litellm/pull/55966) test(proxy): read router usage across the turn of a minute in the streaming disconnect drain tests
-- [#55950](https://github.com/BerriAI/litellm/pull/55950) test(caching): fix flaky open circuit breaker log test
-- [#56035](https://github.com/BerriAI/litellm/pull/56035) fix(azure): use a caller's own azure_ad_token on a deployment that has an API key
-- [#56030](https://github.com/BerriAI/litellm/pull/56030) feat(elevenlabs): add scribe_v3_live realtime transcription
-- [#56032](https://github.com/BerriAI/litellm/pull/56032) perf(batches): skip the team and project allocation read when a save raises no pooled allocation
-- [#55941](https://github.com/BerriAI/litellm/pull/55941) fix(anthropic): keep charging refusals from pass-through hosts other than Anthropic's API
-- [#55952](https://github.com/BerriAI/litellm/pull/55952) fix(proxy): add user, end user and tag spend to the cached row in one step
-- [#55938](https://github.com/BerriAI/litellm/pull/55938) fix(proxy): cap a temp-increase team member at the temp amount when the team member budget is 0 or null
-- [#56033](https://github.com/BerriAI/litellm/pull/56033) fix(cost-map): date chatgpt/gpt-5.6-sol and chatgpt/gpt-5.6-terra for the December 23, 2026 ChatGPT sign-in retirement
-- [#54476](https://github.com/BerriAI/litellm/pull/54476) fix(router): keep published rates on a deployment that only overrides service-tier prices
-- [#55596](https://github.com/BerriAI/litellm/pull/55596) fix(proxy): isolate AgentCore A2A sessions for custom-auth users
-- [#56009](https://github.com/BerriAI/litellm/pull/56009) fix(proxy): keep request headers in failure callbacks for keys rate limited before the body is read
-- [#55945](https://github.com/BerriAI/litellm/pull/55945) test(images): drop unset render settings from the image routing fixture
-- [#55924](https://github.com/BerriAI/litellm/pull/55924) test(integration): allow usage.speed in the native and bridged Responses contract
-- [#55920](https://github.com/BerriAI/litellm/pull/55920) test(integration): expect the billed usage.cost on Databricks and fallback Responses bodies
-- [#55929](https://github.com/BerriAI/litellm/pull/55929) fix(responses): keep usage.cost off chat completions served through the Responses API
-- [#55982](https://github.com/BerriAI/litellm/pull/55982) docs(agents): never commit placeholder secrets that trip secret scanners
-- [#55974](https://github.com/BerriAI/litellm/pull/55974) fix(cost-map): move Bedrock gpt-5.6-sol rows to the regular price after the promotion ended
-- [#55944](https://github.com/BerriAI/litellm/pull/55944) test(responses): expect usage.speed only on the bridged reply in the native and bridged contract check
-- [#55948](https://github.com/BerriAI/litellm/pull/55948) docs(agents): always use the Oxford comma in human-facing text
-- [#55933](https://github.com/BerriAI/litellm/pull/55933) test(responses): expect usage.cost and usage.speed on Responses translation replies
-- [#55934](https://github.com/BerriAI/litellm/pull/55934) feat(zoom_ai): backport Zoom Scribe speech-to-text to lts/1.108.x (#55420)
-- [#55885](https://github.com/BerriAI/litellm/pull/55885) feat(zoom_ai): add Zoom Scribe speech-to-text on /v1/audio/transcriptions (internal copy of #51370)
-- [#55877](https://github.com/BerriAI/litellm/pull/55877) fix(proxy): validate prefix block hashes against recorded prompt usage
 
 #### 🐛 New Issues
 - [#55999](https://github.com/BerriAI/litellm/issues/55999) [Bug]: vertex_ai deepseek-v4.1-flash(-1017)-maas cost map rows set max_output_tokens = full context window (1048576), every capped request returns 400 `bug` `llm translation` 💬2
-- [#55987](https://github.com/BerriAI/litellm/issues/55987) [Bug]: Message redaction replaces DecisionsResponse with a dict in callback `bug` 💬3
-- [#55854](https://github.com/BerriAI/litellm/issues/55854) [Bug]: Published images ship protobuf 5.29.6 (CVE-2025-4565); grpcio-status 1.71.2 and the ci-extra google-generativeai pin block the upgrade 💬3
-- [#55976](https://github.com/BerriAI/litellm/issues/55976) [Feature]: Let the proxy refuse the standalone MCP GET stream with 405 `claude code`
-- [#55919](https://github.com/BerriAI/litellm/issues/55919) [Bug]: Responses API refuses reasoning.effort once a Router registers the model `llm translation` 💬2
-- [#55899](https://github.com/BerriAI/litellm/issues/55899) [Bug]: Completed Google Interactions status responses omit usage.cost `llm translation` 💬1
-- [#56010](https://github.com/BerriAI/litellm/issues/56010) [Bug]: 1.112.0 native DB pool rejects Cloud SQL server certs (SAN ends in a dot), so every keyed request returns 503 no_db_connection 💬1
-- [#55901](https://github.com/BerriAI/litellm/issues/55901) [Bug]: A scheduled budget reset can apply after the budget configuration changes 💬1
-- [#55900](https://github.com/BerriAI/litellm/issues/55900) [Bug]: Spend logs drop known model or deployment attribution on calls without router metadata `llm translation` 💬1
-- [#55894](https://github.com/BerriAI/litellm/issues/55894) key_generation_settings.required_params is bypassed by explicitly sending team_id: null - the official dashboard sends exactly this 💬1
-- [#55984](https://github.com/BerriAI/litellm/issues/55984) [Bug]: Missing Azure AI Data Zone prices for grok-4-1-fast-reasoning (azure_ai/us/, azure_ai/eu/) `llm translation` 💬1
+- [#56241](https://github.com/BerriAI/litellm/issues/56241) [Bug]: POST /assemblyai/v2/upload with binary body returns 500 (UnicodeDecodeError in assemblyai_proxy_route) `llm translation` 💬1
 - [#56003](https://github.com/BerriAI/litellm/issues/56003) [Bug]: prompt compression leaves single-line messages untruncated, so the request stays far over the compression target 💬1
-- [#55898](https://github.com/BerriAI/litellm/issues/55898) [Bug]: Native Vertex Live transcription loses duration-based cost without usageMetadata `llm translation` 💬1
-- [#55897](https://github.com/BerriAI/litellm/issues/55897) [Bug]: Bedrock Runtime Responses cannot retrieve, cancel, or delete a stored response `llm translation` 💬1
-- [#55896](https://github.com/BerriAI/litellm/issues/55896) [Bug]: Azure MAI image edits return HTTP 400 when the client sends n=1 `llm translation` 💬1
+- [#56215](https://github.com/BerriAI/litellm/issues/56215) [Bug]: /reload/model_cost_map says success while LITELLM_LOCAL_MODEL_COST_MAP=True makes it a no-op 💬1
+- [#56174](https://github.com/BerriAI/litellm/issues/56174) [Bug]: Budget window unit test fails when the host timezone is not UTC 💬1
+- [#56170](https://github.com/BerriAI/litellm/issues/56170) [Bug]: Unit tests that write sys.executable fail when the checkout path contains a space `llm translation` 💬1
+- [#56119](https://github.com/BerriAI/litellm/issues/56119) [Bug]: streaming_end_of_stream_only guardrails rescan the whole stream on every chunk - blocks event loop `bug` `llm translation` 💬1
+- [#56010](https://github.com/BerriAI/litellm/issues/56010) [Bug]: 1.112.0 native DB pool rejects Cloud SQL server certs (SAN ends in a dot), so every keyed request returns 503 no_db_connection 💬1
+- [#56261](https://github.com/BerriAI/litellm/issues/56261) [Bug]: Concurrent first JWT requests for a new team fail with 401 under `team_id_upsert` `llm translation`
+- [#56260](https://github.com/BerriAI/litellm/issues/56260) [Bug]: Native SQLx pool sends an empty `options` startup parameter, and the Supabase pooler (Supavisor) refuses the connection
+- [#56251](https://github.com/BerriAI/litellm/issues/56251) [Bug]: /v1/videos cost is $0 for a custom OpenAI-compatible video model despite output_cost_per_second set on the deployment `llm translation`
+- [#56252](https://github.com/BerriAI/litellm/issues/56252) [Bug]: image generation/edit fail when a deployment's timeout is a string ("300" or ""), as saved by the UI `llm translation`
+- [#56237](https://github.com/BerriAI/litellm/issues/56237) [Bug]: Nova Sonic realtime returns 403 because LiteLLM drops the Origin header `llm translation`
+- [#55988](https://github.com/BerriAI/litellm/issues/55988) [Feature]: Add native Gnani AI Evon v3.5 LLM support `llm translation`
+- [#56219](https://github.com/BerriAI/litellm/issues/56219) [Feature]: Pi harness option to pass Pi's native --no-context-files
+- [#56217](https://github.com/BerriAI/litellm/issues/56217) [Feature]: PATCH /model/{id}/update: a way to remove model_info keys (model_info_to_remove) `llm translation`
+- [#56216](https://github.com/BerriAI/litellm/issues/56216) [Bug]: CostBreakdown.input_cost is documented as non-cached only but includes cache read/write cost `llm translation`
+- [#56214](https://github.com/BerriAI/litellm/issues/56214) [Bug]: off_peak_pricing hours_utc "16:30-24:00" is accepted but silently never applies `llm translation`
+- [#56212](https://github.com/BerriAI/litellm/issues/56212) [Bug]: Health check history `response_time_ms` is not the probe latency; no `model_id` filter `llm translation`
+- [#56213](https://github.com/BerriAI/litellm/issues/56213) [Bug]: base_model from another provider's catalog gives a custom-priced deployment no cache rates `llm translation`
+- [#56211](https://github.com/BerriAI/litellm/issues/56211) [Feature]: Give the "Model is blocked" refusal a stable error code, distinct from an upstream 403 `llm translation`
+- [#56210](https://github.com/BerriAI/litellm/issues/56210) [Bug]: /model/info ignores litellm_params.custom_llm_provider when enriching a row from the cost map `llm translation`
+- [#56208](https://github.com/BerriAI/litellm/issues/56208) [Bug]: `responses` health check probe drops the bounded `max_tokens`, sends no `max_output_tokens` `llm translation`
+- [#56209](https://github.com/BerriAI/litellm/issues/56209) [Bug]: No way to turn off the DB response cache; Caching page save drops `mode`
+- [#56207](https://github.com/BerriAI/litellm/issues/56207) [Bug]: tool_choice rejected for gpt-5/gpt-6 names missing from the cost map, model_info ignored `llm translation`
+- [#56206](https://github.com/BerriAI/litellm/issues/56206) [Bug]: Bedrock Converse Claude: foreign thinking signature 400s, no strip-and-retry like invoke `llm translation`
+- [#56205](https://github.com/BerriAI/litellm/issues/56205) [Bug]: Response cache key ignores call type: /v1/messages cache hit returns a chat.completion body `llm translation`
+- [#56186](https://github.com/BerriAI/litellm/issues/56186) [Feature]: Official first-party Kling AI (Global) video/image provider & OAuth 2.1 MCP Gateway preset
+- [#56132](https://github.com/BerriAI/litellm/issues/56132) [Bug]: Prompt injection detection silently allows requests through if an error happens
+- [#56028](https://github.com/BerriAI/litellm/issues/56028) [Bug]: response_obj.model and standard_logging_object hand a CustomLogger the served model without streaming and the requested model with it `llm translation`
 - [#56052](https://github.com/BerriAI/litellm/issues/56052) [Bug]: litellm-non_root image not published for any release after v1.110.4 (v1.111.x / v1.112.x missing)
 - [#56051](https://github.com/BerriAI/litellm/issues/56051) [Feature]: Option to keep API-equivalent cost for Claude subscription OAuth requests (opt out of $0 allowance pricing from #52901) `llm translation` `claude code`
 - [#56041](https://github.com/BerriAI/litellm/issues/56041) [Feature]: Admin UI: show deployment count and source (api_base) per model in the Models page `enhancement` `llm translation`
 - [#56036](https://github.com/BerriAI/litellm/issues/56036) Team budgets can't be capped by working hours, so local models get overloaded
-- [#56028](https://github.com/BerriAI/litellm/issues/56028) [Bug]: response_obj.model and standard_logging_object hand a CustomLogger the served model without streaming and the requested model with it `llm translation`
 - [#56026](https://github.com/BerriAI/litellm/issues/56026) [Bug]: fallback_on_unsupported_params=false is not honored after the first failover hop `llm translation`
 - [#56024](https://github.com/BerriAI/litellm/issues/56024) [Feature]: Support map-based envVars (or shared envVars) in componentized Helm chart
 - [#56017](https://github.com/BerriAI/litellm/issues/56017) [Bug]: cancel_on_disconnect leaves a TLS upstream connection open for 30 s on non-streaming requests `bug` `llm translation`
 - [#56014](https://github.com/BerriAI/litellm/issues/56014) [Bug]: MCP gateway never re-initializes a persistent upstream session after upstream returns 404 "Session not found" `bug`
 - [#56001](https://github.com/BerriAI/litellm/issues/56001) [Bug]: Logs page reads every spend log row in its window, so busy proxies hit the 30s read limit `llm translation`
 - [#55989](https://github.com/BerriAI/litellm/issues/55989) [Bug]: Azure Managed Redis Workload Identity fails in native Rust Redis stores `bug` `llm translation`
-- [#55988](https://github.com/BerriAI/litellm/issues/55988) [Feature]: Add native Gnani AI Evon v3.5 LLM support `llm translation`
-- [#55964](https://github.com/BerriAI/litellm/issues/55964) [Bug]: Proxy keeps the backend model name in DecisionsResponse instead of the requested model `bug` `llm translation`
-- [#55954](https://github.com/BerriAI/litellm/issues/55954) [Feature]: Timeout on reading data from socket" is misleading — it's really LiteLLM's stream_timeout `enhancement` `llm translation`
-- [#55939](https://github.com/BerriAI/litellm/issues/55939) [Bug]: User Usage export relabels historical spend after a virtual key changes owner
-- [#55940](https://github.com/BerriAI/litellm/issues/55940) [Feature]: Batch per-user spend reports from daily usage rollups
-- [#55844](https://github.com/BerriAI/litellm/issues/55844) [Bug]: /v1/audio/speech drops `instructions` for Vertex Gemini TTS (no mapping to speechMetadata.style) `llm translation`
-- [#55915](https://github.com/BerriAI/litellm/issues/55915) [Bug]: Interaction polls and deletes log callback errors although nothing failed `llm translation`
-- [#55895](https://github.com/BerriAI/litellm/issues/55895) Two accounts with the same proxy_admin role see different Create Key pages - one is forced to pick a team, the other is not
-- [#55837](https://github.com/BerriAI/litellm/issues/55837) [Bug]: Regression in v1.103.2 — GET/DELETE /v1/responses/{id} returns unclear error `bug` `llm translation`
-- [#55835](https://github.com/BerriAI/litellm/issues/55835) [Feature]: word timestamps and speaker diarization for vertex_ai/gemini-3.5-transcribe `enhancement` `llm translation`
-- [#55833](https://github.com/BerriAI/litellm/issues/55833) [Bug]: vertex_ai/gemini-3.5-transcribe drops timestamp_granularities, so no word timestamps or speakers come back `bug` `llm translation`
 
 #### 🔒 Closed Issues
 - [#29142](https://github.com/BerriAI/litellm/issues/29142) [Bug]: Cross-end-user budget leak: cached UserAPIKeyAuth retains per-request end_user_max_budget across requests sharing one virtual key
 - [#54315](https://github.com/BerriAI/litellm/issues/54315) [Bug]: JSONDecodeError in litellm/llms/ollama/chat/transformation.py
 - [#55999](https://github.com/BerriAI/litellm/issues/55999) [Bug]: vertex_ai deepseek-v4.1-flash(-1017)-maas cost map rows set max_output_tokens = full context window (1048576), every capped request returns 400
-- [#51456](https://github.com/BerriAI/litellm/issues/51456) [Bug]: Bedrock Llama native streaming drops provider usage and undercounts prompt tokens
-- [#29012](https://github.com/BerriAI/litellm/issues/29012) [Bug]: Admin UI "Add Model" dropdown lists models past their deprecation_date
-- [#36285](https://github.com/BerriAI/litellm/issues/36285) [Feature Request] Add Vertex AI RAG Engine as a vector store provider for /rag/ingest and vector_stores/search
-- [#44623](https://github.com/BerriAI/litellm/issues/44623) [Bug]: uv.lock pins uvloop 0.22.1, which can close unrelated sockets after a cancelled connect
-- [#45883](https://github.com/BerriAI/litellm/issues/45883) [Bug]: per_user_oauth Copilot models in responses mode fail with "requires litellm_credential_name"
+- [#38052](https://github.com/BerriAI/litellm/issues/38052) OTel v2: metric reader hardcodes a 5s export interval; with cumulative histograms (#35060) every series is re-shipped 12×/min regardless of traffic
+- [#38629](https://github.com/BerriAI/litellm/issues/38629) [Bug]: team model access is enforced at request time but not at /key/generate, and /key/update validates the pre-update model list
+- [#49369](https://github.com/BerriAI/litellm/issues/49369) [Bug]: SDK stream wrapper response_cost stays at 0.0 after exhaustion despite priceable usage
+- [#38610](https://github.com/BerriAI/litellm/issues/38610) [Bug]: /v1/messages stream answers 200 with message_start and an SSE error chunk when the fallback also fails before content
 - [#55919](https://github.com/BerriAI/litellm/issues/55919) [Bug]: Responses API refuses reasoning.effort once a Router registers the model
-- [#38474](https://github.com/BerriAI/litellm/issues/38474) [Bug]: DashScope MaaS endpoints use different base URLs for Chat Completions vs Responses API — PR #30286 fix incomplete for workspace-specific URLs
-- [#38537](https://github.com/BerriAI/litellm/issues/38537) [Bug]: Vertex Gemini 3.7 Flash rejects chat history ending in a text-only assistant message
+- [#54848](https://github.com/BerriAI/litellm/issues/54848) [Bug]: code_interpreter interception logs the follow-up usage on the outer call; responses double-counts it, chat drops the first model call (v1.109.0)
+- [#55900](https://github.com/BerriAI/litellm/issues/55900) [Bug]: Spend logs drop known model or deployment attribution on calls without router metadata
+- [#38635](https://github.com/BerriAI/litellm/issues/38635) [Bug]: gpt-live-transcribe is not accessible through lite llm
+- [#55899](https://github.com/BerriAI/litellm/issues/55899) [Bug]: Completed Google Interactions status responses omit usage.cost
 - [#56010](https://github.com/BerriAI/litellm/issues/56010) [Bug]: 1.112.0 native DB pool rejects Cloud SQL server certs (SAN ends in a dot), so every keyed request returns 503 no_db_connection
 - [#55901](https://github.com/BerriAI/litellm/issues/55901) [Bug]: A scheduled budget reset can apply after the budget configuration changes
 - [#55894](https://github.com/BerriAI/litellm/issues/55894) key_generation_settings.required_params is bypassed by explicitly sending team_id: null - the official dashboard sends exactly this
 - [#55984](https://github.com/BerriAI/litellm/issues/55984) [Bug]: Missing Azure AI Data Zone prices for grok-4-1-fast-reasoning (azure_ai/us/, azure_ai/eu/)
-- [#55734](https://github.com/BerriAI/litellm/issues/55734) [Bug]: [Bug]: /v1/ocr returns 500 `cannot pickle '_thread.lock' object` when an output guardrail runs with OpenTelemetry tracing enabled
-- [#55692](https://github.com/BerriAI/litellm/issues/55692) [Bug]: Helm metrics sidecar crashes on start when gateway.securityContext sets readOnlyRootFilesystem
-- [#40358](https://github.com/BerriAI/litellm/issues/40358) [Bug]: github_copilot rejects tool schemas whose `pattern` uses Unicode-property regex escapes (e.g. Claude Code's built-in Artifact tool) - 400 invalid_request_body
-- [#38467](https://github.com/BerriAI/litellm/issues/38467) [Feature]: Add Google-built OpenTelemetry Collector sidecars to GCP Terraform module
-- [#38569](https://github.com/BerriAI/litellm/issues/38569) [Bug]: Bedrock streaming is buffered for one deployment - all chunks arrive in a single burst at the end
-- [#55172](https://github.com/BerriAI/litellm/issues/55172) [Bug]: Accounting delivery on many pods queues on the same team advisory lock and the backlog stops draining
-- [#55141](https://github.com/BerriAI/litellm/issues/55141) [Bug]: Vertex Interactions pass-through misses background completion and streaming usage
-- [#48567](https://github.com/BerriAI/litellm/issues/48567) [Bug]: github_copilot usage normalization drops copilot_usage.token_details — prompt cache read/write tokens are never surfaced
-- [#53540](https://github.com/BerriAI/litellm/issues/53540) Responses API usage drops `speed`, so fast-mode pricing is lost on the Responses bridge
-- [#55833](https://github.com/BerriAI/litellm/issues/55833) [Bug]: vertex_ai/gemini-3.5-transcribe drops timestamp_granularities, so no word timestamps or speakers come back
+- [#56251](https://github.com/BerriAI/litellm/issues/56251) [Bug]: /v1/videos cost is $0 for a custom OpenAI-compatible video model despite output_cost_per_second set on the deployment
+- [#55837](https://github.com/BerriAI/litellm/issues/55837) [Bug]: Regression in v1.103.2 — GET/DELETE /v1/responses/{id} returns unclear error
+- [#54912](https://github.com/BerriAI/litellm/issues/54912) [Bug]: DeepInfra rerank always costs $0 because its per-token billing is priced per search
+- [#56028](https://github.com/BerriAI/litellm/issues/56028) [Bug]: response_obj.model and standard_logging_object hand a CustomLogger the served model without streaming and the requested model with it
 
 ### Unsloth (`unslothai/unsloth`)
 
-**Stars:** 80,704 · **Open issues:** 696 · **Last push:** <1h ago
+**Stars:** 80,782 · **Open issues:** 708 · **Last push:** <1h ago
 
-On December 4, 2026, there were no releases from Unsloth, but several important pull requests were merged, enhancing the functionality and testing capabilities of the project. Notably, improvements in testing included enhancements to the portable resume trainer and updates to the LoRA GGUF export functionality for Qwen3.8-Flash-Next. Additionally, several strides were made in optimizing training processes, such as reducing optimizer step times with the 8-bit Adam implementation and refining the handling of specific tensor types for better compatibility. A significant new issue was reported regarding the auto-selection of DSpark, which negatively impacts the decoding speed on a 12 GB RTX 4070, indicating potential performance concerns that may need addressing in future updates.
+On December 4, 2026, Unsloth released v0.1.929-beta, featuring the highly anticipated Qwen4 35B-A3B model, which includes enhanced vision capabilities and a context length of 1 million tokens, all while utilizing just around 9.3 GB of RAM/VRAM for local running via Dynamic GGUFs. Key merged features included enhancements to model training and handling, like the update to load tokenizers more effectively and the new layout for the Studio settings that improves user experience. Significant bug fixes addressed issues with the OpenAI text-to-speech functionality and Studio chat settings persistence. Among the new issues reported, the bug regarding the silence of the training process due to bf16 tl.fma in the RoPE kernel on Intel LTS drivers has drawn particular attention.
+
+#### 🚀 New Releases
+- [v0.1.929-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta) Qwen4 is here!
+- [v0.1.928-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.928-beta) Qwen4
+- [v0.1.927-beta](https://github.com/unslothai/unsloth/releases/tag/v0.1.927-beta) Qwen4
 
 #### ✅ Merged PRs
+- [#21239](https://github.com/unslothai/unsloth/pull/21239) Studio: expose pre-load Context Length in Run settings and OOM toast after failed model loads
+- [#21365](https://github.com/unslothai/unsloth/pull/21365) Studio ROCm: widen weight-only int8 in one pass on Windows without Triton
+- [#21330](https://github.com/unslothai/unsloth/pull/21330) Qwen4-35B-A3B: VLM processor and chat template without remote code, qwen4_moe packing and LoRA GGUF names
+- [#21340](https://github.com/unslothai/unsloth/pull/21340) Qwen4-35B-A3B from its Hub id: load the tokenizer-compat tokenizer when the root one cannot be built
+- [#21369](https://github.com/unslothai/unsloth/pull/21369) Keep Qwen4 MoE decoder layers out of block compile until checkpoint recompute matches
+- [#21368](https://github.com/unslothai/unsloth/pull/21368) NVFP4 decode GEMV: cap the default rows at 4 on Triton < 3.3 (T4 torch 2.6 was 0.83x at 5-8 rows)
+- [#21367](https://github.com/unslothai/unsloth/pull/21367) test_image_batch_any_card: wait for both verdict lookups instead of a fixed 0.3 s sleep
+- [#21357](https://github.com/unslothai/unsloth/pull/21357) SR GPU tests: follow the multi-tensor route that #21228 added
+- [#21370](https://github.com/unslothai/unsloth/pull/21370) Studio: make the llama.cpp engine settings findable in Settings search
+- [#20939](https://github.com/unslothai/unsloth/pull/20939) Fix OpenAI text-to-speech in Studio
+- [#21364](https://github.com/unslothai/unsloth/pull/21364) test_gguf_split_hub_shards: start each test from fresh hub options so an earlier local_files_only load cannot leak in
+- [#20942](https://github.com/unslothai/unsloth/pull/20942) Studio: stop CPT runs that train turned-off projections
+- [#21360](https://github.com/unslothai/unsloth/pull/21360) CI apt helper: test the mirror list with here-strings so pipefail cannot turn a match into a miss
+- [#21356](https://github.com/unslothai/unsloth/pull/21356) Fix two tests red on main: tokenizer-compat revision check and an unencoded read_text
+- [#20932](https://github.com/unslothai/unsloth/pull/20932) Studio: wait for the selected knowledge base to finish indexing
+- [#21363](https://github.com/unslothai/unsloth/pull/21363) Studio: do not warn when the vision projector runs on the CPU
+- [#21358](https://github.com/unslothai/unsloth/pull/21358) Fix test_optimized_precision_conflicts after #21326: carry stdlib-built globals into the extracted check
+- [#21352](https://github.com/unslothai/unsloth/pull/21352) Tokenizer load tests: follow the tokenizer-compat fallback from #21340
+- [#21359](https://github.com/unslothai/unsloth/pull/21359) README: refresh the Unsloth Desktop hero image
+- [#21327](https://github.com/unslothai/unsloth/pull/21327) Studio video: load a bare GGUF repo's default denoiser; name a read-only or full disk when the LTX-2.5 sidecar cannot be built
+- [#21333](https://github.com/unslothai/unsloth/pull/21333) Studio FP8: launch the fused Triton GEMM through an opaque op in compiled graphs
+- [#21351](https://github.com/unslothai/unsloth/pull/21351) Library route tests: keep the real system-folder check on every OS
+- [#21355](https://github.com/unslothai/unsloth/pull/21355) README: new Unsloth Desktop hero image with Qwen4
+- [#21349](https://github.com/unslothai/unsloth/pull/21349) Bump installer pins to unsloth 2026.12.3 and unsloth-zoo 2026.12.2
+- [#21344](https://github.com/unslothai/unsloth/pull/21344) Studio: size Windows discrete GPU loads to the free system commit
+- [#21346](https://github.com/unslothai/unsloth/pull/21346) Studio: keep tool caches and compaction transcripts out of the Library
+- [#21342](https://github.com/unslothai/unsloth/pull/21342) Studio: flat composer + button until hover, and drop the permission pill's extra padding
+- [#21345](https://github.com/unslothai/unsloth/pull/21345) Studio: hide the transcript behind the composer's corners while a tool status shows
+- [#21347](https://github.com/unslothai/unsloth/pull/21347) Studio: trim the Recent sort comments that missed #21334
+- [#21343](https://github.com/unslothai/unsloth/pull/21343) Drop the duplicate _COMPUTE_BUFFER_ALLOC_FAILED_RE left by two merges
+- [#21206](https://github.com/unslothai/unsloth/pull/21206) Native FSDP2: resume torchao 8-bit / 4-bit Adam state from its own optimizer.pt
+- [#21339](https://github.com/unslothai/unsloth/pull/21339) Loader: name transformers 5.26.0 as the minimum for Qwen4 MoE (Qwen4-35B-A3B)
+- [#21338](https://github.com/unslothai/unsloth/pull/21338) Count the partial expert-spill raise in the micro-batch re-derivation tripwire
+- [#21329](https://github.com/unslothai/unsloth/pull/21329) Studio on Windows: warn before launch when GPU commit would exhaust the commit limit
+- [#21335](https://github.com/unslothai/unsloth/pull/21335) fix(studio): convert mlx-lm Qwen4-MoE MLX checkpoints on mlx-vlm with native qwen4_moe
+- [#21336](https://github.com/unslothai/unsloth/pull/21336) Studio: add a little left padding to the composer permission pill
+- [#21337](https://github.com/unslothai/unsloth/pull/21337) Studio: keep the thread scrollbar's end visible below the composer
+- [#21334](https://github.com/unslothai/unsloth/pull/21334) Studio: sort Recent models by the newer of last download and last load
+- [#21331](https://github.com/unslothai/unsloth/pull/21331) Studio: an out-of-memory startup abort is not a flash-attention crash
+- [#21332](https://github.com/unslothai/unsloth/pull/21332) Studio: keep vision tower keys out of the mlx-lm Qwen4 layout conversion
+- [#21324](https://github.com/unslothai/unsloth/pull/21324) LoRA GGUF export: target the base GGUF's fused tensors (attn_qkv_gate, ssm_beta_alpha)
+- [#21311](https://github.com/unslothai/unsloth/pull/21311) Studio: keep the spilled Auto context and the ubatch 2048 raise together
+- [#21325](https://github.com/unslothai/unsloth/pull/21325) GGUF tokenizer: split qwen4 / qwen35 GGUFs like Qwen3.5's tokenizer.json
+- [#21326](https://github.com/unslothai/unsloth/pull/21326) Split GGUF by repo id: fetch the other shards into the same Hub snapshot
+- [#21322](https://github.com/unslothai/unsloth/pull/21322) Composer dock: find the tool status row by walking the form children
+- [#21328](https://github.com/unslothai/unsloth/pull/21328) Studio: loop guard sampling for Qwen4 1-bit and IQ2_XXS quants
+- [#21319](https://github.com/unslothai/unsloth/pull/21319) Studio: start Qwen4 at high reasoning effort with preserve thinking on
+- [#21313](https://github.com/unslothai/unsloth/pull/21313) fix(studio): load mlx-lm-converted Qwen4-MoE MLX checkpoints through mlx-vlm
+- [#21318](https://github.com/unslothai/unsloth/pull/21318) Keep live tool status above queued chat messages
+- [#21315](https://github.com/unslothai/unsloth/pull/21315) Studio: keep the Engram Table row for On Device quants pinned to a cache snapshot
+- [#21310](https://github.com/unslothai/unsloth/pull/21310) Studio: tell Qwen4 apart by the model's own name, not its folders
+- [#21312](https://github.com/unslothai/unsloth/pull/21312) README: add Qwen4 and use it in the unsloth start example
+- [#21309](https://github.com/unslothai/unsloth/pull/21309) Studio: a spilled Qwen4 keeps its MTP head only while half its experts stay on the GPU
+- [#21303](https://github.com/unslothai/unsloth/pull/21303) Make the S3 parallel audio early-stop test independent of thread scheduling
+- [#21282](https://github.com/unslothai/unsloth/pull/21282) Core zoo: run the unsloth_zoo suite as two file shards per combo, which neared its 65 minute cap
+- [#21308](https://github.com/unslothai/unsloth/pull/21308) GGUF packed: share one compiled block graph above 4 type mixes
+- [#21306](https://github.com/unslothai/unsloth/pull/21306) Studio: Qwen4 keeps its MTP head on fewer slots before it pays context
+- [#21301](https://github.com/unslothai/unsloth/pull/21301) Make the FSDP2 sub-mesh bnb optimizer test bit-reproducible across pairs
+- [#21305](https://github.com/unslothai/unsloth/pull/21305) Bump installer pins to unsloth 2026.12.1 and unsloth-zoo 2026.12.1
+- [#21304](https://github.com/unslothai/unsloth/pull/21304) Studio: Auto context shrinks to keep the Qwen4 MTP head
+- [#21302](https://github.com/unslothai/unsloth/pull/21302) Studio: keep the Qwen4 MTP head on when experts spill, and price it
+- [#21298](https://github.com/unslothai/unsloth/pull/21298) Studio: keep </think> on plain text replies when it is a special token
+- [#21293](https://github.com/unslothai/unsloth/pull/21293) Refuse network-share paths named by cached diffusion manifests, ModelScope adapter configs and audio metadata
+- [#21289](https://github.com/unslothai/unsloth/pull/21289) Studio: managed tool processes cannot connect to the Blender MCP bridge port
+- [#21291](https://github.com/unslothai/unsloth/pull/21291) scan_packages: read a .pth past a leading UTF-8 BOM, as Python 3.13+ does
+- [#21269](https://github.com/unslothai/unsloth/pull/21269) Studio: count the qwen4exp indexer KV cache and compute buffer in the VRAM estimate
+- [#21292](https://github.com/unslothai/unsloth/pull/21292) Studio: support Engram table swaps for single-file GGUF quants
+- [#21297](https://github.com/unslothai/unsloth/pull/21297) Studio: size the Auto context of a spilling MoE, and drop an unused embedded Qwen4 MTP head from the fit
+- [#21300](https://github.com/unslothai/unsloth/pull/21300) Studio: default MTP draft depth 2 for Qwen4
+- [#21288](https://github.com/unslothai/unsloth/pull/21288) unsloth eval: refuse adapter_model.bin on torch < 2.6 with the hf backend
+- [#21285](https://github.com/unslothai/unsloth/pull/21285) Studio: stop flagging GGUFs for offloading when only their lookup tables exceed VRAM
+- [#21278](https://github.com/unslothai/unsloth/pull/21278) Studio frontend: bump node-forge to 1.4.4 and DOMPurify to 3.4.18
+- [#21281](https://github.com/unslothai/unsloth/pull/21281) Add Qwen4 MoE support for Mac via mlx-lm / mlx-vlm patch
+- [#21286](https://github.com/unslothai/unsloth/pull/21286) Studio: default Qwen4 to Qwen's recommended thinking-mode sampling
+- [#21274](https://github.com/unslothai/unsloth/pull/21274) adam8bit_blockwise: comment the DTYPE constexpr of _write_weight
+- [#21276](https://github.com/unslothai/unsloth/pull/21276) Fit browser tool results to the remaining chat context
+- [#21256](https://github.com/unslothai/unsloth/pull/21256) GGUF LoRA: from_pretrained(adapter_dir) reloads the GGUF the adapter was trained on (Qwen3.8-Flash-Next)
+- [#21284](https://github.com/unslothai/unsloth/pull/21284) Studio: move Inference engine into Advanced settings
+- [#21273](https://github.com/unslothai/unsloth/pull/21273) Bump the cargo-tauri group in /studio/src-tauri with 4 updates
+- [#21272](https://github.com/unslothai/unsloth/pull/21272) Backend CI: move a third of the rest shard into rest-3, which ran into its 2100 s timeout
+- [#21275](https://github.com/unslothai/unsloth/pull/21275) CI apt helper: finish an interrupted dpkg at the start of each retry, once the orphaned attempt let go of the lock
+- [#21270](https://github.com/unslothai/unsloth/pull/21270) Studio FP8 per-row quant: answer is_compiling per thread, so a background compile keeps renders on the fast path
+- [#20451](https://github.com/unslothai/unsloth/pull/20451) fix(studio): skip futile flash-attn retry on heap corruption, keep PAL defaults out of llama-server
 - [#21251](https://github.com/unslothai/unsloth/pull/21251) Tests: build the portable resume trainer with the stock Trainer.__init__
 - [#21254](https://github.com/unslothai/unsloth/pull/21254) LoRA GGUF export: Qwen3.8-Flash-Next expert LoRA (qwen4_exp_text) exports per expert like Qwen3.5 MoE
 - [#21249](https://github.com/unslothai/unsloth/pull/21249) Tests: gate the adamw_4bit CUDA cases on a real CUDA device
@@ -1441,202 +1671,19 @@ On December 4, 2026, there were no releases from Unsloth, but several important 
 - [#21147](https://github.com/unslothai/unsloth/pull/21147) Pipeline parallel keep_replica: move and count packed expert scales with the kept layers
 - [#21177](https://github.com/unslothai/unsloth/pull/21177) Inkling 2: write the released checkpoint dtypes on 16-bit full finetune saves
 - [#21025](https://github.com/unslothai/unsloth/pull/21025) Studio: keep typed model IDs when the endpoint lists or drops them
-- [#21148](https://github.com/unslothai/unsloth/pull/21148) Context parallel: first batch guard also hashes pixel and modality inputs
-- [#21159](https://github.com/unslothai/unsloth/pull/21159) GGUF packed lm_head: decode it once for preference, distillation and RL trainers
-- [#21134](https://github.com/unslothai/unsloth/pull/21134) Merged QAT-LoRA expert stacks: master in host memory (opt-in, and for offloaded stacks); refuse an offload that cannot adopt the refreshed stack
-- [#21161](https://github.com/unslothai/unsloth/pull/21161) AsyncGRPO / AsyncDistillation merged sync: refuse offloaded layers for a dense model too
-- [#21145](https://github.com/unslothai/unsloth/pull/21145) Studio chat: keep following the reply while a thinking block or tool card collapses
-- [#20924](https://github.com/unslothai/unsloth/pull/20924) Studio: let OpenRouter vision models take Browser Use screenshots
-- [#20945](https://github.com/unslothai/unsloth/pull/20945) Studio: keep the columns of ruled tables in attached PDFs
-- [#20948](https://github.com/unslothai/unsloth/pull/20948) Studio: keep the newest chat context and attached files in Deep Research
-- [#21140](https://github.com/unslothai/unsloth/pull/21140) GGUF packed: dequantize a float gate / up source merged with a quantized one
-- [#21154](https://github.com/unslothai/unsloth/pull/21154) Studio fine-tuning API: train GPT-2 style Conv1D models alone instead of batched
-- [#21150](https://github.com/unslothai/unsloth/pull/21150) Async checkpoint: keep a failed background write out of auto resume
-- [#21130](https://github.com/unslothai/unsloth/pull/21130) ROCm skinny linear: add the LoRA term after the split K reduction from rank 64
-- [#21142](https://github.com/unslothai/unsloth/pull/21142) Expert parallel: NF4 experts cut to one per rank stay 16 bit, the 4-bit shard check refuses them
-- [#21152](https://github.com/unslothai/unsloth/pull/21152) Studio DeepSeek-OCR collator: keep interleaved multi-image rows in order
-- [#21141](https://github.com/unslothai/unsloth/pull/21141) GGUF readers: optional DeepSeek-V4.1 YaRN keys and qwen4exp attention interval, SmolLM digit split
-- [#21133](https://github.com/unslothai/unsloth/pull/21133) Tensor / expert parallel resume: vote on an unreadable rank state file instead of raising before the vote
-- [#21120](https://github.com/unslothai/unsloth/pull/21120) GRPO tool loop: await every row's async tools together, cap post-tool decode at each row's budget
-- [#20952](https://github.com/unslothai/unsloth/pull/20952) Studio: keep replies to image-only messages out of chat training data
-- [#21123](https://github.com/unslothai/unsloth/pull/21123) GGUF experts: one compiled block graph for every expert type mix
-- [#21139](https://github.com/unslothai/unsloth/pull/21139) offload_layers: refuse PiSSA-style LoRA inits on layers a load-time block swap moved to host
-- [#21126](https://github.com/unslothai/unsloth/pull/21126) Tests: Inkling 2 save routing loads its real helper; QAT cudagraph test gates on a real CUDA device
-- [#21138](https://github.com/unslothai/unsloth/pull/21138) Test that expert parallel loading cuts Mxfp4StackedExperts to this rank's experts
-- [#21129](https://github.com/unslothai/unsloth/pull/21129) CPU optimizer step: stage final gradients in one pinned ring, not a pinned buffer per weight
-- [#21132](https://github.com/unslothai/unsloth/pull/21132) Optimizer state offload: step schedule-free optimizers in chunks
-- [#21127](https://github.com/unslothai/unsloth/pull/21127) Merged QAT-LoRA: fuse fp8-int4's weight fake quant into one Triton pass (-19% to -34% L4 step)
-- [#21118](https://github.com/unslothai/unsloth/pull/21118) Studio: move the sd.cpp prebuilt pin to ue027360 (chunked Vulkan VAE attention, Vulkan CPU variants)
-- [#21109](https://github.com/unslothai/unsloth/pull/21109) Studio: decode a Qwen-Image VAE batch in row chunks when it does not fit the free memory
-- [#21128](https://github.com/unslothai/unsloth/pull/21128) Optimizer state offload: step torch.optim.Muon and Adafactor in chunks
-- [#21125](https://github.com/unslothai/unsloth/pull/21125) Studio multi-LoRA: take the loss from the final hidden states, never B x T x V logits
-- [#21116](https://github.com/unslothai/unsloth/pull/21116) Studio sd.cpp: pass --threads when a cgroup quota sets the CPU count
-- [#21121](https://github.com/unslothai/unsloth/pull/21121) Studio: pin streamed weights on native Windows within the pin budget
-- [#21122](https://github.com/unslothai/unsloth/pull/21122) int8 GEMM wheel: version 1.0.1 for the sm100 (B200) kernels
-- [#21110](https://github.com/unslothai/unsloth/pull/21110) Qwen-Image-2.1 decode step: project only the target tokens through img_in
-- [#21124](https://github.com/unslothai/unsloth/pull/21124) GGUF shared graph: input-permuted Linears (Qwen3.5 out_proj) join it
-- [#21119](https://github.com/unslothai/unsloth/pull/21119) Spark-TTS handoff test: bind the trainer's _audio_rows helper
-- [#21117](https://github.com/unslothai/unsloth/pull/21117) DiffusionGemma: encode the prefix once for self-conditioning
-- [#21048](https://github.com/unslothai/unsloth/pull/21048) Studio: int8 ConvRot on B200 runs a tcgen05 GEMM with the dequant fused and a fused rotation + act quant
-- [#21114](https://github.com/unslothai/unsloth/pull/21114) QAT fp8 export: write an all-zero weight row as zeros, not NaN
-- [#21092](https://github.com/unslothai/unsloth/pull/21092) Native FSDP2: shard packed GGUF blocks only when they would not fit whole
-- [#21094](https://github.com/unslothai/unsloth/pull/21094) Studio CI: MPS idle race follows the Mac identity, drafter parity runs with trl, pretokenized defers annotations
-- [#21111](https://github.com/unslothai/unsloth/pull/21111) Merged QAT-LoRA: no weight cache entry during a cudagraph tree warmup (and none for NVFP4 flashinfer operands)
-- [#21103](https://github.com/unslothai/unsloth/pull/21103) GGUF readers: read RoPE scaling for Qwen3-MoE / LFM2 MoE, treat optional keys like llama.cpp
-- [#21113](https://github.com/unslothai/unsloth/pull/21113) Make the QAT int4 spill test run on Triton 3.2 through 3.9
-- [#21108](https://github.com/unslothai/unsloth/pull/21108) GGUF packed export: fetch offloaded layers back before reading their weights
-- [#21104](https://github.com/unslothai/unsloth/pull/21104) Optimizer state offload: keep torchao 8-bit / 4-bit Adam state packed on the host
-- [#21107](https://github.com/unslothai/unsloth/pull/21107) Inkling 2 GGUF: merged_16bit of a packed GGUF load merges onto the dequantized base
-- [#21112](https://github.com/unslothai/unsloth/pull/21112) Studio audio preprocessing: write processed rows to an Arrow file instead of a Python list
-- [#21096](https://github.com/unslothai/unsloth/pull/21096) Native FSDP2 resume: read the LR scheduler through the saved optimizer groups
-- [#21102](https://github.com/unslothai/unsloth/pull/21102) CPU backend: give dense GGUF loads the extra pre-tokenizer splits
-- [#21106](https://github.com/unslothai/unsloth/pull/21106) CPU optimizer step: ask for exact pinned blocks before the first pin
-- [#21105](https://github.com/unslothai/unsloth/pull/21105) Q-GaLore weight_quant: resume INT8 weights on their saved grid
-- [#21101](https://github.com/unslothai/unsloth/pull/21101) GGUF packed: decide the expert parallel cut on the packed row length of transposed stacks
-- [#21099](https://github.com/unslothai/unsloth/pull/21099) Native FSDP2: save sharded packed expert stacks as packed stacks, not raw codes
-- [#21095](https://github.com/unslothai/unsloth/pull/21095) Tensor parallel resume: keep offloaded optimizer moments on the host while loading
-- [#21098](https://github.com/unslothai/unsloth/pull/21098) Native FSDP2 sharded resume: find saved optimizer state for compiled submodules
-- [#21100](https://github.com/unslothai/unsloth/pull/21100) GGUF packed: let a GgufExpertParam stack pickle by name
-- [#21090](https://github.com/unslothai/unsloth/pull/21090) Packed expert loading: keep transposed NVFP4 / MXFP8 stacks packed, read per-expert Qwen3-VL-MoE checkpoints
-- [#21097](https://github.com/unslothai/unsloth/pull/21097) DDP skip anchor: give the anchor no gradient, so a parameter no rank used is not stepped
-- [#21093](https://github.com/unslothai/unsloth/pull/21093) Exec literal baseline: record the AsyncDistillation lm_head matmul patch
-- [#21085](https://github.com/unslothai/unsloth/pull/21085) Portable resume: write torchao packed Adam moments as float32 and load them back packed
-- [#20990](https://github.com/unslothai/unsloth/pull/20990) GGUF packed: one compiled block graph when per-type graphs would not fit
-- [#21074](https://github.com/unslothai/unsloth/pull/21074) vLLM standby: sleep the engine for Distillation, SDFT and GOLD
-- [#21083](https://github.com/unslothai/unsloth/pull/21083) Fused DPO: LD-DPO split counts completion tokens, RPO / SFT NLL keeps token id 0
-- [#21091](https://github.com/unslothai/unsloth/pull/21091) Expert parallel: scale the gradients of an adapter activated after sharding, refuse a rank-local state_dict save
-- [#21089](https://github.com/unslothai/unsloth/pull/21089) Studio: synchronize the other busy GPUs before empty_cache under expandable segments
-- [#21078](https://github.com/unslothai/unsloth/pull/21078) Portable resume: no 1-GPU optimizer state for expert shards that stepped apart, saved names for named optimizers
-- [#21028](https://github.com/unslothai/unsloth/pull/21028) Studio MiniMax-H3-Image: round the fused q/k norm + RoPE once, as the video denoiser
-- [#21086](https://github.com/unslothai/unsloth/pull/21086) Studio: save batched multi-LoRA target_modules that reload onto the trained layers only
-- [#21073](https://github.com/unslothai/unsloth/pull/21073) qat_int4: restore the constexpr comments of the symmetric int4 kernel
-- [#21087](https://github.com/unslothai/unsloth/pull/21087) Studio: refuse batched multi-LoRA for every MoE expert-count spelling
-- [#21082](https://github.com/unslothai/unsloth/pull/21082) AsyncDistillation: bf16 lm_head matmul into fp32 logits
-- [#21075](https://github.com/unslothai/unsloth/pull/21075) RLOO: score text batches with GRPO's varlen sequence packing
-- [#21081](https://github.com/unslothai/unsloth/pull/21081) AsyncDistillation: GA window token mean, packed GGUF merged sync, VLM text config, packed VLM rows
-- [#20967](https://github.com/unslothai/unsloth/pull/20967) Studio: keep each export tied to the checkpoint its window loaded
-- [#21088](https://github.com/unslothai/unsloth/pull/21088) Studio: bound each batched multi-LoRA member to the single job's max_steps rows
-- [#21084](https://github.com/unslothai/unsloth/pull/21084) Diffusion masked loss: hidden-state chunked CE for a frozen head under DDP
-- [#21068](https://github.com/unslothai/unsloth/pull/21068) Studio: run the LoRA GGUF export on every rank when the save is collective
-- [#21079](https://github.com/unslothai/unsloth/pull/21079) ServerDistillation: warn once when beta=1 without the tail bucket trains nothing
-- [#21077](https://github.com/unslothai/unsloth/pull/21077) Optimizer state offload: offload the bitsandbytes stand-in's paged AdamW state
-- [#21080](https://github.com/unslothai/unsloth/pull/21080) Routing replay: gather child module DTensor params when priming under FSDP2
-- [#21076](https://github.com/unslothai/unsloth/pull/21076) Tests: packed GGUF lm_head test fails when gguf_packed_head is missing
-- [#21071](https://github.com/unslothai/unsloth/pull/21071) Studio drafter: train on the labels SFT trained, give each regenerated answer its own budget
-- [#21062](https://github.com/unslothai/unsloth/pull/21062) dataset_num_proc fallback copy: split the map worker budget between ranks on one host
-- [#21072](https://github.com/unslothai/unsloth/pull/21072) OPD scoring: run each chunk's forward only to its own longest row
-- [#21055](https://github.com/unslothai/unsloth/pull/21055) Studio: MPS card identity so measured races key and persist verdicts on Macs
-- [#21060](https://github.com/unslothai/unsloth/pull/21060) Context parallel: seed dataloader workers by data parallel rank so cp peers crop the same sample
-- [#21063](https://github.com/unslothai/unsloth/pull/21063) Tests: NF4 cudagraph tree test gates on the real CUDA device
-- [#21058](https://github.com/unslothai/unsloth/pull/21058) Tests: TP vocab CE zero n_items grads use a scaled tolerance and run MKL portable kernels
-- [#21061](https://github.com/unslothai/unsloth/pull/21061) SwiGLU / GeGLU backward: keep dg in fp32 for fp16 so it does not overflow
-- [#20966](https://github.com/unslothai/unsloth/pull/20966) Studio: stop reporting Compare complete when a pane fails
-- [#20965](https://github.com/unslothai/unsloth/pull/20965) Studio: let scheduled tasks read the files attached in their chat
-- [#21064](https://github.com/unslothai/unsloth/pull/21064) Studio resume: accept native FSDP2 checkpoints whose optimizer state is in optimizer_dcp/
-- [#20968](https://github.com/unslothai/unsloth/pull/20968) Studio: make the seed decide which image captions are trained on
-- [#21065](https://github.com/unslothai/unsloth/pull/21065) Studio VRAM estimate: count LFM2-MoE and LFM2 weights and LoRA from their own layer shapes
-- [#21052](https://github.com/unslothai/unsloth/pull/21052) Studio sd.cpp: refuse a Vulkan bundle whose ggml-vulkan module cannot load
-- [#21069](https://github.com/unslothai/unsloth/pull/21069) Studio pretokenized datasets: validate the Arrow table a slice at a time
-- [#21067](https://github.com/unslothai/unsloth/pull/21067) Studio: pick DeepSeek-OCR training from the loaded architecture, not the model name
-- [#21029](https://github.com/unslothai/unsloth/pull/21029) Studio video batching: key clips on the steps and guidance they run
-- [#20959](https://github.com/unslothai/unsloth/pull/20959) Studio: keep each scatter series' own X values in PowerPoint charts
-- [#20963](https://github.com/unslothai/unsloth/pull/20963) Studio: keep original names when translating subtitles
-- [#20828](https://github.com/unslothai/unsloth/pull/20828) Expert parallel vLLM: admit mixtral and qwen3_next
-- [#20871](https://github.com/unslothai/unsloth/pull/20871) Studio images: run the batch race by itself in idle time
-- [#21054](https://github.com/unslothai/unsloth/pull/21054) CPU backend: GGUF loads on mps without MLX, LoRA GGUF export without Triton
-- [#21049](https://github.com/unslothai/unsloth/pull/21049) Name the CUDA reinstall and the CPU opt-in when a CPU torch meets an NVIDIA GPU
-- [#21045](https://github.com/unslothai/unsloth/pull/21045) Tests: stop the CPU backend test from replacing unsloth.trainer for its whole xdist worker
-- [#21037](https://github.com/unslothai/unsloth/pull/21037) GGUF experts: fp16 lift bounds for both directions from one decode, dropped when new blocks are copied in
-- [#21035](https://github.com/unslothai/unsloth/pull/21035) Q-GaLore: keep the grid when the end codes round a few ulps outside [0, 255]
-- [#21032](https://github.com/unslothai/unsloth/pull/21032) Studio: run the gated-delta conv in fp32 under the opt-in fp32 text encoder, and offer it for MOSS-Image
-- [#21046](https://github.com/unslothai/unsloth/pull/21046) QAT distillation: score the dense full-logits fallback in row chunks (-48% step peak on L4)
-- [#21051](https://github.com/unslothai/unsloth/pull/21051) GGUF packed: no graph break on the kept-decode pop under torch.compile
-- [#21034](https://github.com/unslothai/unsloth/pull/21034) GGUF packed: keep an untied lm_head in its GGUF blocks
-- [#21040](https://github.com/unslothai/unsloth/pull/21040) DSV4.1 expert LoRA test: warm up zoo's grouped_mm probes before counting host reads
-- [#21044](https://github.com/unslothai/unsloth/pull/21044) Merged QAT-LoRA: fuse int8-int4's symmetric int4 weight fake quant into one Triton pass (-13.7% to -21.1% L4 step)
-- [#21026](https://github.com/unslothai/unsloth/pull/21026) Studio: scale the FLUX.2 klein only-masked inpaint render into the crop box
-- [#21041](https://github.com/unslothai/unsloth/pull/21041) QAT: keep all-zero fp8 rows and NVFP4 tensors / experts finite
-- [#21042](https://github.com/unslothai/unsloth/pull/21042) Merged QAT-LoRA: refuse two active adapters, keep the merged forward for adapter_names=None
-- [#21043](https://github.com/unslothai/unsloth/pull/21043) Tests: run the packed GGUF offload-at-load tests on unified-memory GPUs
-- [#21036](https://github.com/unslothai/unsloth/pull/21036) Block compile: keep Gemma 3n shared-KV gradient leaves on the writer's scratch carrier
-- [#21038](https://github.com/unslothai/unsloth/pull/21038) NF4 dequant cache: no admission during a cudagraph tree warmup (fixes the default QLoRA crash under block CUDA graphs)
-- [#16988](https://github.com/unslothai/unsloth/pull/16988) fix(studio): retain completed image checkpoints
-- [#21031](https://github.com/unslothai/unsloth/pull/21031) AdamWBF16 under optimizer state offload: step a weight over the chunk cap in element ranges (-15.8% peak on a Qwen3-1.7B full fine-tune)
-- [#21017](https://github.com/unslothai/unsloth/pull/21017) Studio: Wan 2.2 A14B and Wan 2.1 14B stay fp16 on cards without bf16
-- [#21033](https://github.com/unslothai/unsloth/pull/21033) Dequant cache: keep hitting through a compiled backward's alias of the cached weight
-- [#21030](https://github.com/unslothai/unsloth/pull/21030) GGUF metadata defaults: read GLM5-Next router keys, gpt-oss sliding pattern, dense tokenizer splits and big-endian stamps like llama.cpp
-- [#21024](https://github.com/unslothai/unsloth/pull/21024) Expert parallel row chunks: recompute on the fake-quantized expert stacks under QAT
-- [#21027](https://github.com/unslothai/unsloth/pull/21027) Decode graphs: classify packed linears for the ROCm default without decoding their weight
-- [#21022](https://github.com/unslothai/unsloth/pull/21022) Expert parallel: a whole-model save keeps every rank's per-expert buffers
-- [#21018](https://github.com/unslothai/unsloth/pull/21018) Studio tests: GPU selection route test stubs the preflight with its result type; lint the rest
-- [#21009](https://github.com/unslothai/unsloth/pull/21009) AsyncGRPO fast_inference: do not fill an omitted min_p from the generation config
-- [#20992](https://github.com/unslothai/unsloth/pull/20992) Studio: batched prompt encodes reuse per-row cache entries and encode repeated prompts once
-- [#20484](https://github.com/unslothai/unsloth/pull/20484) Studio: size the slot-save cap check by the chat's cached tokens, not the whole window (#9037)
-- [#21021](https://github.com/unslothai/unsloth/pull/21021) DeepSeek-V4.1 packed experts: expert LoRA as grouped GEMMs, no per-layer host read
-- [#21004](https://github.com/unslothai/unsloth/pull/21004) glm5-next follow-ups: map the text causal LM where register() is a no-op; LoRA GGUF export harness
-- [#21019](https://github.com/unslothai/unsloth/pull/21019) Expert parallel: one expert per rank on the packed, FP8 and sharded load paths when E == ep
-- [#21023](https://github.com/unslothai/unsloth/pull/21023) Expert parallel fp16: drop the no-gradient rank's placeholder before the optimizer steps
-- [#21020](https://github.com/unslothai/unsloth/pull/21020) Tensor parallel vocab CE: n_items 0 gives a 0 loss and zero grads, not NaN
-- [#21015](https://github.com/unslothai/unsloth/pull/21015) offload_layers: Unsloth forwards on the attached tail layers, and no dequant cache hits across a shared swap slot
-- [#21014](https://github.com/unslothai/unsloth/pull/21014) Q-GaLore weight_quant: drop the INT8 codes while the weight is dense (-1 B/param peak), and stop the zero-update requant drift
-- [#21016](https://github.com/unslothai/unsloth/pull/21016) Optimizer state and reference offload: pin exact-size host blocks on torch 2.14+ without Unsloth gradient checkpointing
-- [#20986](https://github.com/unslothai/unsloth/pull/20986) Studio: LTX-2.5 weightless RMSNorm uses F.rms_norm on the video backend, per instance
-- [#20999](https://github.com/unslothai/unsloth/pull/20999) Studio: MiniMax-H3-Image FP8 fuses Q/K/V into one activation quant and one GEMM on Blackwell
-- [#21013](https://github.com/unslothai/unsloth/pull/21013) AdamWBF16 resume under optimizer state offload: keep the FP32 moments on the host while loading
-- [#21008](https://github.com/unslothai/unsloth/pull/21008) AsyncGRPO: token mean over the whole gradient accumulation window
-- [#21003](https://github.com/unslothai/unsloth/pull/21003) OPD scoring: keep the fused head route under pure expert parallel
-- [#21007](https://github.com/unslothai/unsloth/pull/21007) Risky loader baseline: record the async distillation trainer import from #21000
-- [#21011](https://github.com/unslothai/unsloth/pull/21011) DeepSeek-V4.1 tests: clamp the engram gate in the packed gradient check, skip GC cells without the zoo replay
-- [#21012](https://github.com/unslothai/unsloth/pull/21012) Async checkpoint: keep torchao 4-bit / 8-bit optimizer state quantized in the host snapshot
-- [#20998](https://github.com/unslothai/unsloth/pull/20998) Studio: list a GGUF LoRA export as its adapter, not the first file the directory yields
-- [#20926](https://github.com/unslothai/unsloth/pull/20926) Studio: a removed or zero-weight LoRA on an int8 load runs the plain load's GEMMs
-- [#20979](https://github.com/unslothai/unsloth/pull/20979) Studio GGUF training: accept gemma4 and glm5-next like Core; fix the adapter-config test fake
-- [#21001](https://github.com/unslothai/unsloth/pull/21001) Studio tests: VAE fold race accuracy gate in float32 on CPU
-- [#20984](https://github.com/unslothai/unsloth/pull/20984) Tests: repair three checks red on main (encodings, skip guards, async GRPO harness)
-- [#20995](https://github.com/unslothai/unsloth/pull/20995) Tests: Spark-TTS fake owner, GKDTrainer on TRL 1.19, EP adapter reload device
-- [#20997](https://github.com/unslothai/unsloth/pull/20997) Studio tests: trainer fakes carry gguf_file; the forced 16-bit check skips the GGUF branch
-- [#21002](https://github.com/unslothai/unsloth/pull/21002) Routing replay: prime Gemma 4 routers and let DeepSeek-V4.1's router return its logits
-- [#20987](https://github.com/unslothai/unsloth/pull/20987) Studio: run the LTX-2.5 fused QK norm + RoPE Triton kernel on ROCm behind its float64 probe
-- [#20985](https://github.com/unslothai/unsloth/pull/20985) Studio: Wan VAE upsample fold runs on every decode chunk
-- [#21000](https://github.com/unslothai/unsloth/pull/21000) Keep a PEFT student adapter-only in TRL's AsyncDistillationTrainer
-- [#20994](https://github.com/unslothai/unsloth/pull/20994) gguf_packed: keep raw DeepSeek V4 special tokens whole in the GGUF tokenizer
-- [#20996](https://github.com/unslothai/unsloth/pull/20996) gguf_packed: warn once when float32 is asked for but the quantized experts compute in bfloat16
-- [#20991](https://github.com/unslothai/unsloth/pull/20991) Studio: keep the HF repo of a GGUF LoRA base so the pair survives the cache moving
-- [#20956](https://github.com/unslothai/unsloth/pull/20956) GGUF packed LFM2-MoE: decide head tying over every shard and accept an int token count
-- [#20993](https://github.com/unslothai/unsloth/pull/20993) Packing: PLE wrappers take the decoder kwargs transformers 5.25 passes
-- [#20981](https://github.com/unslothai/unsloth/pull/20981) PPO: keep only the sampled token log-probs in the generation fallback
-- [#20973](https://github.com/unslothai/unsloth/pull/20973) Portable resume: float32 optimizer moments on every rank before the expert gather
-- [#20927](https://github.com/unslothai/unsloth/pull/20927) gguf_packed: load GLM-5.3-Flash (glm5-next) GGUFs and export their LoRA to llama.cpp
-- [#20988](https://github.com/unslothai/unsloth/pull/20988) LoRA GGUF export: write gpt-oss routed-expert LoRA as stacked ffn_*_exps pairs
-- [#20989](https://github.com/unslothai/unsloth/pull/20989) LoRA GGUF export: write GLM-5.3-Flash (glm5-next) routed-expert LoRA per expert
-- [#20983](https://github.com/unslothai/unsloth/pull/20983) Studio installer: datasets 4.8.4 when the install lands torchvision 0.26+
-- [#20980](https://github.com/unslothai/unsloth/pull/20980) Studio i18n: localize the GGUF training reasons from #20872
-- [#20975](https://github.com/unslothai/unsloth/pull/20975) Tests: compare the CPU SR route with zoo in its bfloat16 moment mode; record the parallel_launch nccl_env loader
-- [#20977](https://github.com/unslothai/unsloth/pull/20977) Expert parallel: an adapter reload loads its base per rank, each rank reading only its routed experts
-- [#20982](https://github.com/unslothai/unsloth/pull/20982) Studio: plan and launch llama.cpp on the CPUs a restricted host allows; REAP probe matches Core
-- [#20901](https://github.com/unslothai/unsloth/pull/20901) Server distillation: score a trainable 16-bit head's K support ids in one vocabulary pass
-- [#20918](https://github.com/unslothai/unsloth/pull/20918) Studio: opt-in fp32 prompt encoding for FLUX.2 klein, FLUX.3 klein and Qwen-Image-2.1
-- [#20976](https://github.com/unslothai/unsloth/pull/20976) SDFT: skip the rollout old-logprob forward when nothing reads it
-- [#20972](https://github.com/unslothai/unsloth/pull/20972) Expert parallel fp16: a rank with no gradient records an inf check and skips or steps with its peers
-- [#20978](https://github.com/unslothai/unsloth/pull/20978) FastLanguageModel: packed GGUF with offload_layers trains with right padding again
-- [#20895](https://github.com/unslothai/unsloth/pull/20895) Studio: decide the VAE upsample fold per card with an idle race, fold the 2D shortcut bias
-- [#20974](https://github.com/unslothai/unsloth/pull/20974) Merged QAT-LoRA under expert parallel: auto falls back to base-only QAT, merged refuses up front
-- [#20947](https://github.com/unslothai/unsloth/pull/20947) Studio: H3-Image edits read the reference latent cache before placing the VAE
-- [#20946](https://github.com/unslothai/unsloth/pull/20946) Studio: Wan 2.2 A14B applies guidance_scale_2 when guidance_scale is 1 or less
-- [#20950](https://github.com/unslothai/unsloth/pull/20950) Studio: fix DeepSeek-OCR collator setup and keep EOS targets in audio VLM training
-- [#20949](https://github.com/unslothai/unsloth/pull/20949) GRPO: keep TRL's QLoRA adapter bf16 cast off under its new args.bf16 guard
-- [#20944](https://github.com/unslothai/unsloth/pull/20944) Studio: the idle INT8 step check hands the card to a request within one short unit
 
 #### 🐛 New Issues
 - [#21204](https://github.com/unslothai/unsloth/issues/21204) Auto selects DSpark and slows down Inkling 2 Mini decode on a 12 GB RTX 4070 💬1
-- [#21056](https://github.com/unslothai/unsloth/issues/21056) [Bug] Reasoning is deactivated during MCP tool calls (specifically when accessing Memories). `feature request` `bug` 💬2
-- [#21115](https://github.com/unslothai/unsloth/issues/21115) unsloth/Qwen3.8-27B-NVFP4: tokenizer.json uses Qwen2's pre-tokenizer regex (\p{L}+) instead of Qwen3.5's ([\p{L}\p{M}]+) — combining marks split off 💬1
+- [#21372](https://github.com/unslothai/unsloth/issues/21372) [Bug] Some Gemini 3 models: Penalty is not enabled for this model (INVALID_ARGUMENT) `feature request` `bug` 💬1
 - [#21244](https://github.com/unslothai/unsloth/issues/21244) [Bug] XPU: bf16 tl.fma in RoPE kernel kills the training process silently (exit code 8) on Intel LTS drivers `feature request` `bug` 💬1
-- [#21176](https://github.com/unslothai/unsloth/issues/21176) [Feature] Add copy, import, and export for Run settings presets (per-model & global) `feature request` 💬1
 - [#21189](https://github.com/unslothai/unsloth/issues/21189) [Feature][Feature] Hide Delete chat by default (favor Archive) & auto-delete archived chats after 30 days `feature request` 💬1
-- [#21175](https://github.com/unslothai/unsloth/issues/21175) [UI/UX] Enforce single-open accordion behavior for collapsible sections in Run settings panel `feature request` 💬1
-- [#21171](https://github.com/unslothai/unsloth/issues/21171) [Bug] Context length hidden before model load, blocking OOM recovery (plus auto-clamp fallback) `feature request` `bug`
-- [#21010](https://github.com/unslothai/unsloth/issues/21010) [Bug] MCP lazy loading fails to register tools with complex JSON schemas for GGUF models `feature request` `bug` 💬1
+- [#21375](https://github.com/unslothai/unsloth/issues/21375) Studio (macOS): Kokoro 82M from `audio-cpp/audio.cpp-gguf` disappears after download — `resolve()` returns None for umbrella model id
+- [#21316](https://github.com/unslothai/unsloth/issues/21316) [Bug] Studio read_skill returns the wrong file when a resource name starts with a space
+- [#21290](https://github.com/unslothai/unsloth/issues/21290) [Feature]: Add an adblocker such as Ublock Origin to the Unsloth Browser `feature request`
+- [#21283](https://github.com/unslothai/unsloth/issues/21283) [Bug] Chat settings are not persisted when switching chats in Desktop app
+- [#21280](https://github.com/unslothai/unsloth/issues/21280) [Bug] Download of sandbox-created files fails in non-Full-access chats
+- [#21279](https://github.com/unslothai/unsloth/issues/21279) DecisionTrainer gives the ordinal loss less weight when score questions share a microbatch
+- [#21277](https://github.com/unslothai/unsloth/issues/21277) [Bug] Failed to continue krea 2 training with path escapes root message `feature request` `bug`
 - [#21271](https://github.com/unslothai/unsloth/issues/21271) [Feature] 3D Object / Mesh generation support `feature request`
 - [#21263](https://github.com/unslothai/unsloth/issues/21263) Studio vLLM and SGLang engines accept an EXL3 checkpoint, then fail after unloading the current model
 - [#21262](https://github.com/unslothai/unsloth/issues/21262) Studio ExLlamaV3 engine accepts bitsandbytes, FP8 and compressed-tensors checkpoints, then fails after unloading the current model
@@ -1652,77 +1699,80 @@ On December 4, 2026, there were no releases from Unsloth, but several important 
 - [#21190](https://github.com/unslothai/unsloth/issues/21190) [UI/UX] Suppress redundant "Starting model..." toast when inline model loader is visible `feature request`
 - [#21183](https://github.com/unslothai/unsloth/issues/21183) [Feature] Unified app-native right-click context menu across chat, inputs, and sidebar `feature request`
 - [#21178](https://github.com/unslothai/unsloth/issues/21178) [Feature] Support toggling, reordering, and promoting sidebar sub-items to main navigation `feature request`
-- [#21173](https://github.com/unslothai/unsloth/issues/21173) [Feature] Add one-click "Copy Info / Diagnostics" button in Settings → About `feature request` `bug`
-- [#21169](https://github.com/unslothai/unsloth/issues/21169) [Bug] Error toast auto-dismisses when unfocused, lacks hover-pause/copy, and duplicates top-bar error `feature request` `bug`
-- [#21136](https://github.com/unslothai/unsloth/issues/21136) During generation, text appears behind the input box and scrolling stops `feature request` `bug`
-- [#21059](https://github.com/unslothai/unsloth/issues/21059) [Feature] Only show relevant models while a given workflow is selected. `feature request`
-- [#21005](https://github.com/unslothai/unsloth/issues/21005) Backend release notes scanner drifted from the frontend: code span escapes and list markers sharing a line
 
 #### 🔒 Closed Issues
+- [#20394](https://github.com/unslothai/unsloth/issues/20394) generate_image tool from chat should have lora options unsloth studio
+- [#20490](https://github.com/unslothai/unsloth/issues/20490) [Bug] Connection error of MCP server when an argument has a Leading space
+- [#21171](https://github.com/unslothai/unsloth/issues/21171) [Bug] Context length hidden before model load, blocking OOM recovery (plus auto-clamp fallback)
 - [#21189](https://github.com/unslothai/unsloth/issues/21189) [Feature][Feature] Hide Delete chat by default (favor Archive) & auto-delete archived chats after 30 days
 - [#21175](https://github.com/unslothai/unsloth/issues/21175) [UI/UX] Enforce single-open accordion behavior for collapsible sections in Run settings panel
-- [#21136](https://github.com/unslothai/unsloth/issues/21136) During generation, text appears behind the input box and scrolling stops
+- [#20879](https://github.com/unslothai/unsloth/issues/20879) [Bug] `gpt-4o-mini-tts`, `tts-1` and `tts-1-hd` stop working on January 6, 2027
 
 ### AIBrix (`vllm-project/aibrix`)
 
-**Stars:** 5,225 · **Open issues:** 447 · **Last push:** 3h ago
+**Stars:** 5,228 · **Open issues:** 449 · **Last push:** 8h ago
 
-On December 4, 2026, AIBrix did not have any new releases, but there were notable developments in merged pull requests. Significant changes included the addition of support for scorer lists for prefill and decode score policies in pull request #3724, and a bug fix in pull request #3668 that addresses the deletion of all done markers during the finalize process, ensuring that pending and missing markers are also removed. Among the new issues, bug #3728 highlights concerns about an engine that retains its old prefixes in the KV-sync index after an in-place restart, potentially impacting request handling. Additionally, bug #3736 points out that the RayClusterFleet writes its revision annotation through the status subresource, preventing it from being saved correctly.
+On December 4, 2026, AIBrix saw the merging of significant pull requests, including feature additions for autoscaling sources related to model-serving signals (PR #3714) and support for scorer lists in the gateway/pd module (PR #3724). Additionally, documentation was updated to correctly direct users to existing tests in the KV event sync guide (PR #3737). New issues were raised, with a key RFC (issue #3740) proposing the elimination of redundant BodyMutation echoes, which stands out as a potential enhancement for performance. Other notable bugs reported include an issue with RayClusterFleet's revision annotation handling (issue #3736) and a problem with LoRA requests failing token discovery in the TokenizerPool (issue #3738). Overall, it was a day of fruitful contributions without any new releases.
 
 #### ✅ Merged PRs
+- [#3714](https://github.com/vllm-project/aibrix/pull/3714) [Feat] Add model-serving-signals autoscaling sources for KPA and APA
+- [#3737](https://github.com/vllm-project/aibrix/pull/3737) [Docs] Point the KV event sync test guide at tests and targets that exist
 - [#3724](https://github.com/vllm-project/aibrix/pull/3724) [Feat] gateway/pd: support scorer lists for prefill and decode score policies
-- [#3668](https://github.com/vllm-project/aibrix/pull/3668) [Bug] Delete all done markers at finalize, including pending and missing ones
 
 #### 🐛 New Issues
-- [#3728](https://github.com/vllm-project/aibrix/issues/3728) [Bug] An engine that restarts in place keeps its old prefixes in the KV-sync index until it serves a request `kind/bug` `area/gateway` `bug` `triage` 💬6
-- [#3736](https://github.com/vllm-project/aibrix/issues/3736) [Bug] RayClusterFleet writes its revision annotation through the status subresource, so it is never saved `kind/bug` `area/testing` `area/orchestration` 💬1
+- [#3740](https://github.com/vllm-project/aibrix/issues/3740) [RFC]: Eliminate redundant ext_proc BodyMutation echoes and per-chunk SSE streaming allocations `area/gateway` `kind/feature` 💬3
+- [#3736](https://github.com/vllm-project/aibrix/issues/3736) [Bug] RayClusterFleet writes its revision annotation through the status subresource, so it is never saved `kind/bug` `area/testing` `area/orchestration` 💬2
+- [#3738](https://github.com/vllm-project/aibrix/issues/3738) [Bug] LoRA requests fail remote vLLM tokenizer discovery in TokenizerPool and silently fall back to character tokenizer `kind/bug` `area/gateway` `area/testing` `area/orchestration` 💬1
 
 #### 🔒 Closed Issues
-- [#3691](https://github.com/vllm-project/aibrix/issues/3691) [Bug] A request that is still in routing is not in the running count, so later decisions read its pod as idle
-- [#3680](https://github.com/vllm-project/aibrix/issues/3680) [Bug] Media-aware token estimation validates and scans large chat bodies unnecessarily
-- [#3702](https://github.com/vllm-project/aibrix/issues/3702) [Bug] Envoy OTLP exports can stay saturated after a Collector restart
-- [#3706](https://github.com/vllm-project/aibrix/issues/3706) [Gateway] least-request: weight active async jobs above one request
-- [#3727](https://github.com/vllm-project/aibrix/issues/3727) Priority-tier rewrite can push a body at bufferLimit over the limit and cause a 413
-- [#3726](https://github.com/vllm-project/aibrix/issues/3726) Envoy 1.33.2 does not reliably enforce bufferLimit for ext_proc-buffered request bodies
+- [#3651](https://github.com/vllm-project/aibrix/issues/3651) [RFC]: Eliminate PrefixHashTable Global Lock Serialization and O(N) LRU Eviction Stalls
 
 ### Semantic Router (`vllm-project/semantic-router`)
 
-**Stars:** 6,619 · **Open issues:** 724 · **Last push:** <1h ago
+**Stars:** 6,625 · **Open issues:** 721 · **Last push:** <1h ago
 
-On December 4, 2026, there were no new releases for the Semantic Router; however, notable progress was made with the merging of two important pull requests: #7794 addressed issues with recreating Router Pods for ReadWriteOncePod model claims, and #7821 improved the application of model filters to Dashboard sessions. The team also identified several new issues, with the most significant being #7937, which reports a deadlock caused by tool-loop locks on 503 responses when request admission drops the locked candidate. Additional bugs were logged around Helm and Kubernetes interactions, reflecting ongoing compatibility challenges. Overall, the day's developments demonstrate active maintenance and enhancement efforts within the Semantic Router ecosystem.
+On December 4, 2026, there were no new releases for Semantic Router. A key update was the merged pull request #8027, which fixed the RISC-V GLIDE source build for version 2.6.1, enhancing the project’s build stability. Among the newly reported issues, the feature request #7967 stands out, seeking the implementation of exact fused kernels on RDNA4 (gfx1201), which could have implications for model runtime efficiency and performance. Additionally, several bugs were reported, with #7987 highlighting a critical error where a Box or track question fails the entire request on specific versions of Vela. Overall, the day reflected a mix of ongoing improvements and challenges within the codebase.
 
 #### ✅ Merged PRs
-- [#7794](https://github.com/vllm-project/semantic-router/pull/7794) [Bug] Recreate Router Pods for ReadWriteOncePod model claims
-- [#7821](https://github.com/vllm-project/semantic-router/pull/7821) [Bug] Apply the model filter to Dashboard sessions
+- [#8027](https://github.com/vllm-project/semantic-router/pull/8027) [CI/Build] Fix the RISC-V GLIDE source build for v2.6.1
 
 #### 🐛 New Issues
-- [#7937](https://github.com/vllm-project/semantic-router/issues/7937) [Bug] Tool-loop lock deadlocks on 503 when request admission drops the locked candidate (same-decision variant of #5563) `bug` `accepted` `wg/mom-routing` 💬3
-- [#7967](https://github.com/vllm-project/semantic-router/issues/7967) [Feature] Model runtime: exact fused kernels on RDNA4 (gfx1201) `enhancement` `needs-acceptance` `wg/router-models-inference-runtime` 💬2
+- [#7967](https://github.com/vllm-project/semantic-router/issues/7967) [Feature] Model runtime: exact fused kernels on RDNA4 (gfx1201) `enhancement` `accepted` `in-progress` `wg/router-models-inference-runtime` 💬6
+- [#8036](https://github.com/vllm-project/semantic-router/issues/8036) [Bug] Recipe learning changes the default recipe for replay evidence from another recipe `bug` `accepted` `in-progress` `wg/mom-routing` 💬3
+- [#7987](https://github.com/vllm-project/semantic-router/issues/7987) [Bug] Model runtime: a Box or track question next to answerable ones fails the whole request with 500 on vela2, vela3 and vela3.1-pico `accepted` `in-progress` `wg/router-models-inference-runtime` 💬3
+- [#8042](https://github.com/vllm-project/semantic-router/issues/8042) [Bug] vllm-srun silently ignores device, engine and family flags with --models `bug` `accepted` `ready-for-dev` `wg/router-models-inference-runtime` 💬2
+- [#8024](https://github.com/vllm-project/semantic-router/issues/8024) [CI/Build] Show when main moved under a green PR Gate `enhancement` `accepted` `in-progress` `wg/evaluation-quality` 💬2
+- [#7973](https://github.com/vllm-project/semantic-router/issues/7973) [Bug] Helm ext_proc upgrades can point Services and probes at a port the Router does not listen on `bug` `accepted` `in-progress` `wg/enterprise-environment` 💬2
+- [#7989](https://github.com/vllm-project/semantic-router/issues/7989) [Feature] Add an SR-only adapter for unmodified vLLM Router with execution evidence and switch-aware decisions `enhancement` `needs-acceptance` 💬2
+- [#8019](https://github.com/vllm-project/semantic-router/issues/8019) [Bug] modelservice does not close attached HTTP clients after reload `needs-acceptance` 💬2
+- [#7965](https://github.com/vllm-project/semantic-router/issues/7965) [Bug] Model runtime: vllm-srun cannot start on Windows because cli.py imports pwd `bug` `accepted` `in-progress` `wg/router-models-inference-runtime` 💬2
+- [#8044](https://github.com/vllm-project/semantic-router/issues/8044) [Bug] Responses API stays unavailable after Redis comes up `bug` `accepted` `ready-for-dev` `wg/data-plane-networking` 💬1
+- [#8043](https://github.com/vllm-project/semantic-router/issues/8043) [Bug] Operator drops the Deployment progress deadline when no Router replica is ready `bug` `accepted` `ready-for-dev` `wg/enterprise-environment` 💬1
+- [#8041](https://github.com/vllm-project/semantic-router/issues/8041) [Bug] Local config apply --mode merge cannot stage restart-required changes `bug` `accepted` `ready-for-dev` `wg/developer-experience-ecosystem` 💬1
+- [#8001](https://github.com/vllm-project/semantic-router/issues/8001) [Feature] Run the Dashboard behind a proxy, read-only, against a configuration of hundreds of recipes `enhancement` `accepted` `wg/developer-experience-ecosystem` 💬1
+- [#8037](https://github.com/vllm-project/semantic-router/issues/8037) [Bug] benchmark run rejects large dataset-backed plans exported by benchmark plan `bug` `accepted` `ready-for-dev` `wg/evaluation-quality` 💬1
+- [#8033](https://github.com/vllm-project/semantic-router/issues/8033) [Bug] Dashboard Re-run drops saved session context and sampling seed from dry runs `bug` `accepted` `ready-for-dev` `wg/evaluation-quality` 💬1
+- [#7971](https://github.com/vllm-project/semantic-router/issues/7971) [Bug] Helm removes the model and Router data PVCs during same-name existingClaim upgrades `bug` `accepted` `in-progress` `wg/enterprise-environment` 💬1
+- [#7975](https://github.com/vllm-project/semantic-router/issues/7975) [Bug] Helm deletes the Dashboard management Secret when existingSecret reuses its name `bug` `accepted` `in-progress` `wg/enterprise-environment` 💬1
+- [#7976](https://github.com/vllm-project/semantic-router/issues/7976) [Bug] Kubernetes CLI cannot deploy the Dashboard with an operator-supplied management token `bug` `accepted` `in-progress` `wg/enterprise-environment` 💬1
 - [#7978](https://github.com/vllm-project/semantic-router/issues/7978) [Bug] Kubernetes auto selects CUDA when the only GPU node has an untolerated taint `bug` `accepted` `in-progress` `wg/enterprise-environment` 💬1
-- [#7972](https://github.com/vllm-project/semantic-router/issues/7972) [Bug] Helm renders an invalid Dashboard HTTPRoute for an empty hostname `bug` `accepted` `in-progress` `wg/enterprise-environment` 💬1
-- [#7982](https://github.com/vllm-project/semantic-router/issues/7982) [Bug] Standalone skips context-length fallback when the upstream error body exceeds 64 KiB `bug` `accepted` `in-progress` `wg/data-plane-networking` 💬1
-- [#7990](https://github.com/vllm-project/semantic-router/issues/7990) [Bug] Standalone drops model retry conditions when only a routing decision enables retries `bug` `accepted` `in-progress` `wg/data-plane-networking` 💬1
-- [#7989](https://github.com/vllm-project/semantic-router/issues/7989) [Feature] Add an SR-only adapter for unmodified vLLM Router with execution evidence and switch-aware decisions `enhancement` `needs-acceptance` 💬1
-- [#7969](https://github.com/vllm-project/semantic-router/issues/7969) [Bug] Helm deletes the Dashboard PVC when existingClaim names the current claim `bug` `accepted` `in-progress` `wg/enterprise-environment` 💬1
-- [#7949](https://github.com/vllm-project/semantic-router/issues/7949) [Feature] Support native prefix caching on KVMapperConnector consumers `needs-acceptance` `wg/mom-routing` 💬1
-- [#7965](https://github.com/vllm-project/semantic-router/issues/7965) [Bug] Model runtime: vllm-srun cannot start on Windows because cli.py imports pwd `bug` `accepted` `wg/router-models-inference-runtime` 💬1
-- [#7966](https://github.com/vllm-project/semantic-router/issues/7966) [Bug] Helm upgrade to v0.5.0 retains an incompatible v0.3 ConfigMap in ext_proc mode `bug` `accepted` `in-progress` `wg/enterprise-environment` 💬1
-- [#8001](https://github.com/vllm-project/semantic-router/issues/8001) [Feature] Run the Dashboard behind a proxy, read-only, against a configuration of hundreds of recipes `enhancement` `needs-acceptance` `wg/developer-experience-ecosystem`
-- [#7988](https://github.com/vllm-project/semantic-router/issues/7988) [Feature] Model runtime: reuse verified file digests across restarts instead of re-hashing every pinned file at each start `needs-acceptance` `wg/router-models-inference-runtime`
-- [#7987](https://github.com/vllm-project/semantic-router/issues/7987) [Bug] Model runtime: a Box or track question next to answerable ones fails the whole request with 500 on vela2, vela3 and vela3.1-pico `needs-acceptance` `wg/router-models-inference-runtime`
-- [#7979](https://github.com/vllm-project/semantic-router/issues/7979) [Bug] Explicit Kubernetes platform selection retains incompatible GPU settings from a Helm profile `bug` `accepted` `ready-for-dev` `wg/enterprise-environment`
-- [#7976](https://github.com/vllm-project/semantic-router/issues/7976) [Bug] Kubernetes CLI cannot deploy the Dashboard with an operator-supplied management token `bug` `accepted` `ready-for-dev` `wg/enterprise-environment`
-- [#7975](https://github.com/vllm-project/semantic-router/issues/7975) [Bug] Helm deletes the Dashboard management Secret when existingSecret reuses its name `bug` `accepted` `ready-for-dev` `wg/enterprise-environment`
-- [#7973](https://github.com/vllm-project/semantic-router/issues/7973) [Bug] Helm ext_proc upgrades can point Services and probes at a port the Router does not listen on `bug` `accepted` `ready-for-dev` `wg/enterprise-environment`
-- [#7971](https://github.com/vllm-project/semantic-router/issues/7971) [Bug] Helm removes the model and Router data PVCs during same-name existingClaim upgrades `bug` `accepted` `ready-for-dev` `wg/enterprise-environment`
 
 #### 🔒 Closed Issues
-- [#3269](https://github.com/vllm-project/semantic-router/issues/3269) [Feature] Allow explicit non-loopback management API binding without application-level authentication for network-isolated deployments
-- [#5533](https://github.com/vllm-project/semantic-router/issues/5533) [Feature] recipe-lab sub-issue 6: agentic routing evaluation - session attribution and task-level grading
-- [#5497](https://github.com/vllm-project/semantic-router/issues/5497) [Feature] recipe-lab sub-issue 5: agent skill and harness-grade CLI for driving the improvement loop
-- [#7937](https://github.com/vllm-project/semantic-router/issues/7937) [Bug] Tool-loop lock deadlocks on 503 when request admission drops the locked candidate (same-decision variant of #5563)
+- [#7704](https://github.com/vllm-project/semantic-router/issues/7704) [Bug] Helm Dashboard image ignores `global.imageRegistry`
+- [#4410](https://github.com/vllm-project/semantic-router/issues/4410) [Bug] Saving a Builder route drops route settings the route form does not show
+- [#4342](https://github.com/vllm-project/semantic-router/issues/4342) [Feature] helm chart for the operator
+- [#5358](https://github.com/vllm-project/semantic-router/issues/5358) [Research] How much agent load a CPU KV tier and session-aware replica placement add
+- [#6410](https://github.com/vllm-project/semantic-router/issues/6410) [Bug] The routing log reports a reasoning effort for a model without a reasoning family
+- [#6601](https://github.com/vllm-project/semantic-router/issues/6601) [CI/Build] Drop the fixed wait after each E2E port-forward
+- [#6598](https://github.com/vllm-project/semantic-router/issues/6598) [CI/Build] Run the Dashboard browser acceptance suite on two Playwright workers
+- [#7809](https://github.com/vllm-project/semantic-router/issues/7809) [Bug] Kubernetes CLI can abort a cold install at its fixed 10-minute Helm timeout
+- [#7932](https://github.com/vllm-project/semantic-router/issues/7932) [Bug] CLI: first serve fails on WSL without systemd and picks ROCm for unserved AMD GPUs
+- [#7813](https://github.com/vllm-project/semantic-router/issues/7813) [Bug] Operator reports Running for a rollout with zero updated replicas
 - [#7806](https://github.com/vllm-project/semantic-router/issues/7806) [Bug] The Model filter changes request totals but leaves the Sessions list unfiltered
+- [#7799](https://github.com/vllm-project/semantic-router/issues/7799) [Bug] Operator deletes an independently managed model PVC during SemanticRouter finalization
+- [#7768](https://github.com/vllm-project/semantic-router/issues/7768) [Bug] Looper hops and context recovery follow-ups drop the reasoning budget
 - [#7793](https://github.com/vllm-project/semantic-router/issues/7793) [Bug] Operator rollouts stall with a single-replica Router on a ReadWriteOncePod claim
+- [#6312](https://github.com/vllm-project/semantic-router/issues/6312) [Maintenance] Bug-fix PR and bug issue cleanup (status 2026-11-12)
 
 ---
 *This digest is auto-generated by [agents-radar](https://github.com/yaojiejia/agents-radar).*
