@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "OpenAI Codex releases rust-v0.176.0-alpha.15",
+    "Gemini CLI launches v0.73.0-nightly",
+    "OpenClaw sees 270 new issues reported",
+    "llama.cpp features 36 new issues and 30 merged PRs",
+    "Claude Code adds 19 new issues and 1 release",
+    "Hermes Agent closes 16 issues and merges 12 PRs"
+  ],
+  "ai-trending": [
+    "Panniantong/Agent-Reach gains significant interest",
+    "Shubhamsaboo/awesome-llm-apps shows strong community engagement",
+    "huggingface/transformers adds 3,210 stars today",
+    "langchain-ai/langchain grows by 524 stars",
+    "run-llama/llama_index increases by 824 stars",
+    "PaddlePaddle/PaddleOCR receives 1,324 new stars"
+  ],
+  "ai-web": [
+    "Claude Science launched as AI workbench for scientists",
+    "Anthropic discusses AI's economic implications",
+    "Insights on AI's societal impacts from the Economics team",
+    "Claude Science enhances research productivity in life sciences",
+    "New articles from Anthropic emphasize responsible AI",
+    "Claude Science integrates tools for streamlined research"
+  ],
+  "ai-hn": [
+    "OpenAI disproves the smooth Poincaré conjecture",
+    "Community discusses OpenAI’s breakthroughs in topology",
+    "Concerns arise over AI industry funding sustainability",
+    "Ethical considerations around AI system accountability",
+    "Discussion on the intersection of math and AI advancements",
+    "Mixed reactions on recent AI breakthroughs and sustainability"
+  ],
+  "ai-arxiv": [
+    "AI agents enable dynamic problem-solving discussed",
+    "Agentic geometric perception model paper released",
+    "Methodological challenges of LLMs in history outlined",
+    "Study on watermarking's effect on LLM uncertainty",
+    "Exploration of AI agents' role in criminology",
+    "Innovations in memory-efficient diffusion models shared"
+  ],
+  "ai-community": [
+    "New VS Code extension uses free AI chatbots",
+    "Insights on optimizing workflows with AI agents",
+    "Evaluated top LLMs reveal reliability issues",
+    "Funding for nonprofit AI initiatives highlighted",
+    "Discussions on AI agent reliability ongoing",
+    "Integration of AI tools in coding practices explored"
+  ]
+}
