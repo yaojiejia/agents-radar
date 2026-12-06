@@ -1,0 +1,18 @@
+{
+  "ai-digest": [
+    "GitHub Copilot CLI released new version with features",
+    "OpenAI Codex merged PRs for better tool snapshots",
+    "OpenClaw faced significant issues with automation bugs",
+    "Claude Code gained 24 new issues in the past day",
+    "llama.cpp reached 137,687 stars with 20 merged PRs",
+    "OpenCode saw 31 new issues and 14 closed today."
+  ],
+  "ai-trending": [
+    "Infisical gained almost 500 stars today",
+    "Strata simplifies AI model execution on consumer hardware",
+    "Hermes Agent evolves workflows based on user interactions",
+    "Niko1221/Strata has 804 new stars",
+    "ggml-org/llama.cpp saw 173 new stars",
+    "Increased interest in local model execution projects."
+  ]
+}
