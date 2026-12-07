@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released multiple new versions.",
+    "Claude Code has 25 new issues reported today.",
+    "Gemini CLI released version v0.73.0-nightly.",
+    "OpenClaw has 223 new issues reported today.",
+    "Qwen Code merged 13 pull requests this week.",
+    "llama.cpp released 10 new versions this week."
+  ],
+  "ai-trending": [
+    "Strata surges with 1,170 new stars today.",
+    "RinDig/icm-architect gains 2,723 stars today.",
+    "Niko1221/Strata provides inference engine for AI.",
+    "jesdga95/basalt optimized for local NVIDIA inference.",
+    "Infisical secures management for AI secrets.",
+    "Strong developer interest in AI applications tools."
+  ],
+  "ai-web": [
+    "Anthropic's IPO raised $93.5 billion in proceeds.",
+    "Anthropic's shares priced at $83 during IPO.",
+    "May 2026 marked $65 billion Series H funding.",
+    "IPO launched on Nasdaq under ticker 'ANT'.",
+    "Substantial investor confidence shown in Anthropic.",
+    "Anthropic set to enhance technology and talent."
+  ],
+  "ai-hn": [
+    "Open-source models praised as math assistants.",
+    "NSA deliberates AI's role in cryptography.",
+    "Discussion on AI agent memory management held.",
+    "LLM UI improvements discussed by community.",
+    "Excitement around AI-driven tools and features.",
+    "Security implications of AI agents debated."
+  ],
+  "ai-hf": [
+    "Qwen4-35B-A3B garners 5,919 likes today.",
+    "Lightricks/LTX-2.5 has over 3 million downloads.",
+    "Qwen excels in image-text generation tasks.",
+    "Amazon-FMR/Ergo designed for conversational fluency.",
+    "unsloth/Qwen4-35B-A3B-GGUF hits 11 million downloads.",
+    "AtomicChat's model attracts users seeking freedom."
+  ],
+  "ai-community": [
+    "AI agents raise concerns in legal settings.",
+    "New paradigms in software development discussed.",
+    "AI optimizes data pipelines with mixed results.",
+    "Shift to agent-oriented strategies noted.",
+    "Debate on AI efficiency and prompt engineering.",
+    "Exploring AI's impact on complex tasks."
+  ]
+}
