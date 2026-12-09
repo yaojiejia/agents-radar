@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "Claude Code released v2.1.340 with bug fixes.",
+    "OpenAI Codex had multiple releases including rust-v0.177.0-alpha.1.",
+    "OpenAI Codex gained 50 merged PRs and 9 releases.",
+    "OpenClaw has 385 new issues opened over 24 hours.",
+    "llama.cpp closed 25 issues and merged 38 PRs.",
+    "Hermes Agent added 20 new issues in the last day."
+  ],
+  "ai-trending": [
+    "RinDig/icm-architect gains traction for process design.",
+    "ruvnet/ruflo deploys intelligent multi-player swarms.",
+    "magnitudedev/magnitude optimizes models on edge devices.",
+    "BitterSecurity/Decepticon launched as hacking agent.",
+    "Jackwener/OpenCLI aids browser automation for AI agents.",
+    "Agent-Reach targets web searches across multiple platforms."
+  ],
+  "ai-web": [
+    "Claude AI finds new dwarf planet in public data.",
+    "Anthropic released research on celestial discoveries.",
+    "OpenAI published two articles enhancing business outreach.",
+    "New insights into AI's role in scientific exploration.",
+    "Ongoing improvements reflect AI's application diversity.",
+    "Significant research contributions from Anthropic today."
+  ],
+  "ai-hn": [
+    "Policy prohibits Claude in cryptography research.",
+    "Google's Nano Banana 3 model ignites community interest.",
+    "State of AI, 2026 report discusses key technological trends.",
+    "AI ethics and security concerns dominate discussions.",
+    "Emerging technologies facing scrutiny in AI community.",
+    "Debate over Claude's restrictions leads to varied opinions."
+  ],
+  "ai-arxiv": [
+    "New framework to evaluate AI in negotiations presented.",
+    "Research on hidden states in language models published.",
+    "OSCP method improves reinforcement learning agents.",
+    "Voice interaction innovations aim for user-friendly AI.",
+    "Ethical considerations in AI development emphasized.",
+    "Focus on deep learning model generalization grows."
+  ],
+  "ai-community": [
+    "Discussion on AI's role in coding workflows intensifies.",
+    "Debate on boundaries for AI in software development.",
+    "Performance comparisons for AI on various architectures.",
+    "Importance of solid testing practices highlighted.",
+    "Quick coding vs extensive debugging discussed critically.",
+    "Optimizing AI models on existing Intel GPUs explored."
+  ]
+}
