@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released rust-v0.177.0-alpha.7.",
+    "Gemini CLI launched v0.75.0-nightly.20261210.g35ffa2f5c.",
+    "Claude Code addresses issues in new version release.",
+    "OpenClaw saw 248 new issues in the last 24 hours.",
+    "Gemini CLI merged 5 pull requests.",
+    "OpenCode closed 36 issues recently."
+  ],
+  "ai-trending": [
+    "LangBot gained 265 stars in a day.",
+    "Magnitude engine attracted 1,598 stars today.",
+    "Hindsight project shows rising interest in AI agents.",
+    "NousResearch's hermes-agent continues to engage users.",
+    "Developer focus shifts to performance-efficient tools.",
+    "AI agent capabilities are trending in the community."
+  ],
+  "ai-web": [
+    "Anthropic published four papers on AI's economic impact.",
+    "Research on worker retraining published by Anthropic.",
+    "OpenAI added two new articles on resource usage.",
+    "New insights on collective decision-making failures.",
+    "Claude aids in scientific discovery as per new research.",
+    "Latest AI papers explore transformative technology impacts."
+  ],
+  "ai-hn": [
+    "Theta model offers new AI training methods.",
+    "Simplefold2 showcases advancements in biomolecular co-folding.",
+    "Federal oversight bill for AI sparks governance debate.",
+    "New AI applications highlight innovation challenges.",
+    "Community discusses ethics in AI technologies.",
+    "Model development implications are hot topics today."
+  ],
+  "ai-arxiv": [
+    "LLMs to improve scientific research navigation techniques.",
+    "Study on LLMs' handling of social nuances published.",
+    "New curriculum synthesis method for vision-language models.",
+    "Focus on energy-efficient AI frameworks increasing.",
+    "Multimodal capabilities enhance agent interactions.",
+    "Sustainability concerns are driving research trends."
+  ],
+  "ai-community": [
+    "AI's potential to break encryption sparks debates.",
+    "Discussions on unit testing complexities in AI rise.",
+    "New insights into AI's role in cryptography emerge.",
+    "Merging historical strategies with AI applications discussed.",
+    "Unit testing challenges highlighted for AI technologies.",
+    "Exploring AI tools effectively in development workflows."
+  ]
+}
