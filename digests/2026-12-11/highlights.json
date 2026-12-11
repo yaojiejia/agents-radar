@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released rust-v0.178.0-alpha.3.",
+    "vLLM optimized performance with new merged PRs.",
+    "Claude Code gained 29 new issues and 1 release.",
+    "OpenClaw has 204 new issues and 172 closed ones.",
+    "Gemini CLI added 1 release and 3 merged PRs.",
+    "OpenCode released 24 new PRs, addressing 11 issues."
+  ],
+  "ai-trending": [
+    "LangBot trending with 1555 new stars today.",
+    "Hindsight project focuses on AI memory learning.",
+    "mksglu/context-mode optimized agent context workflows.",
+    "cloudflare/security-audit-skill aids in security audits.",
+    "Rising interest in multi-agent AI systems is noted.",
+    "Tools integrating memory capabilities are on the rise."
+  ],
+  "ai-web": [
+    "Anthropic updated AI misalignment risk assessments.",
+    "OpenAI advances molecular structure reconstruction AI.",
+    "New risk assessment indicates low AI misalignment risk.",
+    "Latest papers signal ongoing innovation in AI applications.",
+    "Anthropic's focus on safety assessments emphasized.",
+    "OpenAI issued metadata on AI enhancements in research."
+  ],
+  "ai-hn": [
+    "Claude's obscure thinking methods spark debate.",
+    "Concerns grow over pretraining data misalignment.",
+    "Theta model showcases innovative AI training methods.",
+    "Community discusses AI applications in cybersecurity.",
+    "Government actions impact open-weight AI models.",
+    "Discussions emphasize ethics in AI alignment issues."
+  ],
+  "ai-arxiv": [
+    "New framework for autonomous AI model training introduced.",
+    "Research enhances reliability in AI for clinical trials.",
+    "Study improves agent coordination in multi-agent systems.",
+    "Papers explore video generation with agentic systems.",
+    "Emerging techniques align LLMs with human values.",
+    "Quantum chemistry meets machine learning for biology."
+  ]
+}
