@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "Claude Code v2.1.346 released with new features.",
+    "OpenAI Codex rust-v0.177.3 boosts capabilities further.",
+    "OpenClaw deployed multiple significant releases.",
+    "Gemini CLI merged 4 PRs, showcasing development activity.",
+    "Unsloth closed 227 issues, highlighting user engagement.",
+    "OpenCode has 232,575 stars, continuing its popularity."
+  ],
+  "ai-trending": [
+    "LangBot gains 926 stars, enhancing AI workflows.",
+    "ARTEX climbs with 1501 stars, focusing on security.",
+    "NousResearch's hermes-agent remains highly popular.",
+    "OpenBot shows potential with customizable AI agents.",
+    "Focus on user privacy in self-hosting solutions grows.",
+    "AI's role in automation sparks discussions on economy."
+  ],
+  "ai-web": [
+    "Anthropic's MHS enhances AI-device integration.",
+    "OpenAI's GPT-6 3 Astra generates buzz without content.",
+    "MHS aims to reduce AI integration time significantly.",
+    "Two new articles from OpenAI focus on GPT developments.",
+    "Anthropic collaborates with HHMI on AI integration.",
+    "OpenAI's latest release has gathered significant attention."
+  ],
+  "ai-hn": [
+    "GPT-6.3 Astra launch excites the AI community.",
+    "Discussions on AI's impact on income inequality rise.",
+    "Regulatory concerns for open-source models debated.",
+    "Detailed comparisons of GPT-6.3 and Claude Fable 5.2 emerge.",
+    "Community shares insights on model performance metrics.",
+    "Implications of pretraining data on AI alignment discussed."
+  ],
+  "ai-arxiv": [
+    "FM-Pochi-32B offers fully open language model.",
+    "New methods for automatic speech recognition explored.",
+    "Papers address AI alignment and reasoning rigorously.",
+    "Cost-sensitive learning for multilingual detection presented.",
+    "Agent automation in AI research is thoroughly examined.",
+    "Complex task handling improves with new model approaches."
+  ],
+  "ai-community": [
+    "AI agents integration in development processes discussed.",
+    "Operational cost concerns tied to AI usage emphasized.",
+    "Articles explore AI compliance in cryptography.",
+    "Innovative AI model designs garner community interest.",
+    "Neuroplastic AI builds on continuous learning concepts.",
+    "Security implications of AI workflows highlighted."
+  ]
+}
