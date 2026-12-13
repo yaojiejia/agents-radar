@@ -1,0 +1,34 @@
+{
+  "ai-digest": [
+    "LiteLLM released version v1.113.4",
+    "OpenAI Codex merged PRs for cloud task management",
+    "Ollama gained 15 new stars",
+    "OpenClaw received 366 new issues",
+    "Hermes Agent closed 3 issues today",
+    "SGLang merged 40 PRs, showing active development"
+  ],
+  "ai-trending": [
+    "context-mode gained 1274 stars today",
+    "LangBot framework earned 927 stars today",
+    "ARTEX launched as an autonomous security tool",
+    "cloudflare/security-audit-skill increased by 1416 stars",
+    "mksglu/context-mode optimizes AI agent interactions",
+    "zed-industries/gpui provides high-performance UI solutions"
+  ],
+  "ai-hn": [
+    "GPT-6.3 Astra impresses with low operational costs",
+    "OpenAI claims proof of Schanuel's conjecture",
+    "Debate around financial slowdowns in AI unfolds",
+    "Discussions on search smuggling heat up",
+    "Algebraic Independence of Odd Zeta Values proves controversial",
+    "Community shares comparisons of latest AI models"
+  ],
+  "ai-community": [
+    "Build tracking tool enhances developer productivity",
+    "NeurIPS 2026 highlights key AI research papers",
+    "Cognitive Reallocation Hypothesis redefines intelligence",
+    "Practical AI applications emphasize workflow optimization",
+    "Tech discussions focus on AI memory and guardrails",
+    "Research papers influence effective AI implementation"
+  ]
+}
