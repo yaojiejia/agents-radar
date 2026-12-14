@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "Gemini CLI released v0.75.0-nightly",
+    "Qwen Code had multiple releases including v0.30.0",
+    "OpenAI Codex closed 19 PRs in the last 24 hours",
+    "OpenClaw received 217 new issues reported",
+    "Claude Code gained 4 new issues today",
+    "Hermes Agent closed 1 PR and opened 22 new issues"
+  ],
+  "ai-trending": [
+    "Hugging Face Transformers hits 169,806 stars",
+    "NousResearch/hermes-agent at 271,953 stars today",
+    "AutoGPT now at 188,504 stars on GitHub",
+    "ECC project focuses on AI agent performance optimization",
+    "Langchain reaches 150,777 stars for agent engineering",
+    "mem0 infrastructure for context retention gains popularity"
+  ],
+  "ai-hn": [
+    "AI is generating internet-scale content every 15 days",
+    "GPT-6.3 Astra launch garners significant attention",
+    "Concerns over AI cracking HDMI encryption emerge",
+    "OpenAI's revenue slowdown raises industry eyebrows",
+    "Fading interest in AI-generated content discussed",
+    "AI's role in security and authenticity debated"
+  ],
+  "ai-hf": [
+    "Qwen4-35B-A3B leads with 9,419 likes on Hugging Face",
+    "ACE-Music-V1-Flash model focuses on music generation",
+    "Unsloth's models hitting high download rates",
+    "Qwen family models gaining traction for fine-tuning",
+    "Trending models showcase high community engagement",
+    "Model optimization attracts significant attention"
+  ],
+  "ai-community": [
+    "AI agents revolutionizing code reviews and testing",
+    "AI log summarization seen as new data pipeline",
+    "Unique Product Hunt demo integrates multiple AI tools",
+    "AI-generated tests undergo 113 mutation tests",
+    "Debates on AI's impact on cryptography continue",
+    "Collaborative tech environments highlighted in discussions"
+  ]
+}
