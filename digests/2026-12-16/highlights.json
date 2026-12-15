@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "GitHub Copilot CLI released v1.0.127",
+    "OpenAI Codex merged PR #68252",
+    "OpenClaw has 269 new issues reported",
+    "Claude Code achieved 159,346 stars",
+    "vLLM merged PR #68105 for enhancements",
+    "launched daily progress tracking in repositories"
+  ],
+  "ai-trending": [
+    "hyperframes gained 3,188 stars today",
+    "hermes-agent introduces personal growth assistant",
+    "huggingface/transformers framework leads with 169,858 stars",
+    "tensorflow/tensorflow remains essential with 200,141 stars",
+    "pytorch/pytorch supports dynamic model training",
+    "gemini-cli made significant updates with 109,994 stars"
+  ],
+  "ai-web": [
+    "Anthropic released Economic Index data update",
+    "Insights on real-time AI usage in industries",
+    "Monthly updates for Economic Index launched",
+    "New methodologies for data tracking introduced",
+    "AI-Hardware integration advances reported",
+    "Labor productivity acceleration noted in industries"
+  ],
+  "ai-hn": [
+    "Gemini Agent's features spark positive community reactions",
+    "Beal's Conjecture solved, impacting AI research",
+    "Perplexity's browser in Agent API generates buzz",
+    "OpenAI’s Skydive discussed in depth",
+    "AI's role in public discourse examined",
+    "Technology in higher education faces scrutiny"
+  ],
+  "ai-arxiv": [
+    "New research on robots using reinforcement learning",
+    "Metacognitive strategies explored for LLM improvement",
+    "Study on LLMs completing unstated premises published",
+    "Agentic models that evolve with user interactions",
+    "Papers focus on adaptive systems' learning capabilities",
+    "New approaches to multi-turn dialogue challenges"
+  ],
+  "ai-community": [
+    "AI systems face accuracy challenges in programming",
+    "Prompt injection vulnerabilities tested with real examples",
+    "AI classifiers struggle with false positives",
+    "Accountability in AI system implementations questioned",
+    "Ethics of AI usage in cryptography discussed",
+    "Risks and rewards of AI in security protocols analyzed"
+  ]
+}
