@@ -1,50 +1,50 @@
 {
   "ai-digest": [
-    "GitHub Copilot CLI released v1.0.127",
-    "OpenAI Codex merged PR #68252",
-    "OpenClaw has 269 new issues reported",
-    "Claude Code achieved 159,346 stars",
-    "vLLM merged PR #68105 for enhancements",
-    "launched daily progress tracking in repositories"
+    "OpenAI Codex merged PR #68499",
+    "Gemini CLI released v0.76.0-nightly",
+    "OpenClaw gained 253 new issues",
+    "Claude Code closed 3 issues today",
+    "Qwen Code closed 19 issues this period",
+    "llama.cpp achieved 139,366 stars"
   ],
   "ai-trending": [
-    "hyperframes gained 3,188 stars today",
-    "hermes-agent introduces personal growth assistant",
-    "huggingface/transformers framework leads with 169,858 stars",
-    "tensorflow/tensorflow remains essential with 200,141 stars",
-    "pytorch/pytorch supports dynamic model training",
-    "gemini-cli made significant updates with 109,994 stars"
+    "heygen-com/hyperframes is trending for AI video editing",
+    "NousResearch/hermes-agent shows interest in personal agents",
+    "GitHub focus shifts to automating digital interactions",
+    "langchain-ai/langchain aids complex AI application creation",
+    "huggingface/transformers is essential for AI developers",
+    "pytorch/pytorch remains favored for deep learning tasks"
   ],
   "ai-web": [
-    "Anthropic released Economic Index data update",
-    "Insights on real-time AI usage in industries",
-    "Monthly updates for Economic Index launched",
-    "New methodologies for data tracking introduced",
-    "AI-Hardware integration advances reported",
-    "Labor productivity acceleration noted in industries"
+    "Anthropic introduced the Model Hardware Standard",
+    "MHS reduces AI integration time from months to hours",
+    "Policy proposed for independent evaluators in AI firms",
+    "Anthropic disrupts recruitment ops linked to Ukraine conflict",
+    "New articles added: 4 from Anthropic, 1 from OpenAI",
+    "Focus on AI safety remains a primary concern"
   ],
   "ai-hn": [
-    "Gemini Agent's features spark positive community reactions",
-    "Beal's Conjecture solved, impacting AI research",
-    "Perplexity's browser in Agent API generates buzz",
-    "OpenAI’s Skydive discussed in depth",
-    "AI's role in public discourse examined",
-    "Technology in higher education faces scrutiny"
+    "Gemini Decision 2 shows advanced decision-making",
+    "Debate on AI's creativity through simulated environments",
+    "LocalGPT hosts personal LLM servers for users",
+    "AI integration raises ethical concerns in job markets",
+    "Community advocates for open-source AI innovations",
+    "Technological advancements excite Hacker News crowd"
   ],
   "ai-arxiv": [
-    "New research on robots using reinforcement learning",
-    "Metacognitive strategies explored for LLM improvement",
-    "Study on LLMs completing unstated premises published",
-    "Agentic models that evolve with user interactions",
-    "Papers focus on adaptive systems' learning capabilities",
-    "New approaches to multi-turn dialogue challenges"
+    "Study on tokenizer impact in small language models",
+    "Research highlights LLMs' gender biases in math contexts",
+    "IDEdit preserves identity in video editing post-training",
+    "Focus on AI safety and ethics marking new submissions",
+    "Exploration of recursive self-improvement in agents",
+    "Multimodal understanding advancements are highlighted"
   ],
   "ai-community": [
-    "AI systems face accuracy challenges in programming",
-    "Prompt injection vulnerabilities tested with real examples",
-    "AI classifiers struggle with false positives",
-    "Accountability in AI system implementations questioned",
-    "Ethics of AI usage in cryptography discussed",
-    "Risks and rewards of AI in security protocols analyzed"
+    "AI's role in programming draws community attention",
+    "Authors share experiences with AI prompt vulnerabilities",
+    "Ethical implications of AI-generated data discussed",
+    "Dev.to features humorous take on AI programming issues",
+    "Concerns over AI classifiers misclassifying users",
+    "Discussions on AI's impact on job markets intensify"
   ]
 }
