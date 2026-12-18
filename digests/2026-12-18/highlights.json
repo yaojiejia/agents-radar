@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "Claude Code released version v2.1.352",
+    "OpenAI Codex rolled out rust-v0.180.0-alpha.3",
+    "OpenClaw reported 191 new issues today",
+    "Hermes Agent closed 1 issue, merged 5 PRs",
+    "llama.cpp gained 10 releases, 18 new issues",
+    "OpenCode added 31 new issues, 15 closed today"
+  ],
+  "ai-trending": [
+    "openai/plugins gained 1248 stars today",
+    "Panniantong/Agent-Reach reached 121,735 stars",
+    "BitterSecurity/Decepticon gained 1419 stars today",
+    "datawhalechina/hello-agents has 90,142 stars",
+    "Graphify-Labs/graphify achieved 162,168 stars",
+    "langchain-ai/langchain reached 150,921 stars"
+  ],
+  "ai-web": [
+    "Anthropic published paper on provable inference",
+    "OpenAI releases new enterprise signals article",
+    "Claude's paper discusses AI output verification",
+    "Anthropic's research enhances trust in AI",
+    "OpenAI's index article is on Pbc Impact Report",
+    "Anthropic aims to link model outputs with proofs"
+  ],
+  "ai-hn": [
+    "Mistral 5 Nano release sparks major discussions",
+    "Rune framework shifts away from Electron applications",
+    "Debates surround AI's impact on future job markets",
+    "Claude Conjectures generates discourse on AI ethics",
+    "Discussions on efficiency of Mistral's new model",
+    "Native desktop applications seen as new trend in AI"
+  ],
+  "ai-arxiv": [
+    "New benchmark for citation-grounded QA in Vietnamese",
+    "Paper on paraphrase inconsistency in clinical LLMs",
+    "Research on aligning LLMs with human values emerging",
+    "Autonomous agents' reasoning capabilities advancing",
+    "New frameworks for machine learning efficiency proposed",
+    "Studies highlight robotic applications and manipulation tasks"
+  ],
+  "ai-community": [
+    "Article on simplifying complex AI systems gains traction",
+    "Guide for integrating chatbots into codebases shared",
+    "Dev discusses running AI support bot locally",
+    "Security of AI agent access raised in new article",
+    "Storytelling on AI's societal impact gaining focus",
+    "Optimization strategies for AI agents discussed"
+  ]
+}
