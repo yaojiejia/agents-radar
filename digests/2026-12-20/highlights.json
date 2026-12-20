@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "OpenCode released v2.6.5.",
+    "Qwen Code updates include sdk-typescript-v0.1.58.",
+    "Ollama launched v0.40.25.",
+    "OpenClaw had 194 new issues reported.",
+    "Claude Code amassed 159,783 stars.",
+    "vLLM merged 18 PRs in the last 24 hours."
+  ],
+  "ai-trending": [
+    "google/GNM gained 351 stars today.",
+    "NVIDIA's physicsnemo gained 304 stars today.",
+    "google-gemini/gemini-skills rose by 464 stars.",
+    "sickn33/agentic-awesome-skills introduced 3,823 skills.",
+    "0x4m4/hexstrike-ai enables agents with 150 tools.",
+    "Vibe-Trading aims to enhance trading with AI agents."
+  ],
+  "ai-web": [
+    "Anthropic announced new AI research safeguards.",
+    "Opus model pretraining research restrictions detailed.",
+    "No new articles from OpenAI today.",
+    "Anthropic's update emphasizes responsible AI scaling.",
+    "Control over AI research to prevent rapid LLM advancements.",
+    "Focus remains on non-LLM model advancements."
+  ],
+  "ai-hn": [
+    "OpenAI proved a significant math conjecture.",
+    "Debate over Anthropic's impact on scientific freedom.",
+    "Concerns raised about AI model pricing access.",
+    "Community discusses ethical AI development implications.",
+    "Job security anxieties linked to AI developments grow.",
+    "Discussions on safeguarding AI research integrity increase."
+  ],
+  "ai-community": [
+    "OpenAI launched ChatGPT for Marketing with 33 integrations.",
+    "QLoRA on 8 GB GPU shows impressive performance gains.",
+    "Developers address AI agent monitoring challenges.",
+    "Prompt injection security concerns discussed widely.",
+    "AI agents adapting to new monitoring strategies.",
+    "Focus on enhancing AI reliability and performance."
+  ]
+}
