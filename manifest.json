@@ -1,6 +1,16 @@
 {
-  "generated": "2026-12-20T01:43:42.782Z",
+  "generated": "2026-12-21T01:53:14.020Z",
   "dates": [
+    {
+      "date": "2026-12-21",
+      "reports": [
+        "ai-digest",
+        "ai-trending",
+        "ai-hn",
+        "ai-hf",
+        "ai-community"
+      ]
+    },
     {
       "date": "2026-12-20",
       "reports": [
