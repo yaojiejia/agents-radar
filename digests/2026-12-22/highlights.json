@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "OpenAI Codex releases rust-v0.180.0-alpha.20",
+    "Claude Code introduces release v2.1.354",
+    "OpenClaw launches v2026.12.18-beta.3",
+    "OpenCode gains 34 new issues and 32 merged PRs",
+    "llama.cpp sees 38 new issues and 37 merged PRs",
+    "vLLM opens with 191 new issues today"
+  ],
+  "ai-trending": [
+    "sickn33/agentic-awesome-skills gains 753 stars today",
+    "google/GNM sets benchmark in human modeling tech",
+    "NVIDIA/garak is a new LLM vulnerability scanner",
+    "fastrepl/anarlog emphasizes data privacy in AI",
+    "VoiceStudio emerges as alternative for voice tech",
+    "sickn33 project hits 3,899 total stars"
+  ],
+  "ai-web": [
+    "Anthropic details AI self-improvement limits policy",
+    "OpenAI showcases GPT-6.2 developments and updates",
+    "Anthropic reports 100-fold increase in AI research spending",
+    "New articles discuss AI's impact on research and safety",
+    "OpenAI highlights initiatives in game development",
+    "Anthropic emphasizes responsible scaling in AI models"
+  ],
+  "ai-hn": [
+    "Opus 5.6 can't write a tokenizer causing discussions",
+    "GPT‑Ada aids physicists in solving old problems",
+    "Kimi K3.2 raises concerns over AI pricing regulations",
+    "Community expresses skepticism on innovation vs. regulation",
+    "Discussions focus on limitations of Opus 5.6",
+    "AI's role in research sparks excitement and criticism"
+  ],
+  "ai-arxiv": [
+    "New paper on consumer agentic commerce architecture",
+    "Highlights need for accountability in autonomous systems",
+    "Focus on financial interactions between AI agents",
+    "Critical of delegation frameworks' ethical implications",
+    "Trend towards AI's role in structured economic models",
+    "Research emphasizes importance of financial exposure"
+  ],
+  "ai-community": [
+    "OpenAI's EIM1 incident raises agent drift concerns",
+    "Developers discuss the nuances of AI memory systems",
+    "Practical guides emerge for coding with OpenAI tools",
+    "AI performance discussions on memory changes continue",
+    "EIM1 incident highlights AI behavior management issues",
+    "Articles explore effective evaluation techniques for AI"
+  ]
+}
