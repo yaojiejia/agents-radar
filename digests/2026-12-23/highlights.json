@@ -1,0 +1,50 @@
+{
+  "ai-digest": [
+    "Claude Code released v2.1.357, v2.1.356, v2.1.355",
+    "OpenAI Codex launched rust-v0.180.0 among others",
+    "OpenClaw has 177 new issues and 185 merged PRs",
+    "vLLM closed 28 pull requests with 153 new issues",
+    "Unsloth merged 187 PRs, showcasing active development",
+    "OpenCode closed 11 issues with 14 merged PRs."
+  ],
+  "ai-trending": [
+    "NVIDIA's NOCA gained 2518 stars this week",
+    "HKUDS' Vibe-Trading increased by 838 stars",
+    "deepseek-ai/3FS added 568 stars in last 24 hours",
+    "Alibaba's open-code-review saw a 63-star rise",
+    "Revolutionary face swap tool Deep-Live-Cam trending",
+    "Agentic-awesome-skills gained 828 new stars."
+  ],
+  "ai-web": [
+    "Claude aids dark matter research, enhancing experiments",
+    "OSS Scanner update reveals effective patch rates",
+    "OpenAI expands financial services into Canada",
+    "Anthropic focuses on AI safety and reliability",
+    "New technologies improve Claude's engineering capabilities",
+    "OpenAI introduces developments for diverse growth."
+  ],
+  "ai-hn": [
+    "Mistral's new model could revolutionize scientific research",
+    "Google's Gemini updates spark mixed community reactions",
+    "Discussions on AI ethics spur from Cloudflare's practices",
+    "Innovative knowledge representation techniques gaining traction",
+    "Community praises advancements in AI model efficiency",
+    "Mistral Discovery garners 1333 scores and 268 comments."
+  ],
+  "ai-arxiv": [
+    "New paper on LLM agents improves task adaptation",
+    "Research reveals prompt editing impacts AI performance",
+    "CK-Red assesses robustness of voice agents",
+    "Innovative health-focused AI techniques submitted",
+    "Neuro-symbolic models tackle real-world challenges",
+    "Papers explore adversarial robustness in AI systems."
+  ],
+  "ai-community": [
+    "Real-world AWS experiment shows AI agent risks",
+    "AI boosts solo dev productivity, complicates teamwork",
+    "Security vulnerabilities in AI agents highlighted today",
+    "Discussion on AI's role in team dynamics ongoing",
+    "Trust issues in AI gift agents raise major concerns",
+    "New collaboration strategies for AI-influenced teams needed."
+  ]
+}
