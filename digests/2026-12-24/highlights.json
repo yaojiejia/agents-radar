@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "LiteLLM released v1.116.0-rc.1 update.",
+    "OpenAI Codex showcases multiple alpha releases.",
+    "Hermes Agent launched v1.1.0 with significant updates.",
+    "OpenCode merged a notable PR from the community.",
+    "OpenClaw gained 135 new issues reported today.",
+    "Claude Code now has 160,265 stars on GitHub."
+  ],
+  "ai-trending": [
+    "NVIDIA's NOCA enables efficient CLI workflows.",
+    "vllm continues to optimize LLM inference performance.",
+    "mlflow.mlflow grows by 14 stars today.",
+    "alibaba/open-code-review gained 414 new stars.",
+    "Agent frameworks see increased developer interest.",
+    "New RAG tech reflects demand for enhanced workflows."
+  ],
+  "ai-web": [
+    "Anthropic introduced a toolkit for quantum topology.",
+    "OSS Scanner reported 21,000 issues across projects.",
+    "OpenAI published articles on agent behavior and animation.",
+    "New research from Anthropic strengthens cybersecurity.",
+    "Update details on OSS Scanner effectiveness released.",
+    "Focus on AI capabilities for mathematical rigor showcased."
+  ],
+  "ai-hn": [
+    "Discussion on potential risks of the software singularity.",
+    "Anthropic's AI controls face critical evaluation.",
+    "Inferrax, a new LLM engine, captures community interest.",
+    "AI's evolving capabilities spark ethical concerns.",
+    "Debates on AI model reliability heating up.",
+    "Exploration of innovative engineering solutions shared."
+  ],
+  "ai-arxiv": [
+    "Research on demographics bias in AI outputs published.",
+    "Frameworks for multi-agent systems introduced.",
+    "Dynamic risk prediction methods enhance AI applications.",
+    "Long-term memory management for AI agents improved.",
+    "LLMs influence research design discussed in new paper.",
+    "New methods for coding agent reliability detailed."
+  ]
+}
