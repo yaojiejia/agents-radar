@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released multiple new versions",
+    "Qwen Code launched v0.31.1 with improvements",
+    "Claude Code fixed critical bug in v2.1.358",
+    "OpenClaw identified a significant bug",
+    "OpenCode gained 32 new issues today",
+    "Hermes Agent closed 3 issues and merged 1 PR"
+  ],
+  "ai-trending": [
+    "stablyai/orca is trending for bot management",
+    "NVIDIA/NOCA optimizes workflows across platforms",
+    "google/skills gained 267 stars today",
+    "alibaba/open-code-review incorporates LLM agents",
+    "BerriAI/litellm simplifies access to LLM APIs",
+    "f/prompts.chat allows sharing ChatGPT prompts"
+  ],
+  "ai-hn": [
+    "Nvidia pivots to frontier AI modeling",
+    "Mistral empowering research with frontier AI",
+    "Debate over AI ethics intensifies in Washington",
+    "Community discusses AI's societal role",
+    "Jensen Huang discusses Nvidia's new direction",
+    "OpenAI Codex limits MIDI music composition"
+  ],
+  "ai-arxiv": [
+    "Study on unlearning skills in LLMs",
+    "New methods for long-context LLM efficiency",
+    "Research on conversational memory retrieval",
+    "Innovative training methods for robust agents",
+    "Adversarial support enhances agent performance",
+    "Evaluating AI in real-time applications is crucial"
+  ],
+  "ai-community": [
+    "AI automation tools reshape developer workflows",
+    "AI found 85,077 security issues in open source",
+    "Challenges of integrating AI tools in coding",
+    "Guide on running local LLMs on Android",
+    "Debate on AI's role in software security",
+    "Unexpected pitfalls in developing AI tools"
+  ]
+}
