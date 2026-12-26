@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released rust-v0.181.0-alpha.22",
+    "GitHub Copilot CLI released v1.0.130-12 and v1.0.130-11",
+    "OpenClaw gained 218 new issues and 92 closed",
+    "Qwen Code received 18 new issues and 17 closed",
+    "Claude Code has 160,469 stars",
+    "llama.cpp achieved 140,713 stars"
+  ],
+  "ai-trending": [
+    "dsh-Go gained 2,375 new stars today",
+    "Horizon emerges as a tool for news aggregation",
+    "mlflow/mlflow now has 86,392 total stars",
+    "pydantic/monty added 294 stars today",
+    "google-gemini/demolab gained 870 new stars",
+    "AI agents and workflows are trending among developers"
+  ],
+  "ai-hn": [
+    "Claude Opus 5.6 tops the Artificial Analysis Index",
+    "Discussion on 'evil attractor states' in LLMs",
+    "Claude Opus 5.6 beats Fable 5.2 benchmarks",
+    "Community debates AI model pricing and performance",
+    "Analysis of Claude Opus reveals advanced features",
+    "Tech trends spark discussions on model behavior"
+  ],
+  "ai-arxiv": [
+    "Biases in LLMs explored in auditing decision models",
+    "Interactive scene editing framework detailed in new paper",
+    "Self-improvement frameworks are the focus of recent studies",
+    "Research emphasizes safety in AI model evaluations",
+    "DemenCare introduces metrics for informal dementia care",
+    "WorldShop enhances real-time scene interactions"
+  ],
+  "ai-community": [
+    "Challenges in AI integration spark developer discussions",
+    "Elon Musk's learning advice resonates in AI context",
+    "LLM judge study highlights response length impact",
+    "Dev discussions on AI coding assistant complexities",
+    "Emphasis on user experience in AI features",
+    "Importance of accountability in multi-agent systems"
+  ]
+}
