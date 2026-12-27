@@ -1,0 +1,34 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released rust-v0.181.0-alpha.24",
+    "Qwen Code launched desktop-v0.32.0 version",
+    "OpenClaw has 174 new issues reported",
+    "Hermes Agent closed 1 issue and merged 2 PRs",
+    "SGLang has 131 issues closed this period",
+    "llama.cpp achieved 6 new releases recently"
+  ],
+  "ai-trending": [
+    "Horizon offers AI news in English and Chinese",
+    "reverse-api-engineer transforms web resources",
+    "google/or-tools sees a surge of 207 new stars",
+    "openui attracted 938 new stars today",
+    "future-agi gains 906 additional stars",
+    "AI-driven content generation trends rise sharply"
+  ],
+  "ai-hn": [
+    "Frontier AI now available in laptop-sized models",
+    "US bill proposes ID checks for AI model downloads",
+    "Superintelligence 1: frontier reasoning model launched",
+    "Risks of powerful AI tools debated by community",
+    "Ethical implications of LLMs in medical advice discussed",
+    "Open-source community highlights regulatory challenges"
+  ],
+  "ai-community": [
+    "SEO agent error caught using Sentry highlights debugging",
+    "AI drives $410.24B in venture capital in 2026",
+    "Comparing keyword vs vector vs hybrid searches",
+    "Challenges of AI agent accuracy explored",
+    "New AI detection mechanisms under investigation",
+    "Impacts of AI on programming and automation analyzed"
+  ]
+}
