@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "OpenAI Codex releases driver updates to v0.181.0-alpha.32",
+    "Qwen Code launches nightly release v0.32.0",
+    "Hermes Agent updates to v1.1.2 and new canary version",
+    "Claude Code reaches over 160K stars",
+    "vLLM sees 29 new issues and 4 closed",
+    "OpenClaw merges 132 PRs amidst 143 new issues"
+  ],
+  "ai-trending": [
+    "Horizon project gains over 1579 stars in a day",
+    "Panniantong's Agent-Reach hits 126,956 stars",
+    "NVIDIA/warp framework boosts performance with 230 stars",
+    "Google's or-tools gains significant traction with 649 stars",
+    "Career-ops project sees a boost of 1,851 stars",
+    "AI-driven tools in healthcare prompt vibrant discussions"
+  ],
+  "ai-hn": [
+    "Nvidia's EUV capacity share rises to 6–9%",
+    "AI debt insurance costs surge to record levels",
+    "Community debates AI's impact on job security in Japan",
+    "AI in 2050 discusses future obsessions and ideals",
+    "Ethical implications of Claude's decision-making discussed",
+    "Discussion on AI's role in reshaping industries grows"
+  ],
+  "ai-hf": [
+    "Qwen4-35B-A3B model achieves nearly 12,000 likes",
+    "Lightricks/LTX-2.5 gains traction in video synthesis",
+    "GLM-5.4 excels in conversational AI tasks",
+    "Nemotron-Labs-Cascade-3-30B-A3B offers high storytelling performance",
+    "FermionResearch's Neutrino-2 model designed for reasoning",
+    "LoyalAI's model reaches over 500,000 downloads"
+  ],
+  "ai-community": [
+    "Tool fragmentation complicates development workflows",
+    "AI tutorial highlights importance of human oversight",
+    "Testing ML models reveals significant error detection gaps",
+    "Discussions on AI's impact on programming theory thrive",
+    "Streamlining AI tools recommended for productivity",
+    "Integration challenges of AI in workflows highlighted"
+  ]
+}
