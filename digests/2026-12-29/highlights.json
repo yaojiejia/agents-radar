@@ -1,0 +1,34 @@
+{
+  "ai-digest": [
+    "OpenAI Codex released two new versions.",
+    "Qwen Code introduced sdk-typescript-v0.1.64.",
+    "Claude Code has 23 new issues reported.",
+    "OpenClaw closed 268 issues this period.",
+    "GitHub Copilot CLI has 5 new issues reported.",
+    "llama.cpp merged 51 new pull requests."
+  ],
+  "ai-trending": [
+    "Agent-Reach gained 2,232 new stars today.",
+    "Horizon received 1,853 new stars today.",
+    "NVIDIA/warp attracted 680 new stars today.",
+    "NousResearch/hermes-agent now at 277,031 stars.",
+    "Agent-Sprite-Forge added 1,492 new stars today.",
+    "Google/or-tools gained 605 new stars today."
+  ],
+  "ai-hn": [
+    "Anthropic faces misconduct allegations in the community.",
+    "Geoffrey Hinton on AI surpassing human abilities.",
+    "AI discovers significant historical nuclear test image.",
+    "Discussions on ethical guidelines in AI development.",
+    "Mistral AI disclosed a security breach today.",
+    "AI's role in historical research sparks interest."
+  ],
+  "ai-community": [
+    "AI agents evolving in security and development.",
+    "AI evaluations of code generating discussions.",
+    "Document AI and human-in-the-loop systems trending.",
+    "Comparative article on AI models gains traction.",
+    "User experience of building AI agents shared.",
+    "Security concerns for large-scale AI deployments discussed."
+  ]
+}
