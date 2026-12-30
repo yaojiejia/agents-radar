@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "OpenCode released v2.7.0",
+    "Qwen Code launched v0.34.0-nightly",
+    "OpenClaw saw 126 new issues today",
+    "llama.cpp closed 18 issues this week",
+    "GitHub Copilot CLI saw 7 new issues",
+    "vLLM merged 21 PRs recently"
+  ],
+  "ai-trending": [
+    "AI agents trend upward in GitHub activity",
+    "RAG tools gain popularity in AI community",
+    "Hugging Face Transformers has 170,508 stars",
+    "New projects introduce context management features",
+    "Emerging tools for personal AI tasks",
+    "Focus on automation of interactive systems"
+  ],
+  "ai-hn": [
+    "Hacker News debates AI safety and privacy issues",
+    "Kanti TTS: Lightweight open-source TTS model",
+    "Discussion on managing reward-seeking AI behaviors",
+    "Concerns about AI-generated content performance",
+    "Revelations of data exfiltration spark community concern",
+    "Ethical implications of AI technologies discussed"
+  ],
+  "ai-arxiv": [
+    "Weight-Space Programming enhances LLM usability",
+    "Novel editing framework for LLM weights introduced",
+    "Study on decision errors in LLMs published",
+    "New methods for multimodal AI responses",
+    "Risk management frameworks for AI systems",
+    "Performance benchmarks in prompt engineering shared"
+  ],
+  "ai-community": [
+    "Correlated errors among AI agents discussed",
+    "Analysis of AI agent inaccuracies shared",
+    "OpenAI Codex advanced workflows highlighted",
+    "Skepticism toward AI outputs emphasized",
+    "Limitations of AI agents explored in articles",
+    "Optimization strategies for AI models discussed"
+  ]
+}
