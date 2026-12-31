@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "Gemini CLI released v0.76.0-nightly.20261230.",
+    "GitHub Copilot CLI had two new releases.",
+    "OpenClaw observed 205 new issues and 210 closed.",
+    "OpenCode saw 12 pull requests merged today.",
+    "Qwen Code added 26 new issues this cycle.",
+    "llama.cpp released 10 updates recently."
+  ],
+  "ai-trending": [
+    "cursor/plugins gained 2,500 stars today.",
+    "BitterSecurity/Decepticon emerges as a hacking tool.",
+    "NousResearch/hermes-agent shows 776 new stars today.",
+    "OpenBMB/VoxCPM received 495 stars in just one day.",
+    "Cursor plugin system ignites community enthusiasm.",
+    "Significant interest in adaptable AI agent developments."
+  ],
+  "ai-hn": [
+    "Discussion on AI ethics sparks community interest.",
+    "'No Claude' license hits 25,000 stars quickly.",
+    "Visual guide on LLMs appreciated by learners.",
+    "Outperforming neural networks with code intrigues users.",
+    "Claude's features lead to mixed community reactions.",
+    "Curiosity about AI training methods remains high."
+  ],
+  "ai-arxiv": [
+    "SQLAct introduces SQL for web agent actions.",
+    "LLM agents recover from tool failures effectively.",
+    "AirDive optimizes robot tasks with selective corrections.",
+    "Robustness in multi-agent systems is increasingly crucial.",
+    "Generative models show promise for automated planning.",
+    "Advancements in reinforcement learning explored."
+  ],
+  "ai-community": [
+    "changelog-bot v1.0.0 enhances documentation practices.",
+    "Debate on when AI should seek human input.",
+    "Detecting hallucinated citations in LLM answers explained.",
+    "Experiment with voices in QR codes showcases AI creativity.",
+    "AI agents discussed for automating code reviews.",
+    "Ethical implications of AI systems remain a hot topic."
+  ]
+}
