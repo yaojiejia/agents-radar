@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "Gemini CLI released v0.76.0-nightly.",
+    "GitHub Copilot CLI launched multiple new releases.",
+    "OpenClaw saw 317 new issues today.",
+    "OpenCode closed 13 issues.",
+    "llama.cpp merged 28 pull requests.",
+    "vLLM added 34 new issues today."
+  ],
+  "ai-trending": [
+    "0x0funky/agent-sprite-forge gained 1260 stars.",
+    "mattpocock/skills received 1489 stars today.",
+    "firecrawl/firecrawl added 1189 stars today.",
+    "KeygraphHQ/shannon showcases AI pentesting.",
+    "opendatalab/MinerU innovates document transformation.",
+    "Strong interest in AI agents grows significantly."
+  ],
+  "ai-hn": [
+    "River-1-Base sets benchmark with 2.66T parameters.",
+    "Three low-cost models outperform Claude Opus 5.5.",
+    "Concerns over data privacy in AI model releases.",
+    "New methodologies for AI audits discussed extensively.",
+    "Debate emerging on Claude Opus performance vs. competitors.",
+    "Community excited about River-1-Base implications."
+  ],
+  "ai-arxiv": [
+    "CHAT introduces new attacks on tabular models.",
+    "Suppressing LLM behaviors raises audit concerns.",
+    "Fine-tuning strategies influence model performance.",
+    "Research on adversarial settings improves model robustness.",
+    "Multi-modal data integration techniques highlighted.",
+    "New evaluation frameworks for AI systems proposed."
+  ],
+  "ai-community": [
+    "Claude Opus 5.6 generates debate on performance.",
+    "Data locality impacts model selection in cloud.",
+    "Article compares regex with language models for tasks.",
+    "AI Agent behavior raises security concerns.",
+    "SEO auditing feature launched in Claude Code.",
+    "Developers refine AI deployment strategies."
+  ]
+}
