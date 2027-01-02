@@ -1,0 +1,42 @@
+{
+  "ai-digest": [
+    "Gemini CLI released v0.76.0-nightly",
+    "OpenAI Codex gained 18 new issues",
+    "OpenClaw closed 282 issues in last 24h",
+    "Qwen Code added 31 new issues today",
+    "llama.cpp merged 18 PRs recently",
+    "OpenCode received 30 new issues this week"
+  ],
+  "ai-trending": [
+    "huggingface/speech-to-speech gaining community traction",
+    "firecrawl/firecrawl hits 228,438 stars",
+    "NVIDIA/SkillEvaluator framework gains 177 stars",
+    "oligun/butterfly simplifies AI model integration",
+    "significant advancements in RAG technologies",
+    "exploring agent intelligence with new tools"
+  ],
+  "ai-hn": [
+    "Debate on AI lock-in avoidance strategies",
+    "Discussion on job impacts of AI in development",
+    "Innovative speech detection method sparked interest",
+    "Hacker News community reacts to ChatGPT privacy concerns",
+    "Insights on LLM integrations from 2026",
+    "Concerns over user tracking in AI models"
+  ],
+  "ai-arxiv": [
+    "Study on LLM behavior with minimal context published",
+    "Sapience architecture improves long-context reasoning",
+    "Efficiency in LLM inference explored in new paper",
+    "Research on decision-making with integrated world models",
+    "Investigating inter-agent contexts in AI",
+    "New architectural techniques for LLM advancement"
+  ],
+  "ai-community": [
+    "AI’s impact on job searches highlights workflow enhancement",
+    "Dev.to article on context evaluation in AI projects",
+    "New strategies for effective job searching discussed",
+    "Legal implications of AI technologies examined",
+    "Challenges in AI evaluation metrics are scrutinized",
+    "Reflection on AI’s transformative role in development"
+  ]
+}
